@@ -1,0 +1,66 @@
+@use '../../../styles.scss' as *;
+
+header {
+  user-select: none;
+}
+.header-icons {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  fa-icon {
+    font-size: 20px;
+    color: #49382f;
+    cursor: pointer;
+
+    &:hover {
+      color: #914d38;
+    }
+  }
+}
+
+.top {
+  background-color: #36271f;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  span {
+    color: #fffcf8;
+    padding-block: 5px;
+  }
+}
+nav {
+  background-color: $bg-card;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  h1 {
+    font-family: $secondary-font-family;
+    cursor: pointer;
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+  ul {
+    list-style: none;
+    display: flex;
+    column-gap: 31px;
+    padding: 0px;
+    cursor: pointer;
+    li {
+      &:hover {
+        color: $secondary-color;
+      }
+    }
+  }
+  .header-left {
+    display: flex;
+    gap: 17px;
+    cursor: pointer;
+    &:hover {
+      color: $secondary-color;
+    }
+  }
+}

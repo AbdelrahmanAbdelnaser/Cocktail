@@ -1,1 +1,60 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+// Primary Colors
+$primary-color: #49382f;
+$secondary-color: #6b5548;
+$accent-color: #914d38;
+//
+// Background Colors
+$bg-primary: #f8f5f0;
+$bg-secondary: #eee2d6;
+$bg-card: #fffcf8;
+
+// Text Colors
+$text-primary: #49382f;
+$text-secondary: #6b5548;
+$text-white: #ffffff;
+
+// Borders
+$border-color: #eee2d6;
+
+//font vars
+$big-size: 75px;
+$primary-size: 59px;
+$main-title-font: 49px;
+$detail-font: 11px;
+$primary-font-family: 'Inter', sans-serif;
+$secondary-font-family: 'Cormorant Garamond', serif;
+
+* {
+  font-family: $primary-font-family;
+  box-sizing: border-box;
+}
+body {
+  background-color: $bg-primary;
+  margin: 0;
+  padding: 0;
+}
+h1,
+p {
+  padding: 0px;
+  margin: 0px;
+}
+button {
+  outline: none;
+  border: none;
+}
+
+%main-button {
+  color: $bg-card;
+  background-color: $primary-color;
+  padding-inline: 20px;
+  padding-block: 13px;
+  border-radius: 5px;
+  &:hover {
+    background-color: black;
+  }
+}

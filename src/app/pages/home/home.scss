@@ -1,0 +1,87 @@
+@use '../../../styles.scss' as *;
+
+// the interface
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding-block: 28px;
+  padding-inline: 72px;
+}
+.interface-container {
+  display: flex;
+  justify-content: space-between;
+  .interface {
+    overflow: hidden;
+    background: $bg-secondary;
+    padding-block: 60px;
+    padding-inline: 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    row-gap: 23px;
+    height: 606px;
+  }
+}
+
+.interface {
+  p {
+    font-size: $detail-font;
+    color: $accent-color;
+  }
+  h1 {
+    color: $text-primary;
+    font-size: $primary-size;
+    font-family: $secondary-font-family;
+  }
+  & > span {
+    color: $accent-color;
+    font-size: $big-size;
+    font-family: $secondary-font-family;
+    letter-spacing: -2px;
+  }
+  .description {
+    font-size: $detail-font + 5px;
+    span {
+      white-space: nowrap;
+    }
+  }
+}
+button {
+  @extend %main-button;
+}
+.details {
+  font-family: $primary-font-family;
+  font-size: $detail-font - 1px;
+  color: $secondary-color;
+  display: flex;
+  justify-content: space-between;
+}
+
+//the botique
+
+.boutique {
+  display: flex;
+  flex-direction: column;
+  background: $bg-card;
+  padding-inline: 72px;
+  padding-block: 60px;
+}
+
+.boutique-head {
+  p {
+    color: $accent-color;
+    font-size: $detail-font;
+  }
+  h1 {
+    color: $primary-color;
+    font-size: 51px;
+    font-family: $secondary-font-family;
+  }
+  section:nth-child(2) {
+    font-size: $detail-font;
+    color: $text-primary;
+    text-decoration: underline;
+  }
+}
