@@ -7,12 +7,51 @@
   </section>
 </header>
 <main>
-  <section class="search">
-    <input type="text" placeholder="Search handmade pieces…" />
-    <fa-icon class="searchIcon" [icon]="searchIcon"></fa-icon>
+  <section class="top-bar">
+    <section class="search">
+      <input type="text" placeholder="Search handmade pieces…" />
+      <fa-icon class="searchIcon" [icon]="searchIcon"></fa-icon>
+    </section>
+    <section class="sort">
+      <div>
+        <p>Sort by: Featured</p>
+        <fa-icon class="arrow" [icon]="angelDown"></fa-icon>
+      </div>
+    </section>
   </section>
-  <section class="sort">
-    <div>Sort by: Featured</div>
+
+  <section class="page-body">
+    <aside>
+      <div>
+        <p>Filters</p>
+        <span>Clear all</span>
+      </div>
+      <div>
+        <p>CATEGORY</p>
+        <ul>
+          <li><input type="checkbox" />All products</li>
+          <li><input type="checkbox" />Handmade Baby Clothes</li>
+          <li><input type="checkbox" />Wedding Accessories</li>
+          <li><input type="checkbox" />Scarves & Shawls</li>
+          <li><input type="checkbox" />Bags & Accessories</li>
+          <li><input type="checkbox" />Home Decorations</li>
+          <li><input type="checkbox" />Handmade Gifts</li>
+        </ul>
+      </div>
+      <div>
+        <p>PRICE RANGE</p>
+        <div class="range-slider">
+          <div class="slider-track"></div>
+
+          <input type="range" id="minPrice" min="0" max="1000" value="0" />
+          <input type="range" id="maxPrice" min="0" max="1000" value="1000" />
+        </div>
+        <div>
+          <p>EGP 0</p>
+          <p>EGP 1,500</p>
+        </div>
+      </div>
+    </aside>
+    <section class="product"></section>
   </section>
-  <section></section>
 </main>
