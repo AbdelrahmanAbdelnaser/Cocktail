@@ -12,11 +12,13 @@ $accent-color: #914d38;
 $bg-primary: #f8f5f0;
 $bg-secondary: #eee2d6;
 $bg-card: #fffcf8;
+$bg-section: #f0e7db;
 
 // Text Colors
 $text-primary: #49382f;
 $text-secondary: #6b5548;
 $text-white: #ffffff;
+$text-third: #a15e49;
 
 // Borders
 $border-color: #eee2d6;
@@ -60,4 +62,18 @@ button {
   &:hover {
     background-color: black;
   }
+}
+
+%container {
+  display: flex;
+  flex-direction: column;
+  padding-block: 48px;
+  padding-inline: 72px;
+}
+
+%main-h {
+  color: $primary-color;
+  font-size: $card-size;
+  font-family: $secondary-font-family;
+  letter-spacing: -2%;
 }
