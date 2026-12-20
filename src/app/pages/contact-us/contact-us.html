@@ -1,1 +1,118 @@
-<p>contact-us works!</p>
+<section class="contact-page">
+  <!-- Hero -->
+  <div class="contact-hero">
+    <div class="breadcrumb">HERE TO HELP <span>/</span> CONTACT</div>
+
+    <h1>Let's talk.</h1>
+
+    <p>
+      A question about your order, a custom idea, or a gift you’re choosing? We’d love to hear from
+      you.
+    </p>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- Main Content -->
+  <div class="contact-layout">
+    <!-- Contact Form -->
+    <div class="contact-form-card">
+      <h2>Send us a message</h2>
+
+      <p class="form-subtitle">All fields are required unless marked optional.</p>
+
+      <form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full name</label>
+
+            <input id="fullName" type="text" placeholder="Your first and last name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address</label>
+
+            <input id="email" type="email" placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="topic">What can we help with?</label>
+
+          <div class="select-wrapper">
+            <select id="topic">
+              <option value="" selected disabled>Select a topic</option>
+
+              <option>Order inquiry</option>
+              <option>Custom order</option>
+              <option>Product question</option>
+              <option>Gift assistance</option>
+              <option>Delivery & returns</option>
+              <option>Other</option>
+            </select>
+
+            <span class="select-arrow">⌄</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="orderNumber"> Order number (optional) </label>
+
+          <input id="orderNumber" type="text" placeholder="e.g. CT-1042" />
+        </div>
+
+        <div class="form-group message-group">
+          <label for="message">Your message</label>
+
+          <textarea id="message" placeholder="Tell us how we can help..."></textarea>
+        </div>
+
+        <button type="button" class="submit-btn">
+          Send message
+          <span>↗</span>
+        </button>
+      </form>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="contact-sidebar">
+      <!-- WhatsApp Card -->
+      <div class="whatsapp-card">
+        <span class="card-label"> A QUICKER WAY TO REACH US </span>
+
+        <h2>Chat on WhatsApp</h2>
+
+        <p>For quick questions, order updates or help choosing a gift.</p>
+
+        <a
+          href="https://wa.me/201000000000"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="whatsapp-btn"
+        >
+          Open WhatsApp
+          <span>↗</span>
+        </a>
+
+        <div class="support-hours">
+          <h4>Support hours · Cairo time</h4>
+
+          <p>Sunday–Thursday, 10 am–6 pm</p>
+        </div>
+      </div>
+
+      <!-- Social Card -->
+      <div class="social-card">
+        <span class="card-label"> FOLLOW THE ATELIER </span>
+
+        <p>See new pieces and what we’re making.</p>
+
+        <div class="social-links">
+          <a href="#">Instagram ↗</a>
+
+          <a href="#">Facebook ↗</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>

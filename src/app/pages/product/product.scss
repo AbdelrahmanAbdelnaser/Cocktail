@@ -29,6 +29,7 @@ header {
 
 main {
   @extend %container;
+  gap: 26px;
 }
 
 .top-bar {
@@ -84,12 +85,107 @@ main {
 // products
 
 aside {
+  display: flex;
+  flex-direction: column;
   width: 228px;
   background: $bg-card;
   padding: 0 18px 12px;
+  gap: 10px;
+}
+
+.filter {
+  padding-block: 15px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid $border-color;
+
+  p {
+    font-size: 18px;
+    color: $text-primary;
+    line-height: 24px;
+  }
+  span {
+    color: $text-third;
+    font-size: $detail-font + 1px;
+    line-height: 15px;
+    cursor: pointer;
+  }
+}
+
+.category {
+  border-bottom: 1px solid $border-color;
+
+  p {
+    line-height: 14px;
+    font-size: $detail-font;
+    letter-spacing: 15%;
+    color: $text-primary;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    li {
+      font-size: $detail-font + 1px;
+      color: $text-secondary;
+      line-height: 15px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+
+      &:has(> input:checked) {
+        font-weight: 700;
+      }
+
+      input {
+        appearance: none;
+        width: 15px;
+        height: 15px;
+        border: 1px solid $border-color;
+        cursor: pointer;
+        position: relative;
+
+        &:checked {
+          background: $text-primary;
+        }
+        &::after {
+          content: '';
+          position: absolute;
+          width: 2px;
+          height: 7px;
+          border: solid #fff;
+          border-width: 0 2px 2px 0;
+          transform: rotate(45deg);
+          top: 2px;
+          left: 5px;
+          display: none;
+        }
+
+        &:checked::after {
+          display: block;
+        }
+      }
+    }
+  }
 }
 
 // range
+
+.price-range {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  p {
+    font-size: $detail-font;
+    color: $text-primary;
+    letter-spacing: 15%;
+  }
+}
+
 .range-slider {
   position: relative;
   width: 100%;
@@ -123,7 +219,7 @@ aside {
       width: 16px;
       height: 16px;
       border-radius: 50%;
-      background: #49382f;
+      background: $primary-color;
       border: none;
       pointer-events: auto;
       cursor: pointer;
@@ -136,6 +232,24 @@ aside {
   display: flex;
   margin: auto;
   height: 3px;
-  background: #ddd;
+  background: #c99b91;
   border-radius: 5px;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  p {
+    border: 1px solid $border-color;
+    flex: 1;
+    padding-inline: 5px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: $detail-font + 1px;
+    letter-spacing: 0;
+    color: $text-primary;
+  }
 }
