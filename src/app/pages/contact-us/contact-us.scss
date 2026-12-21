@@ -1,3 +1,5 @@
+@use '../../../styles.scss' as *;
+
 :host {
   display: block;
   width: 100%;
@@ -7,13 +9,13 @@
   width: 100%;
   box-sizing: border-box;
   background: #f8f5f0;
-  color: #49372d;
+  color: $text-primary;
   padding: 57px 5% 74px;
 
   // Hero
   .contact-hero {
     .breadcrumb {
-      color: #a85e42;
+      color: $text-third;
       font-size: 9px;
       font-weight: 600;
       letter-spacing: 1.5px;
@@ -33,7 +35,7 @@
     }
 
     p {
-      color: #795f50;
+      color: $text-secondary;
       font-size: 15px;
       line-height: 1.7;
       margin: 0;
@@ -57,8 +59,8 @@
 
   // Form
   .contact-form-card {
-    background: #fffdfa;
-    border: 1px solid #e8ded3;
+    background: $bg-card;
+    border: 1px solid $border-color;
     padding: 27px 30px 29px;
     min-width: 0;
 
@@ -71,7 +73,7 @@
     }
 
     .form-subtitle {
-      color: #806b5c;
+      color: $text-secondary;
       font-size: 12px;
       margin: 3px 0 20px;
     }
@@ -99,9 +101,9 @@
       textarea {
         width: 100%;
         box-sizing: border-box;
-        border: 1px solid #e7dbcf;
-        background: #fffdfa;
-        color: #49372d;
+        border: 1px solid $border-color;
+        background: $bg-card;
+        color: $text-primary;
         padding: 12px;
         font-family: inherit;
         font-size: 12px;
@@ -110,11 +112,11 @@
         transition: border-color 0.2s;
 
         &:focus {
-          border-color: #795f50;
+          border-color: $border-color;
         }
 
         &::placeholder {
-          color: #856f60;
+          color: $text-secondary;
           opacity: 1;
         }
       }
@@ -154,21 +156,9 @@
     }
 
     .submit-btn {
-      background: #48352b;
-      color: #fff;
-      border: none;
-      padding: 13px 16px;
-      font-family: inherit;
-      font-size: 12px;
-      cursor: pointer;
-      transition: background 0.3s;
-
+      @extend %main-button;
       span {
         margin-left: 8px;
-      }
-
-      &:hover {
-        background: #a85e42;
       }
     }
   }
@@ -182,7 +172,7 @@
 
     .card-label {
       display: block;
-      color: #a85e42;
+      color: $text-third;
       font-size: 9px;
       font-weight: 600;
       letter-spacing: 1.5px;
@@ -190,11 +180,11 @@
 
     // WhatsApp
     .whatsapp-card {
-      background: #f0e8df;
+      background: #f1e8de;
       padding: 25px;
 
       h2 {
-        font-family: 'Cormorant Garamond', serif;
+        font-family: $secondary-font-family;
         font-size: 35px;
         font-weight: 500;
         line-height: 1.1;
@@ -202,7 +192,7 @@
       }
 
       > p {
-        color: #806b5c;
+        color: $text-secondary;
         font-size: 13px;
         line-height: 1.5;
         margin: 0 0 11px;
@@ -213,20 +203,20 @@
         align-items: center;
         gap: 12px;
         padding: 13px 16px;
-        border: 1px solid #49372d;
-        color: #49372d;
+        border: 1px solid $border-color;
+        color: $text-primary;
         font-size: 12px;
         text-decoration: none;
         transition: 0.3s;
 
         &:hover {
-          background: #49372d;
+          background: #a85e42;
           color: white;
         }
       }
 
       .support-hours {
-        border-top: 1px solid #e3d9ce;
+        border-top: 1px solid $border-color;
         margin-top: 11px;
         padding-top: 12px;
 
@@ -237,7 +227,7 @@
         }
 
         p {
-          color: #806b5c;
+          color: $text-primary;
           font-size: 12px;
           margin: 12px 0 0;
         }
@@ -259,11 +249,15 @@
         gap: 20px;
 
         a {
-          color: #49372d;
+          color: $text-primary;
           font-size: 12px;
           font-weight: 500;
           text-decoration: underline;
           text-underline-offset: 3px;
+          &:hover {
+            text-decoration: none;
+            color: $text-secondary;
+          }
         }
       }
     }

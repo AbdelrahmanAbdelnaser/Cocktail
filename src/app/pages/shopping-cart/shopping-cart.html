@@ -1,1 +1,126 @@
-<p>shopping-cart works!</p>
+<section class="shopping-cart-page">
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a routerLink="/">Home</a>
+    <span>/</span>
+    <a routerLink="/shop">Shop</a>
+    <span>/</span>
+    <span>Shopping cart</span>
+  </div>
+
+  <!-- Page Heading -->
+  <div class="cart-heading">
+    <div class="title-wrapper">
+      <h1>Shopping cart</h1>
+      <span class="cart-count">02</span>
+    </div>
+
+    <p>A little something, made by hand.</p>
+  </div>
+
+  <div class="cart-layout">
+    <!-- Left Side: Cart Products -->
+    <div class="cart-products-section">
+      <!-- Products Header -->
+      <div class="products-header">
+        <span>PRODUCT</span>
+        <span>QUANTITY</span>
+        <span>ITEM TOTAL</span>
+      </div>
+
+      <!-- Product 1 -->
+      <div class="cart-product">
+        <div class="product-details">
+          <div class="product-image">
+            <!-- Product Image Placeholder -->
+            <span>Image</span>
+          </div>
+
+          <div class="product-info">
+            <h2>The Noura Tote</h2>
+            <span>One size</span>
+            <span class="product-color">Natural</span>
+            <button type="button" class="remove-btn">Remove</button>
+          </div>
+        </div>
+
+        <!-- Quantity -->
+        <div class="quantity-control">
+          <button type="button">−</button>
+          <span>1</span>
+          <button type="button">+</button>
+        </div>
+
+        <!-- Price -->
+        <div class="item-total">EGP 1,250</div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="cart-product">
+        <div class="product-details">
+          <div class="product-image">
+            <!-- Product Image Placeholder -->
+            <span>Image</span>
+          </div>
+
+          <div class="product-info">
+            <h2>Rosewater Shawl</h2>
+            <span>Dusty rose</span>
+            <span class="product-color">One size</span>
+            <button type="button" class="remove-btn">Remove</button>
+          </div>
+        </div>
+
+        <!-- Quantity -->
+        <div class="quantity-control">
+          <button type="button">−</button>
+          <span>1</span>
+          <button type="button">+</button>
+        </div>
+
+        <!-- Price -->
+        <div class="item-total">EGP 890</div>
+      </div>
+
+      <!-- Continue Shopping -->
+      <a routerLink="/shop" class="continue-shopping">
+        <span>←</span>
+        Continue shopping
+      </a>
+    </div>
+
+    <!-- Right Side: Order Summary -->
+    <aside class="order-summary">
+      <h2>Order summary</h2>
+
+      <div class="summary-row">
+        <span>Subtotal · 2 items</span>
+        <strong>EGP 2,140</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Estimated shipping</span>
+        <strong>EGP 85</strong>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="summary-total">
+        <strong>Estimated total</strong>
+        <strong>EGP 2,225</strong>
+      </div>
+
+      <p class="shipping-note">Shipping is confirmed at checkout.</p>
+
+      <a routerLink="/checkout" class="checkout-btn">
+        Proceed to checkout
+        <span>↗</span>
+      </a>
+
+      <div class="payment-note">
+        <span>♧</span>
+        Secure checkout · Cash on Delivery
+      </div>
+    </aside>
+  </div>
+</section>

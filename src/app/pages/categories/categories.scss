@@ -1,0 +1,248 @@
+@use '../../../styles' as *;
+
+// ==============================
+// Categories Page
+// ==============================
+
+.categories-page {
+  width: 100%;
+  background-color: $bg-primary;
+  overflow: hidden;
+}
+
+// ==============================
+// Hero Section
+// ==============================
+
+.categories-hero {
+  width: 100%;
+  background-color: $bg-secondary;
+  padding: 25px 5% 42px;
+
+  .hero-content {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 24px;
+
+    font-size: 11px;
+    color: $text-secondary;
+
+    .separator {
+      color: $text-third;
+    }
+
+    span:last-child {
+      color: $text-primary;
+    }
+  }
+
+  .hero-label {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: $text-third;
+    margin-bottom: 8px;
+  }
+
+  h1 {
+    font-family: $secondary-font-family;
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: $primary-color;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 12px;
+    color: $text-secondary;
+    line-height: 1.7;
+  }
+}
+
+// ==============================
+// Collections Section
+// ==============================
+
+.collections-section {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 28px 65px;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+// ==============================
+// Collection Card
+// ==============================
+
+.collection-card {
+  min-width: 0;
+  background-color: $bg-card;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+
+    .collection-image {
+      background-color: $bg-section;
+    }
+
+    .arrow {
+      transform: translate(3px, -3px);
+    }
+  }
+
+  .collection-image {
+    width: 100%;
+    aspect-ratio: 1.35 / 1;
+    background-color: $bg-section;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    transition: background-color 0.3s ease;
+
+    span {
+      font-size: 11px;
+      color: $text-third;
+      letter-spacing: 1px;
+      opacity: 0.8;
+    }
+  }
+
+  .collection-info {
+    padding: 12px 12px 15px;
+  }
+
+  .collection-number {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: $text-third;
+    margin-bottom: 5px;
+  }
+
+  .collection-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    h2 {
+      font-family: $secondary-font-family;
+      font-size: clamp(18px, 1.8vw, 23px);
+      font-weight: 500;
+      color: $primary-color;
+      line-height: 1.2;
+    }
+
+    .arrow {
+      flex-shrink: 0;
+      font-size: 17px;
+      color: $text-primary;
+      transition: transform 0.3s ease;
+    }
+  }
+
+  p {
+    font-family: $secondary-font-family;
+    font-size: 12px;
+    color: $text-secondary;
+    margin-top: 6px;
+    line-height: 1.5;
+  }
+}
+
+// ==============================
+// Tablet Responsive
+// ==============================
+
+@media (max-width: 900px) {
+  .categories-hero {
+    padding: 25px 5% 35px;
+  }
+
+  .collections-section {
+    padding: 38px 24px 50px;
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 18px;
+  }
+
+  .collection-card {
+    .collection-heading h2 {
+      font-size: 21px;
+    }
+  }
+}
+
+// ==============================
+// Mobile Responsive
+// ==============================
+
+@media (max-width: 576px) {
+  .categories-hero {
+    padding: 22px 20px 30px;
+
+    .breadcrumb {
+      margin-bottom: 20px;
+      font-size: 10px;
+    }
+
+    .hero-label {
+      font-size: 8px;
+    }
+
+    h1 {
+      font-size: 34px;
+    }
+
+    p {
+      font-size: 11px;
+      max-width: 300px;
+    }
+  }
+
+  .collections-section {
+    padding: 28px 16px 40px;
+  }
+
+  .collections-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .collection-card {
+    .collection-image {
+      aspect-ratio: 1.4 / 1;
+    }
+
+    .collection-info {
+      padding: 12px 10px 15px;
+    }
+
+    .collection-heading h2 {
+      font-size: 23px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+  }
+}

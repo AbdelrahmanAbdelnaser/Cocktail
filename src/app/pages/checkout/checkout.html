@@ -1,1 +1,224 @@
-<p>checkout works!</p>
+<section class="checkout-page">
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a routerLink="/">Home</a>
+    <span>/</span>
+    <a routerLink="/cart">Shopping cart</a>
+    <span>/</span>
+    <span>Checkout</span>
+  </div>
+
+  <!-- Page Heading -->
+  <div class="checkout-heading">
+    <h1>Checkout</h1>
+    <p>One last step before your handcrafted pieces are on their way.</p>
+
+    <div class="checkout-steps">
+      <span class="active">Cart</span>
+      <span>›</span>
+      <span class="active">Checkout</span>
+      <span>›</span>
+      <span>Confirmation</span>
+    </div>
+  </div>
+
+  <div class="checkout-layout">
+    <!-- Left Side -->
+    <div class="checkout-form">
+      <!-- Contact Information -->
+      <div class="checkout-card">
+        <h2>
+          <span class="step-number">1</span>
+          Contact information
+        </h2>
+
+        <div class="form-grid">
+          <div class="input-group">
+            <label for="fullName">Full name *</label>
+            <input type="text" id="fullName" placeholder="e.g. Mohamed Hassan" />
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" placeholder="name@example.com" />
+          </div>
+
+          <div class="input-group full-width">
+            <label for="phone">Egyptian mobile number *</label>
+
+            <div class="phone-input">
+              <span>+20</span>
+              <input type="tel" id="phone" placeholder="10 1234 5678" />
+            </div>
+          </div>
+        </div>
+
+        <p class="helper-text">We'll use this number to coordinate your delivery.</p>
+      </div>
+
+      <!-- Shipping Address -->
+      <div class="checkout-card">
+        <h2>
+          <span class="step-number">2</span>
+          Shipping address
+        </h2>
+
+        <div class="form-grid">
+          <div class="input-group">
+            <label for="governorate">Governorate *</label>
+
+            <select id="governorate">
+              <option value="">Select governorate</option>
+              <option>Cairo</option>
+              <option>Alexandria</option>
+              <option>Giza</option>
+              <option>Beheira</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="city">City / District *</label>
+
+            <select id="city">
+              <option value="">Select city</option>
+              <option>Nasr City</option>
+              <option>New Cairo</option>
+              <option>Maadi</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="input-group full-width">
+            <label for="street">Street and building *</label>
+
+            <input type="text" id="street" placeholder="Street name, building number" />
+          </div>
+
+          <div class="input-group full-width">
+            <label for="apartment">Apartment, floor or landmark</label>
+
+            <input type="text" id="apartment" placeholder="Add delivery details (optional)" />
+          </div>
+        </div>
+
+        <!-- Delivery Info -->
+        <div class="delivery-info">
+          <div>
+            <strong>Standard delivery · EGP 85</strong>
+            <p>Estimated delivery within 2–5 business days.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment Method -->
+      <div class="checkout-card">
+        <h2>
+          <span class="step-number">3</span>
+          Payment method
+        </h2>
+
+        <div class="payment-options">
+          <label class="payment-option selected">
+            <input type="radio" name="payment" value="cash" checked />
+
+            <span class="radio-circle"></span>
+
+            <span class="payment-details">
+              <strong>Cash on Delivery</strong>
+              <small>Pay when your order arrives at your door.</small>
+            </span>
+
+            <span class="payment-icon">▣</span>
+          </label>
+
+          <label class="payment-option">
+            <input type="radio" name="payment" value="card" />
+
+            <span class="radio-circle"></span>
+
+            <span class="payment-details">
+              <strong>Credit or debit card</strong>
+              <small>Pay securely online with your Mastercard.</small>
+            </span>
+
+            <span class="payment-icon">▤</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side: Order Summary -->
+    <aside class="order-summary">
+      <h2>Order summary</h2>
+
+      <!-- Product 1 -->
+      <div class="summary-product">
+        <div class="product-image">
+          <!-- Product Image Placeholder -->
+          <span>Image</span>
+        </div>
+
+        <div class="product-info">
+          <strong>The Noura Tote</strong>
+          <small>One size · Qty 1</small>
+        </div>
+
+        <strong class="product-price">EGP 1,250</strong>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="summary-product">
+        <div class="product-image">
+          <!-- Product Image Placeholder -->
+          <span>Image</span>
+        </div>
+
+        <div class="product-info">
+          <strong>Rosewater Shawl</strong>
+          <small>Dusty rose · Qty 1</small>
+        </div>
+
+        <strong class="product-price">EGP 890</strong>
+      </div>
+
+      <!-- Price Details -->
+      <div class="summary-divider"></div>
+
+      <div class="price-row">
+        <span>Subtotal</span>
+        <span>EGP 2,140</span>
+      </div>
+
+      <div class="price-row">
+        <span>Shipping</span>
+        <span>EGP 85</span>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="total-row">
+        <strong>Total</strong>
+        <strong>EGP 2,225</strong>
+      </div>
+
+      <button type="button" class="place-order-btn">
+        Place order
+        <span>↗</span>
+      </button>
+
+      <!-- Security Info -->
+      <div class="secure-info">
+        <span>♧</span>
+        Secure checkout · SSL
+      </div>
+
+      <p class="privacy-text">
+        By placing your order, you agree to our
+        <a href="#">Terms of Service</a>
+        and
+        <a href="#">Privacy Policy</a>.
+      </p>
+    </aside>
+  </div>
+</section>

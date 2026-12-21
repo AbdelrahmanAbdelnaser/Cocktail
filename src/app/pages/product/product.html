@@ -1,4 +1,4 @@
-<header>
+<!-- <header>
   <p>Home / Shop</p>
   <section>
     <p>THE COCTAIL SHOP</p>
@@ -53,5 +53,282 @@
       </div>
     </aside>
     <section class="product"></section>
+  </section>
+</main> -->
+
+<main class="shop-page">
+  <!-- Page Hero -->
+  <section class="shop-hero">
+    <div class="shop-hero-content">
+      <div class="breadcrumb">
+        <span>Home</span>
+        <span class="breadcrumb-separator">/</span>
+        <span>Shop</span>
+      </div>
+
+      <span class="hero-label">THE COCTAIL SHOP</span>
+
+      <h1>Shop handmade</h1>
+
+      <p>Every piece is shaped by hand in Egypt, in small batches and with care.</p>
+    </div>
+  </section>
+
+  <!-- Shop Content -->
+  <section class="shop-container">
+    <!-- Toolbar -->
+    <div class="shop-toolbar">
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input
+          type="text"
+          placeholder="Search handmade pieces..."
+          aria-label="Search handmade pieces"
+        />
+      </div>
+
+      <div class="sort-box">
+        <label for="sort-products">Sort by:</label>
+        <select id="sort-products">
+          <option>Featured</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Newest</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Products Layout -->
+    <div class="shop-layout">
+      <!-- Sidebar Filters -->
+      <aside class="shop-sidebar">
+        <div class="filter-header">
+          <h2>Filters</h2>
+          <button type="button" class="clear-filter">Clear all</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>CATEGORY</h3>
+
+          <label class="filter-option">
+            <input type="checkbox" checked />
+            <span>All products</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Handmade Baby Clothes</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Wedding Accessories</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Scarves &amp; Shawls</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Bags &amp; Accessories</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Home Decorations</span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" />
+            <span>Handmade Gifts</span>
+          </label>
+        </div>
+
+        <div class="filter-group price-filter">
+          <h3>PRICE RANGE</h3>
+
+          <div class="price-range-line">
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="price-inputs">
+            <div class="price-input">EGP 0</div>
+            <div class="price-input">EGP 1,500</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Products Section -->
+      <div class="products-section">
+        <div class="products-header">
+          <span>8 products</span>
+          <span class="all-categories">All categories</span>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <article class="product-card">
+            <div class="product-image">
+              <span class="product-badge">BESTSELLER</span>
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Bags &amp; Accessories</span>
+              <h3>The Noura Tote</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card">
+            <div class="product-image">
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Scarves &amp; Shawls</span>
+              <h3>Rosewater Shawl</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card">
+            <div class="product-image">
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Handmade Baby Clothes</span>
+              <h3>Misk Knit Set</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card">
+            <div class="product-image">
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Wedding Accessories</span>
+              <h3>Layla Pearl Comb</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card">
+            <div class="product-image">
+              <span class="product-badge">NEW</span>
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Home Decorations</span>
+              <h3>Dune Ceramic Set</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card">
+            <div class="product-image">
+              <span class="product-badge">MADE TO ORDER</span>
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Handmade Gifts</span>
+              <h3>Keepsake Embroidery Hoop</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 7 -->
+          <article class="product-card">
+            <div class="product-image">
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Home Decorations</span>
+              <h3>Palm Woven Basket</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 8 -->
+          <article class="product-card">
+            <div class="product-image">
+              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
+              <div class="image-placeholder">
+                <span>Product Image</span>
+              </div>
+            </div>
+
+            <div class="product-info">
+              <span class="product-category">Bags &amp; Accessories</span>
+              <h3>The Amira Pouch</h3>
+              <div class="product-bottom">
+                <span class="product-price">EGP —</span>
+                <span class="product-rating">★ —</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="products-footer">
+          <span>Showing all 8 pieces</span>
+        </div>
+      </div>
+    </div>
   </section>
 </main>

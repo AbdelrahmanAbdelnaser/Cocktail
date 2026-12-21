@@ -1,0 +1,385 @@
+@import '../../../styles.scss';
+
+.about-page {
+  width: 100%;
+  padding: 40px 5.5% 50px;
+  color: $text-primary;
+  background-color: $bg-primary;
+  overflow: hidden;
+}
+
+// Shared styles
+.section-label {
+  display: block;
+  color: $text-third;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+// Image placeholders
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(135deg, rgba(73, 56, 47, 0.08), rgba(145, 77, 56, 0.16)), $bg-secondary;
+
+  border: 1px solid rgba(73, 56, 47, 0.12);
+
+  span {
+    color: $secondary-color;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-align: center;
+  }
+}
+
+// Hero
+.hero-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 55px;
+
+  .hero-content {
+    h1 {
+      font-family: $secondary-font-family;
+      font-size: clamp(48px, 5.5vw, 75px);
+      font-weight: 500;
+      line-height: 0.95;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+      color: $primary-color;
+    }
+
+    p {
+      color: $text-secondary;
+      font-size: 13px;
+      line-height: 1.8;
+      max-width: 370px;
+    }
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+
+    .hero-image {
+      aspect-ratio: 1.25 / 1;
+    }
+
+    .image-caption {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 9px;
+      color: $text-third;
+      font-size: 9px;
+
+      span:last-child {
+        color: $text-secondary;
+      }
+    }
+  }
+}
+
+// Mission
+.mission-section {
+  background-color: $bg-section;
+  padding: 25px 35px;
+  display: grid;
+  grid-template-columns: 0.35fr 1fr;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 55px;
+
+  .mission-title {
+    span {
+      color: $text-third;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+    }
+
+    h2 {
+      font-family: $secondary-font-family;
+      font-size: 29px;
+      line-height: 0.95;
+      font-weight: 500;
+      margin-top: 7px;
+    }
+  }
+
+  p {
+    font-family: $secondary-font-family;
+    font-size: clamp(19px, 2vw, 26px);
+    font-style: italic;
+    line-height: 1.25;
+    color: $secondary-color;
+  }
+}
+
+// Craftsmanship
+.craftsmanship-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 55px;
+
+  .craft-image {
+    .detail-image {
+      aspect-ratio: 1.55 / 1;
+    }
+  }
+
+  .craft-content {
+    h2 {
+      font-family: $secondary-font-family;
+      font-size: clamp(36px, 4vw, 49px);
+      line-height: 0.95;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    p {
+      color: $text-secondary;
+      font-size: 12px;
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+// Values
+.values-section {
+  margin-bottom: 55px;
+
+  .values-heading {
+    margin-bottom: 18px;
+
+    h2 {
+      font-family: $secondary-font-family;
+      font-size: clamp(35px, 4vw, 45px);
+      font-weight: 500;
+      line-height: 1;
+    }
+  }
+
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .value-card {
+    background-color: $bg-card;
+    border: 1px solid $border-color;
+    padding: 20px 18px;
+    min-height: 135px;
+    transition: 0.3s ease;
+
+    &:hover {
+      border-color: $accent-color;
+      transform: translateY(-3px);
+    }
+
+    .value-number {
+      display: block;
+      font-size: 9px;
+      color: $text-third;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-family: $secondary-font-family;
+      font-size: 23px;
+      font-weight: 500;
+      margin-bottom: 7px;
+    }
+
+    p {
+      font-size: 11px;
+      color: $text-secondary;
+      line-height: 1.7;
+    }
+  }
+}
+
+// Collections CTA
+.collections-section {
+  background-color: $primary-color;
+  padding: 25px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  .collections-content {
+    span {
+      color: #d6a18b;
+      font-size: 9px;
+      letter-spacing: 1.5px;
+    }
+
+    h2 {
+      color: $text-white;
+      font-family: $secondary-font-family;
+      font-size: clamp(28px, 3.5vw, 40px);
+      font-weight: 500;
+      margin-top: 5px;
+    }
+  }
+
+  .collections-button {
+    background-color: $bg-card;
+    color: $primary-color;
+    text-decoration: none;
+    padding: 13px 20px;
+    font-size: 11px;
+    white-space: nowrap;
+    transition: 0.3s;
+
+    span {
+      margin-left: 8px;
+    }
+
+    &:hover {
+      background-color: $bg-secondary;
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 992px) {
+  .about-page {
+    padding-inline: 4%;
+  }
+
+  .hero-section {
+    gap: 30px;
+  }
+
+  .craftsmanship-section {
+    gap: 30px;
+  }
+
+  .values-section {
+    .value-card {
+      padding: 15px 12px;
+
+      h3 {
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 30px 5% 40px;
+  }
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+
+    .hero-content {
+      h1 {
+        font-size: 55px;
+      }
+    }
+
+    .hero-image-wrapper {
+      .hero-image {
+        aspect-ratio: 1.3 / 1;
+      }
+    }
+  }
+
+  .mission-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 25px;
+
+    .mission-title {
+      h2 {
+        font-size: 28px;
+      }
+    }
+
+    p {
+      font-size: 22px;
+    }
+  }
+
+  .craftsmanship-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+
+    .craft-content {
+      h2 {
+        font-size: 42px;
+      }
+    }
+  }
+
+  .values-section {
+    .values-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .value-card {
+      min-height: auto;
+      padding: 20px;
+    }
+  }
+
+  .collections-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+
+    .collections-content {
+      h2 {
+        font-size: 32px;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    .hero-content {
+      h1 {
+        font-size: 48px;
+      }
+    }
+  }
+
+  .mission-section {
+    padding: 20px;
+
+    p {
+      font-size: 20px;
+    }
+  }
+
+  .collections-section {
+    .collections-content {
+      h2 {
+        font-size: 29px;
+      }
+    }
+
+    .collections-button {
+      width: 100%;
+      text-align: center;
+    }
+  }
+}
