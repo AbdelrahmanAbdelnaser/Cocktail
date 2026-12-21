@@ -17,10 +17,9 @@
 .categories-hero {
   width: 100%;
   background-color: $bg-secondary;
-  padding: 25px 5% 42px;
+  padding: 48px 72px;
 
   .hero-content {
-    max-width: 1120px;
     margin: 0 auto;
   }
 
@@ -30,12 +29,9 @@
     gap: 9px;
     margin-bottom: 24px;
 
-    font-size: 11px;
+    font-size: $detail-font;
     color: $text-secondary;
-
-    .separator {
-      color: $text-third;
-    }
+    line-height: 15px;
 
     span:last-child {
       color: $text-primary;
@@ -44,19 +40,17 @@
 
   .hero-label {
     display: block;
-    font-size: 9px;
-    letter-spacing: 2px;
+    font-size: $detail-font - 1px;
+    letter-spacing: 19%;
     color: $text-third;
-    margin-bottom: 8px;
   }
 
   h1 {
     font-family: $secondary-font-family;
-    font-size: clamp(36px, 4vw, 48px);
+    font-size: clamp(36px, 4vw, 70px);
     font-weight: 500;
-    line-height: 1.15;
+    line-height: 70px;
     color: $primary-color;
-    margin-bottom: 10px;
   }
 
   p {
@@ -72,15 +66,14 @@
 
 .collections-section {
   width: 100%;
-  max-width: 1120px;
   margin: 0 auto;
-  padding: 48px 28px 65px;
+  padding: 54px 72px 82px;
 }
 
 .collections-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px 20px;
+  gap: 34px 22px;
 }
 
 // ==============================
@@ -128,14 +121,6 @@
     padding: 12px 12px 15px;
   }
 
-  .collection-number {
-    display: block;
-    font-size: 8px;
-    letter-spacing: 1.5px;
-    color: $text-third;
-    margin-bottom: 5px;
-  }
-
   .collection-heading {
     display: flex;
     align-items: center;
@@ -144,7 +129,7 @@
 
     h2 {
       font-family: $secondary-font-family;
-      font-size: clamp(18px, 1.8vw, 23px);
+      font-size: clamp(18px, 1.8vw, 30px);
       font-weight: 500;
       color: $primary-color;
       line-height: 1.2;
@@ -152,15 +137,18 @@
 
     .arrow {
       flex-shrink: 0;
+      height: 17px;
+      width: 17px;
       font-size: 17px;
       color: $text-primary;
       transition: transform 0.3s ease;
+      rotate: -45deg;
     }
   }
 
   p {
-    font-family: $secondary-font-family;
-    font-size: 12px;
+    font-family: $primary-font-family;
+    font-size: $detail-font + 2px;
     color: $text-secondary;
     margin-top: 6px;
     line-height: 1.5;
