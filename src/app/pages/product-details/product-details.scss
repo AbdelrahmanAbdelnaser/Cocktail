@@ -269,7 +269,7 @@
   align-items: center;
   gap: 7px;
 
-  font-size: 10px;
+  font-size: $detail-font + 2px;
   color: $text-secondary;
 
   .stock-dot {
@@ -309,7 +309,7 @@
     }
 
     span {
-      font-size: 11px;
+      font-size: $detail-font;
     }
   }
 
@@ -364,33 +364,28 @@
 // Product Accordions
 // ======================================
 
-.product-accordions {
-  border-top: 1px solid $border-color;
-}
-
 .accordion-item {
-  border-bottom: 1px solid $border-color;
-
   .accordion-heading {
     display: flex;
     align-items: center;
     justify-content: space-between;
 
     h3 {
-      font-size: 11px;
+      font-size: $detail-font + 2px;
       font-weight: 500;
       color: $text-primary;
     }
 
     span {
       font-size: 15px;
-      color: $text-secondary;
+      color: $text-primary;
+      font-weight: 500;
       cursor: pointer;
     }
   }
 
   p {
-    font-size: 10px;
+    font-size: $detail-font + 1px;
     line-height: 1.8;
     color: $text-secondary;
   }
@@ -528,7 +523,7 @@
     }
 
     .related-rating {
-      font-size: 9px;
+      font-size: $detail-font + 1px;
       color: $text-secondary;
     }
   }

@@ -147,6 +147,9 @@ button {
   opacity: 0.5;
   transition: 0.7s;
 }
+.card:hover {
+  z-index: 99;
+}
 
 .collections-body {
   .card {
