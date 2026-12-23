@@ -55,7 +55,11 @@
               "outputHashing": "all"
             },
             "development": {
-              "optimization": false,
+              "optimization": {
+                      "styles": {
+                          "inlineCritical": true
+                                }
+              },
               "extractLicenses": false,
               "sourceMap": true
             }
