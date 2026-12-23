@@ -5,22 +5,25 @@
   <nav>
     <div class="bar-holder">
       <fa-icon class="bars" [icon]="barIcon"></fa-icon>
-      <h1>Cocktail.</h1>
+      <h1 [routerLink]="routes.HOME">Cocktail.</h1>
     </div>
     <ul class="navbar">
-      <li>Shop</li>
-      <li>Collections</li>
-      <li>Our Story</li>
-      <li>Contact</li>
+      <li [routerLink]="routes.PRODUCTS">Shop</li>
+      <li [routerLink]="routes.CATEGORIES">Collections</li>
+      <li [routerLink]="routes.ABOUT">Our Story</li>
+      <li [routerLink]="routes.CONTACT">Contact</li>
     </ul>
     <div class="header-left">
       <span>EN/ العربية</span>
       <div class="header-icons">
-        <fa-icon [icon]="searchIcon"></fa-icon>
-
+        <!-- <a [routerLink]="['/product']" fragment="search"> -->
+        <a [routerLink]="routes.PRODUCTS">
+          <fa-icon [icon]="searchIcon"></fa-icon>
+        </a>
         <fa-icon [icon]="userIcon"></fa-icon>
-
-        <fa-icon [icon]="bagIcon"></fa-icon>
+        <a [routerLink]="routes.CART">
+          <fa-icon [icon]="bagIcon"></fa-icon>
+        </a>
       </div>
     </div>
   </nav>

@@ -1,0 +1,49 @@
+@use '../../../styles.scss' as *;
+
+.not-found {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  background-color: $bg-primary;
+
+  .error-content {
+    max-width: 500px;
+  }
+
+  .error-code {
+    font-family: $secondary-font-family;
+    font-size: 140px;
+    font-weight: 600;
+    line-height: 1;
+    color: $accent-color;
+  }
+
+  h1 {
+    font-family: $secondary-font-family;
+    font-size: 36px;
+    color: $primary-color;
+    margin: 20px 0 12px;
+  }
+
+  p {
+    color: $text-secondary;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+
+  .back-home {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: $primary-color;
+    color: $text-white;
+    text-decoration: none;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: $accent-color;
+    }
+  }
+}

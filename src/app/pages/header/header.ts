@@ -4,10 +4,12 @@ import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faBagShopping, faBars } from '@fortawesome/free-solid-svg-icons';
 import { faSistrix } from '@fortawesome/free-brands-svg-icons';
 import { faUser } from '@fortawesome/free-regular-svg-icons';
+import { RouterLink } from '@angular/router';
+import { ROUTE_TOKENS } from '../../constants/route-tokens';
 
 @Component({
   selector: 'app-header',
-  imports: [FontAwesomeModule],
+  imports: [FontAwesomeModule, RouterLink],
   templateUrl: './header.html',
   styleUrl: './header.scss',
 })
@@ -16,4 +18,5 @@ export class Header {
   userIcon = faUser;
   bagIcon = faBagShopping;
   barIcon = faBars;
+  routes = ROUTE_TOKENS;
 }
