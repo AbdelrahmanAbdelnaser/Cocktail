@@ -34,6 +34,64 @@ thead {
   }
 }
 
+@media (max-width: 768px) {
+  .container {
+    padding: 36px 24px;
+
+    h1 {
+      font-size: 40px;
+    }
+
+    .top-section {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 28px;
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+    }
+
+    .top-section > section {
+      width: 100%;
+    }
+
+    table {
+      width: 100%;
+      table-layout: fixed;
+    }
+  }
+
+  td {
+    padding: 8px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 16px;
+    font-size: 12px;
+
+    h1 {
+      font-size: 34px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .top-section {
+      gap: 22px;
+    }
+
+    table {
+      font-size: 11px;
+    }
+  }
+
+  td {
+    padding: 8px 4px;
+  }
+}
+
 td {
   padding-inline: 10px;
   user-select: none;

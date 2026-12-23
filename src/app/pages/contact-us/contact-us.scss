@@ -265,10 +265,10 @@
 }
 
 // Responsive
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .contact-page {
     .contact-layout {
-      grid-template-columns: 1.5fr 1fr;
+      grid-template-columns: 1fr;
       gap: 20px;
     }
 
@@ -277,6 +277,8 @@
     }
 
     .contact-sidebar {
+      width: 100%;
+
       .whatsapp-card,
       .social-card {
         padding: 20px;

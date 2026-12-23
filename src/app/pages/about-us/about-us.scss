@@ -127,13 +127,17 @@
 
 // Craftsmanship
 .craftsmanship-section {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
   gap: 64px;
 
   .craft-image {
+    min-width: 0;
+
     .detail-image {
       aspect-ratio: 1.55 / 1;
+      height: auto;
     }
   }
 
@@ -141,6 +145,7 @@
     display: flex;
     flex-direction: column;
     gap: 15px;
+    min-width: 0;
 
     h2 {
       font-family: $secondary-font-family;
@@ -294,6 +299,7 @@
 
     .hero-image-wrapper {
       .hero-image {
+        height: auto;
         aspect-ratio: 1.3 / 1;
       }
     }
@@ -314,13 +320,48 @@
       }
     }
 
+    @media (max-width: 425px) {
+      .about-page {
+        padding: 24px 16px 36px;
+        gap: 48px;
+      }
+
+      .hero-section {
+        gap: 20px;
+
+        .hero-content {
+          gap: 16px;
+
+          h1 {
+            font-size: clamp(40px, 11vw, 46px);
+          }
+
+          p {
+            font-size: 16px;
+          }
+        }
+
+        .hero-image-wrapper {
+          .hero-image {
+            aspect-ratio: 1.3 / 1;
+          }
+
+          .image-caption {
+            flex-wrap: wrap;
+            gap: 6px 12px;
+            line-height: 1.4;
+          }
+        }
+      }
+    }
+
     p {
       font-size: 22px;
     }
   }
 
   .craftsmanship-section {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 25px;
 
     .craft-content {
@@ -340,6 +381,10 @@
       min-height: auto;
       padding: 20px;
     }
+  }
+  .collections-button {
+    width: 100%;
+    text-align: center;
   }
 
   .collections-section {
@@ -375,7 +420,7 @@
   .collections-section {
     .collections-content {
       h2 {
-        font-size: 29px;
+        font-size: 20px;
       }
     }
 

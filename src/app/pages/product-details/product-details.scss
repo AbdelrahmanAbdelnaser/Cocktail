@@ -397,7 +397,7 @@
 
 .related-products {
   width: 100%;
-  padding: 58px 72px 80px !important;
+  padding: 58px 72px 80px;
   background-color: $bg-section;
   width: 100%;
   background-color: $bg-section;
@@ -577,6 +577,10 @@
 // ======================================
 
 @media (max-width: 600px) {
+  .product-details-page {
+    padding: 20px 24px 44px;
+    gap: 18px;
+  }
   .breadcrumb {
     padding: 20px 18px;
     font-size: 9px;
@@ -586,7 +590,8 @@
   .product-section {
     grid-template-columns: 1fr;
     gap: 30px;
-
+    display: flex;
+    flex-direction: column;
     padding: 0 18px 40px;
   }
 
@@ -664,6 +669,19 @@
 // ======================================
 
 @media (max-width: 360px) {
+  .product-details-page {
+    padding: 24px 20px 44px;
+    gap: 18px;
+  }
+
+  .product-section {
+    padding: 2%;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
   .purchase-actions {
     .quantity-selector {
       min-width: 72px;

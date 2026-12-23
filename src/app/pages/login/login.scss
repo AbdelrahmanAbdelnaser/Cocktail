@@ -267,10 +267,14 @@
     padding: 30px 20px;
   }
 
+  .visual-section {
+    width: 100%;
+  }
+
   .login-container {
-    grid-template-columns: 1fr;
-    max-width: 500px;
+    display: flex;
     gap: 25px;
+    flex-direction: column;
   }
 
   .image-placeholder {
@@ -279,6 +283,7 @@
 
   .login-form-section {
     padding: 30px 22px;
+    width: 100%;
   }
 }
 
