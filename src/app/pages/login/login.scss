@@ -1,34 +1,29 @@
 @use '../../../styles' as *;
 
-:host {
-  display: block;
-  width: 100%;
-}
-
 .login-page {
   background-color: $bg-primary;
-  padding: 45px 7% 50px;
+  padding: 64px 72px 80px;
 }
 
 .login-container {
   max-width: 1250px;
-  margin: auto;
-
-  display: grid;
-  grid-template-columns: 1fr 1.12fr;
+  display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 35px;
+  gap: 52px;
 }
 
 /* Left Side */
 
 .visual-section {
-  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .image-placeholder {
   width: 100%;
-  height: 270px;
+  height: 392px;
 
   background-color: $bg-secondary;
 
@@ -45,22 +40,24 @@
 
 .image-caption {
   background-color: $bg-section;
-  padding: 17px 20px;
+  padding: 23px 26px 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .caption-label {
   display: block;
   color: $text-third;
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 1.5px;
-  margin-bottom: 8px;
 }
 
 .image-caption h2 {
   color: $primary-color;
   font-family: $secondary-font-family;
-  font-size: 28px;
-  font-weight: 500;
+  font-size: 40px;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -69,62 +66,74 @@
 .login-form-section {
   background-color: $bg-card;
   border: 1px solid $border-color;
+  flex: 1;
 
-  padding: 35px 30px;
+  padding: 45px 48px 42px;
 
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 25px;
 }
 
 .form-content {
   width: 100%;
+  display: flex;
+  gap: 25px;
+  flex-direction: column;
+}
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .section-label {
   display: block;
   color: $text-third;
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 1.5px;
-  margin-bottom: 7px;
 }
 
 .form-content h1 {
   color: $primary-color;
   font-family: $secondary-font-family;
-  font-size: clamp(32px, 3.5vw, 43px);
-  font-weight: 500;
+  font-size: clamp(32px, 3.5vw, 62px);
+  font-weight: 600;
   line-height: 1.1;
-  margin-bottom: 7px;
 }
 
 .description {
   color: $text-secondary;
-  font-size: 10px;
+  font-size: 15px;
   line-height: 1.6;
   margin-bottom: 20px;
 }
 
 /* Inputs */
+.inputs-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
 
 .input-group {
   display: flex;
   flex-direction: column;
-  gap: 7px;
-  margin-bottom: 13px;
+  gap: 8px;
 }
 
 .input-group label {
   color: $text-primary;
-  font-size: 10px;
-  font-weight: 500;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .input-group input {
   width: 100%;
-  height: 36px;
+  height: 48px;
 
-  padding: 8px 10px;
+  padding-inline: 14px;
 
   background-color: $bg-card;
   border: 1px solid $border-color;
@@ -132,14 +141,14 @@
 
   color: $text-primary;
   font-family: $primary-font-family;
-  font-size: 10px;
+  font-size: 14px;
 
   transition: 0.3s;
 
   &::placeholder {
     color: $text-secondary;
     opacity: 0.7;
-    font-size: 9px;
+    font-size: 14px;
   }
 
   &:focus {
@@ -164,7 +173,7 @@
   right: 10px;
 
   color: $text-third;
-  font-size: 9px;
+  font-size: 12px;
 
   cursor: pointer;
 }
@@ -174,13 +183,13 @@
 .forgot-password {
   display: flex;
   justify-content: flex-end;
-  margin-top: -3px;
-  margin-bottom: 16px;
+  margin-bottom: 15px;
 
   a {
     color: $text-third;
-    font-size: 10px;
+    font-size: 13px;
     text-decoration: underline;
+    cursor: pointer;
 
     transition: 0.3s;
 
@@ -194,28 +203,13 @@
 /* Login Button */
 
 .login-btn {
+  @extend %main-button;
+
   width: 100%;
-  height: 38px;
-
-  background-color: $primary-color;
-  color: $text-white;
-
-  border-radius: 2px;
-
-  font-family: $primary-font-family;
-  font-size: 10px;
-
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-
-  cursor: pointer;
-  transition: 0.3s;
-
-  &:hover {
-    background-color: $accent-color;
-  }
 }
 
 /* Register Link */
@@ -223,23 +217,21 @@
 .register-link {
   border-top: 1px solid $border-color;
 
-  margin-top: 15px;
-  padding-top: 13px;
-
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 5px;
+  padding-top: 25px;
 
   span {
     color: $text-secondary;
-    font-size: 9px;
+    font-size: 13px;
   }
 
   a {
     color: $text-third;
-    font-family: $secondary-font-family;
-    font-size: 12px;
+    font-family: $primary-font-family;
+    font-size: 13px;
     text-decoration: underline;
 
     &:hover {

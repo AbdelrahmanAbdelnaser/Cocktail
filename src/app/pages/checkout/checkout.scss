@@ -1,74 +1,50 @@
 @use '../../../styles' as *;
 
-:host {
-  display: block;
-  width: 100%;
-}
-
 .checkout-page {
   width: 100%;
   background-color: $bg-primary;
-  padding: 25px 7% 60px;
+  padding: 36px 72px 84px;
   max-width: 1500px;
   margin: auto;
 }
 
-/* Breadcrumb */
-
 .breadcrumb {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  margin-bottom: 10px;
-
-  font-size: 10px;
+  font-size: 12px !important;
   color: $text-secondary;
-
-  a {
-    color: $text-secondary;
-    text-decoration: none;
-
-    &:hover {
-      color: $accent-color;
-    }
-  }
-
-  span:last-child {
-    color: $primary-color;
-  }
 }
 
 /* Heading */
 
 .checkout-heading {
-  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
 
   h1 {
     color: $primary-color;
     font-family: $secondary-font-family;
-    font-size: 43px;
-    font-weight: 500;
+    font-size: 68px;
+    font-weight: 600;
     line-height: 1;
-    margin-bottom: 7px;
   }
 
   p {
     color: $text-secondary;
-    font-size: 10px;
+    font-size: 14px;
   }
 }
 
 .checkout-steps {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 12px;
-
-  font-size: 9px;
+  gap: 15px;
+  padding-block: 4px;
+  font-size: 12px;
   color: $text-secondary;
 
   .active {
-    color: $primary-color;
+    color: $text-secondary;
     font-weight: 600;
   }
 }
@@ -79,50 +55,32 @@
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(240px, 0.9fr);
   align-items: start;
-  gap: 18px;
+  gap: 40px;
 }
 
 .checkout-form {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 18px;
 }
 
 /* Cards */
 
 .checkout-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
   background-color: $bg-card;
   border: 1px solid $border-color;
-  padding: 13px 15px;
+  padding: 23px 24px;
 
   h2 {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-
     color: $primary-color;
     font-family: $secondary-font-family;
-    font-size: 22px;
-    font-weight: 500;
-
-    margin-bottom: 13px;
+    font-size: 33px;
+    font-weight: 600;
   }
-}
-
-.step-number {
-  width: 19px;
-  height: 19px;
-
-  border-radius: 50%;
-  background-color: $bg-section;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  color: $primary-color;
-  font-family: $primary-font-family;
-  font-size: 9px;
 }
 
 /* Form Grid */
@@ -130,7 +88,7 @@
 .form-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px 12px;
+  gap: 16px 18px;
 }
 
 .input-group {
@@ -140,26 +98,20 @@
 
   label {
     color: $text-primary;
-    font-size: 9px;
-    font-weight: 500;
+    font-size: 12px;
+    font-weight: 600;
   }
 
   input,
   select {
-    width: 100%;
-    height: 34px;
-
-    padding: 7px 9px;
-
     border: 1px solid $border-color;
     border-radius: 2px;
-
     background-color: $bg-card;
-    color: $text-primary;
-
     font-family: $primary-font-family;
-    font-size: 9px;
-
+    padding: 11px;
+    color: $text-primary;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
     transition: 0.3s;
 
     &:focus {
@@ -167,7 +119,7 @@
     }
 
     &::placeholder {
-      color: $text-secondary;
+      color: #796459;
       opacity: 0.7;
     }
   }
@@ -187,7 +139,6 @@
   display: flex;
   align-items: center;
 
-  height: 34px;
   border: 1px solid $border-color;
 
   background-color: $bg-card;
@@ -195,7 +146,8 @@
   span {
     padding: 0 10px;
     color: $text-secondary;
-    font-size: 9px;
+    font-size: 13px;
+    font-weight: 600;
 
     border-right: 1px solid $border-color;
   }
@@ -214,29 +166,27 @@
 
 .helper-text {
   color: $text-secondary;
-  font-size: 8px;
-  margin-top: 8px;
+  font-size: 11px;
 }
 
 /* Delivery Info */
 
 .delivery-info {
-  margin-top: 12px;
-  padding: 10px;
+  padding: 8px 11px;
 
-  background-color: $bg-section;
+  background-color: $bg-primary;
   border: 1px solid $border-color;
 
   strong {
     color: $primary-color;
-    font-size: 9px;
-    font-weight: 500;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 2px;
   }
 
   p {
     color: $text-secondary;
-    font-size: 8px;
-    margin-top: 4px;
+    font-size: 11px;
   }
 }
 
@@ -245,7 +195,7 @@
 .payment-options {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 18px;
 }
 
 .payment-option {
@@ -255,7 +205,7 @@
   align-items: center;
   gap: 9px;
 
-  padding: 7px 9px;
+  padding: 10px;
 
   border: 1px solid $border-color;
   background-color: $bg-card;
@@ -268,7 +218,7 @@
   }
 
   &.selected {
-    background-color: $bg-section;
+    background-color: #faf0eb;
     border-color: $accent-color;
   }
 
@@ -315,19 +265,19 @@
 
   strong {
     color: $text-primary;
-    font-size: 9px;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 600;
   }
 
   small {
     color: $text-secondary;
-    font-size: 8px;
+    font-size: 11px;
   }
 }
 
 .payment-icon {
   color: $text-secondary;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 /* Order Summary */
@@ -335,8 +285,12 @@
 .order-summary {
   background-color: $bg-card;
   border: 1px solid $border-color;
+  width: 394px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 
-  padding: 14px 12px;
+  padding: 23px 24px;
 
   position: sticky;
   top: 20px;
@@ -344,9 +298,8 @@
   h2 {
     color: $primary-color;
     font-family: $secondary-font-family;
-    font-size: 23px;
-    font-weight: 500;
-    margin-bottom: 12px;
+    font-size: 35px;
+    font-weight: 600;
   }
 }
 
@@ -355,14 +308,12 @@
 .summary-product {
   display: flex;
   align-items: center;
-  gap: 7px;
-
-  margin-bottom: 10px;
+  gap: 10px;
 }
 
 .product-image {
-  width: 42px;
-  height: 42px;
+  width: 50px;
+  height: 60px;
 
   flex-shrink: 0;
 
@@ -388,20 +339,20 @@
 
   strong {
     color: $text-primary;
-    font-size: 9px;
-    font-weight: 500;
+    font-size: 18px;
+    font-weight: 600;
   }
 
   small {
     color: $text-secondary;
-    font-size: 8px;
+    font-size: 11px;
   }
 }
 
 .product-price {
   color: $text-primary;
-  font-size: 9px;
-  font-weight: 500;
+  font-size: 12px;
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -411,7 +362,6 @@
   width: 100%;
   height: 1px;
   background-color: $border-color;
-  margin: 12px 0;
 }
 
 /* Prices */
@@ -421,11 +371,10 @@
   align-items: center;
   justify-content: space-between;
 
-  margin-bottom: 9px;
-
   span {
     color: $text-secondary;
-    font-size: 9px;
+    font-size: 13px;
+    font-weight: 600;
   }
 
   span:last-child {
@@ -440,7 +389,7 @@
 
   strong {
     color: $primary-color;
-    font-size: 11px;
+    font-size: 15px;
     font-weight: 600;
   }
 }
@@ -448,30 +397,12 @@
 /* Place Order */
 
 .place-order-btn {
-  width: 100%;
-  height: 36px;
-
-  margin-top: 12px;
-
-  background-color: $primary-color;
-  color: $text-white;
-
-  font-family: $primary-font-family;
-  font-size: 9px;
+  @extend %main-button;
 
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-
-  border-radius: 2px;
-  cursor: pointer;
-
-  transition: 0.3s;
-
-  &:hover {
-    background-color: $accent-color;
-  }
 }
 
 /* Security */
@@ -483,22 +414,24 @@
   gap: 5px;
 
   color: $text-secondary;
-  font-size: 8px;
-
-  margin-top: 10px;
+  font-size: 11px;
 }
 
 .privacy-text {
   color: $text-secondary;
-  font-size: 8px;
+  font-size: 11px;
   line-height: 1.5;
 
   text-align: center;
-  margin-top: 8px;
 
   a {
     color: $text-third;
     text-decoration: underline;
+
+    &:hover {
+      color: $accent-color;
+      text-decoration: none;
+    }
   }
 }
 

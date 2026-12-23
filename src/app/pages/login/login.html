@@ -16,40 +16,42 @@
     <!-- Right Side -->
     <div class="login-form-section">
       <div class="form-content">
-        <span class="section-label">THE COCTAIL ACCOUNT</span>
-
-        <h1>Welcome back</h1>
-
-        <p class="description">Sign in to see your orders and pick up where you left off.</p>
+        <div class="section-heading">
+          <span class="section-label">THE COCTAIL ACCOUNT</span>
+          <h1>Welcome back</h1>
+          <p class="description">Sign in to see your orders and pick up where you left off.</p>
+        </div>
 
         <form>
-          <!-- Email -->
-          <div class="input-group">
-            <label for="email">Email address</label>
+          <div class="inputs-group">
+            <!-- Email -->
 
-            <input type="email" id="email" placeholder="you@example.com" />
-          </div>
+            <div class="input-group">
+              <label for="email">Email address</label>
 
-          <!-- Password -->
-          <div class="input-group">
-            <label for="password">Password</label>
-
-            <div class="password-wrapper">
-              <input type="password" id="password" placeholder="Enter your password" />
-
-              <span class="show-password">Show</span>
+              <input type="email" id="email" placeholder="you@example.com" />
             </div>
-          </div>
 
-          <!-- Forgot Password -->
-          <div class="forgot-password">
-            <a routerLink="/forget-password"> Forgot password? </a>
+            <!-- Password -->
+            <div class="input-group">
+              <label for="password">Password</label>
+
+              <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Enter your password" />
+
+                <span class="show-password">Show</span>
+              </div>
+            </div>
+            <!-- Forgot Password -->
+            <div class="forgot-password">
+              <a routerLink="/forget-password"> Forgot password? </a>
+            </div>
           </div>
 
           <!-- Login Button -->
           <button type="button" class="login-btn">
             Sign in
-            <span>↗</span>
+            <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
           </button>
         </form>
 

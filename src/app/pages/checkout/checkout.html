@@ -1,15 +1,7 @@
 <section class="checkout-page">
-  <!-- Breadcrumb -->
-  <div class="breadcrumb">
-    <a routerLink="/">Home</a>
-    <span>/</span>
-    <a routerLink="/cart">Shopping cart</a>
-    <span>/</span>
-    <span>Checkout</span>
-  </div>
-
   <!-- Page Heading -->
   <div class="checkout-heading">
+    <p class="breadcrumb">Home / Shopping cart / Checkout</p>
     <h1>Checkout</h1>
     <p>One last step before your handcrafted pieces are on their way.</p>
 
@@ -27,10 +19,7 @@
     <div class="checkout-form">
       <!-- Contact Information -->
       <div class="checkout-card">
-        <h2>
-          <span class="step-number">1</span>
-          Contact information
-        </h2>
+        <h2>Contact information</h2>
 
         <div class="form-grid">
           <div class="input-group">
@@ -58,10 +47,7 @@
 
       <!-- Shipping Address -->
       <div class="checkout-card">
-        <h2>
-          <span class="step-number">2</span>
-          Shipping address
-        </h2>
+        <h2>Shipping address</h2>
 
         <div class="form-grid">
           <div class="input-group">
@@ -113,10 +99,7 @@
 
       <!-- Payment Method -->
       <div class="checkout-card">
-        <h2>
-          <span class="step-number">3</span>
-          Payment method
-        </h2>
+        <h2>Payment method</h2>
 
         <div class="payment-options">
           <label class="payment-option selected">
@@ -129,7 +112,7 @@
               <small>Pay when your order arrives at your door.</small>
             </span>
 
-            <span class="payment-icon">▣</span>
+            <span class="payment-icon"><fa-icon [icon]="cashIcon"></fa-icon></span>
           </label>
 
           <label class="payment-option">
@@ -142,7 +125,7 @@
               <small>Pay securely online with your Mastercard.</small>
             </span>
 
-            <span class="payment-icon">▤</span>
+            <span class="payment-icon"><fa-icon [icon]="creditIcon"></fa-icon></span>
           </label>
         </div>
       </div>
@@ -204,13 +187,13 @@
 
       <button type="button" class="place-order-btn">
         Place order
-        <span>↗</span>
+        <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
       </button>
 
       <!-- Security Info -->
       <div class="secure-info">
-        <span>♧</span>
-        Secure checkout · SSL
+        <span><fa-icon [icon]="lockIcon"></fa-icon></span>
+        Secure checkout · EGP
       </div>
 
       <p class="privacy-text">

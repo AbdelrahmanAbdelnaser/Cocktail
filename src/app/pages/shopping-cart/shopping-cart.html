@@ -1,15 +1,7 @@
 <section class="shopping-cart-page">
-  <!-- Breadcrumb -->
-  <div class="breadcrumb">
-    <a routerLink="/">Home</a>
-    <span>/</span>
-    <a routerLink="/shop">Shop</a>
-    <span>/</span>
-    <span>Shopping cart</span>
-  </div>
-
   <!-- Page Heading -->
   <div class="cart-heading">
+    <p class="breadcrumb">Home / Shop / Shopping cart</p>
     <div class="title-wrapper">
       <h1>Shopping cart</h1>
       <span class="cart-count">02</span>
@@ -84,7 +76,7 @@
 
       <!-- Continue Shopping -->
       <a routerLink="/shop" class="continue-shopping">
-        <span>←</span>
+        <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
         Continue shopping
       </a>
     </div>
@@ -92,6 +84,8 @@
     <!-- Right Side: Order Summary -->
     <aside class="order-summary">
       <h2>Order summary</h2>
+
+      <div class="summary-divider"></div>
 
       <div class="summary-row">
         <span>Subtotal · 2 items</span>
@@ -114,11 +108,11 @@
 
       <a routerLink="/checkout" class="checkout-btn">
         Proceed to checkout
-        <span>↗</span>
+        <span>-></span>
       </a>
 
       <div class="payment-note">
-        <span>♧</span>
+        <span><fa-icon [icon]="shieldIcon"></fa-icon></span>
         Secure checkout · Cash on Delivery
       </div>
     </aside>
