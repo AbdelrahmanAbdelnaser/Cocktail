@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "Coctail": {
+    "Cocktail": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -66,10 +66,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Coctail:build:production"
+              "buildTarget": "Cocktail:build:production"
             },
             "development": {
-              "buildTarget": "Coctail:build:development"
+              "buildTarget": "Cocktail:build:development"
             }
           },
           "defaultConfiguration": "development"

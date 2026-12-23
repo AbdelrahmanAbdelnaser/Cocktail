@@ -36,5 +36,5 @@ import { ProductDetails } from './pages/product-details/product-details';
   styleUrl: './app.scss',
 })
 export class App {
-  protected readonly title = signal('Coctail');
+  protected readonly title = signal('Cocktail');
 }
