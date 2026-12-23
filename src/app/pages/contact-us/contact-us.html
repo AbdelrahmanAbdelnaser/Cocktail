@@ -1,8 +1,7 @@
 <section class="contact-page">
   <!-- Hero -->
   <div class="contact-hero">
-    <div class="breadcrumb">HERE TO HELP <span>/</span> CONTACT</div>
-
+    <p class="breadcrumb">HERE TO HELP / CONTACT</p>
     <h1>Let's talk.</h1>
 
     <p>
@@ -17,61 +16,60 @@
   <div class="contact-layout">
     <!-- Contact Form -->
     <div class="contact-form-card">
-      <h2>Send us a message</h2>
+      <div class="contact-form-card-head">
+        <h2>Send us a message</h2>
+        <p class="form-subtitle">All fields are required unless marked optional.</p>
+      </div>
 
-      <p class="form-subtitle">All fields are required unless marked optional.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full name</label>
 
-      <form>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="fullName">Full name</label>
-
-            <input id="fullName" type="text" placeholder="Your first and last name" />
-          </div>
-
-          <div class="form-group">
-            <label for="email">Email address</label>
-
-            <input id="email" type="email" placeholder="you@example.com" />
-          </div>
+          <input id="fullName" type="text" placeholder="Your first and last name" />
         </div>
 
         <div class="form-group">
-          <label for="topic">What can we help with?</label>
+          <label for="email">Email address</label>
 
-          <div class="select-wrapper">
-            <select id="topic">
-              <option value="" selected disabled>Select a topic</option>
-
-              <option>Order inquiry</option>
-              <option>Custom order</option>
-              <option>Product question</option>
-              <option>Gift assistance</option>
-              <option>Delivery & returns</option>
-              <option>Other</option>
-            </select>
-
-            <span class="select-arrow">⌄</span>
-          </div>
+          <input id="email" type="email" placeholder="you@example.com" />
         </div>
+      </div>
 
-        <div class="form-group">
-          <label for="orderNumber"> Order number (optional) </label>
+      <div class="form-group">
+        <label for="topic">What can we help with?</label>
 
-          <input id="orderNumber" type="text" placeholder="e.g. CT-1042" />
+        <div class="select-wrapper">
+          <select id="topic">
+            <option value="" selected disabled>Select a topic</option>
+
+            <option>Order inquiry</option>
+            <option>Custom order</option>
+            <option>Product question</option>
+            <option>Gift assistance</option>
+            <option>Delivery & returns</option>
+            <option>Other</option>
+          </select>
+
+          <span class="select-arrow">⌄</span>
         </div>
+      </div>
 
-        <div class="form-group message-group">
-          <label for="message">Your message</label>
+      <div class="form-group">
+        <label for="orderNumber"> Order number (optional) </label>
 
-          <textarea id="message" placeholder="Tell us how we can help..."></textarea>
-        </div>
+        <input id="orderNumber" type="text" placeholder="e.g. CT-1042" />
+      </div>
 
-        <button type="button" class="submit-btn">
-          Send message
-          <span>↗</span>
-        </button>
-      </form>
+      <div class="form-group message-group">
+        <label for="message">Your message</label>
+
+        <textarea id="message" placeholder="Tell us how we can help..."></textarea>
+      </div>
+
+      <button type="button" class="submit-btn">
+        Send message
+        <span>↗</span>
+      </button>
     </div>
 
     <!-- Sidebar -->
