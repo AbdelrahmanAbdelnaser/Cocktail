@@ -40,6 +40,14 @@
           },
           "configurations": {
             "production": {
+              "optimization": {
+                "scripts": true,
+                "styles": {
+                  "minify": true,
+                  "inlineCritical": true
+                },
+                "fonts": false
+              },
               "budgets": [
                 {
                   "type": "initial",
@@ -56,9 +64,9 @@
             },
             "development": {
               "optimization": {
-                      "styles": {
-                          "inlineCritical": true
-                                }
+                "styles": {
+                  "inlineCritical": true
+                }
               },
               "extractLicenses": false,
               "sourceMap": true
