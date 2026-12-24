@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { faBagShopping, faBars } from '@fortawesome/free-solid-svg-icons';
@@ -19,4 +19,10 @@ export class Header {
   bagIcon = faBagShopping;
   barIcon = faBars;
   routes = ROUTE_TOKENS;
+
+  isListOpen = signal(false);
+
+  showList(event: MouseEvent) {
+    this.isListOpen.update((value) => !value);
+  }
 }

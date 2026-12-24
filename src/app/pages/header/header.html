@@ -4,9 +4,27 @@
   </div>
   <nav>
     <div class="bar-holder">
-      <fa-icon class="bars" [icon]="barIcon"></fa-icon>
+      <div class="bar-holding">
+        <fa-icon
+          class="bars"
+          [icon]="barIcon"
+          (click)="showList($event)"
+          [class.rotate]="isListOpen()"
+        >
+        </fa-icon>
+
+        @if (isListOpen()) {
+          <ul class="nav-list">
+            <li [routerLink]="routes.PRODUCTS">Shop</li>
+            <li [routerLink]="routes.CATEGORIES">Collections</li>
+            <li [routerLink]="routes.ABOUT">Our Story</li>
+            <li [routerLink]="routes.CONTACT">Contact</li>
+          </ul>
+        }
+      </div>
       <h1 [routerLink]="routes.HOME">Cocktail.</h1>
     </div>
+
     <ul class="navbar">
       <li [routerLink]="routes.PRODUCTS">Shop</li>
       <li [routerLink]="routes.CATEGORIES">Collections</li>
@@ -17,13 +35,9 @@
       <span>EN/ العربية</span>
       <div class="header-icons">
         <!-- <a [routerLink]="['/product']" fragment="search"> -->
-        <a [routerLink]="routes.PRODUCTS">
-          <fa-icon [icon]="searchIcon"></fa-icon>
-        </a>
-        <fa-icon [icon]="userIcon"></fa-icon>
-        <a [routerLink]="routes.CART">
-          <fa-icon [icon]="bagIcon"></fa-icon>
-        </a>
+        <fa-icon [routerLink]="routes.PRODUCTS" [icon]="searchIcon"></fa-icon>
+        <fa-icon [routerLink]="routes.LOGIN" [icon]="userIcon"></fa-icon>
+        <fa-icon [routerLink]="routes.CART" [icon]="bagIcon"></fa-icon>
       </div>
     </div>
   </nav>
