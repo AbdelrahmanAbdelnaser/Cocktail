@@ -109,7 +109,7 @@
 
       <p class="shipping-note">Shipping is confirmed at checkout.</p>
 
-      <a routerLink="/checkout" class="checkout-btn">
+      <a [routerLink]="['/', routes.CHECKOUT]" class="checkout-btn">
         Proceed to checkout
         <span>-></span>
       </a>

@@ -1,7 +1,11 @@
 <section class="checkout-page">
   <!-- Page Heading -->
   <div class="checkout-heading">
-    <p class="breadcrumb">Home / Shopping cart / Checkout</p>
+    <div class="breadcrumb">
+      <span [routerLink]="['/', routes.HOME]">Home</span> /
+      <span [routerLink]="['/', routes.CART]">Shopping cart</span> /
+      <span>Checkout</span>
+    </div>
     <h1>Checkout</h1>
     <p>One last step before your handcrafted pieces are on their way.</p>
 
@@ -198,9 +202,9 @@
 
       <p class="privacy-text">
         By placing your order, you agree to our
-        <a href="#">Terms of Service</a>
+        <a href="">Terms of Service</a>
         and
-        <a href="#">Privacy Policy</a>.
+        <a href="">Privacy Policy</a>.
       </p>
     </aside>
   </div>

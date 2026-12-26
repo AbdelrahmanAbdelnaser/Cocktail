@@ -6,11 +6,16 @@
   padding: 36px 72px 84px;
   max-width: 1500px;
   margin: auto;
+  user-select: none;
 }
 
 .breadcrumb {
   font-size: 12px !important;
   color: $text-secondary;
+
+  span {
+    cursor: pointer;
+  }
 }
 
 /* Heading */
