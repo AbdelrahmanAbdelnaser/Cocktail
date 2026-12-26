@@ -2,7 +2,7 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowTrendUp } from '@fortawesome/free-solid-svg-icons';
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
-import { RouterLink } from '@angular/router';
+import { Route, Router, RouterLink } from '@angular/router';
 import { ProductService } from '../../core/services/product.service';
 import { IProduct } from '../../../../product.interface';
 @Component({
@@ -12,8 +12,9 @@ import { IProduct } from '../../../../product.interface';
   styleUrl: './home.scss',
 })
 export class Home {
-  route = ROUTE_TOKENS;
+  routePath = ROUTE_TOKENS;
   trendArrow = faArrowTrendUp;
+  private readonly route = inject(Router);
   private readonly productService = inject(ProductService);
   private readonly products = this.productService.getProduct();
   screenWidth = signal(window.innerWidth);
@@ -44,5 +45,9 @@ export class Home {
 
   randomProducts(product: IProduct[], times: number): IProduct[] {
     return [...product].sort(() => Math.random() - 0.5).slice(0, times);
+  }
+
+  getProductDetails(id: number) {
+    this.route.navigate([this.routePath.PRODUCTS, id]);
   }
 }

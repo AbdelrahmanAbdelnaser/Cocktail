@@ -1,7 +1,8 @@
 export const ROUTE_TOKENS = {
   HOME: 'home',
   ABOUT: 'about',
-  PRODUCTS: 'product',
+  PRODUCTS: 'products',
+  PRODUCTDETAILS: 'productDetails',
   CATEGORIES: 'categories',
   CHECKOUT: 'checkout',
   CONFIRMATION: 'confirmation',

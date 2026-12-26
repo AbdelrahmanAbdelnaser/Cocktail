@@ -15,5 +15,5 @@ import { RouterLink } from '@angular/router';
 export class Product {
   searchIcon = faMagnifyingGlass;
   angelDown = faAngleDown;
-  route = ROUTE_TOKENS;
+  routePath = ROUTE_TOKENS;
 }

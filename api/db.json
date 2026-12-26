@@ -26,10 +26,22 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 18,
-          "sizes": ["0-3M", "3-6M", "6-12M"],
-          "colors": ["Beige", "Ivory", "Cream"],
-          "materials": ["Cotton", "Soft Yarn"],
-          "createdAt": "2026-12-20"
+          "sizes": [
+            "0-3M",
+            "3-6M",
+            "6-12M"
+          ],
+          "colors": [
+            "Beige",
+            "Ivory",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton",
+            "Soft Yarn"
+          ],
+          "createdAt": "2026-12-20",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 2,
@@ -46,10 +58,20 @@
           "isFeatured": true,
           "rating": 4.8,
           "reviewsCount": 12,
-          "sizes": ["Newborn", "0-3M", "3-6M"],
-          "colors": ["Beige", "Cream"],
-          "materials": ["Cotton Yarn"],
-          "createdAt": "2026-12-19"
+          "sizes": [
+            "Newborn",
+            "0-3M",
+            "3-6M"
+          ],
+          "colors": [
+            "Beige",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-19",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 3,
@@ -66,10 +88,21 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 21,
-          "sizes": ["Newborn", "0-3M", "3-6M"],
-          "colors": ["Ivory", "Beige"],
-          "materials": ["Cotton", "Wool"],
-          "createdAt": "2026-12-18"
+          "sizes": [
+            "Newborn",
+            "0-3M",
+            "3-6M"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wool"
+          ],
+          "createdAt": "2026-12-18",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 4,
@@ -86,10 +119,20 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 9,
-          "sizes": ["0-3M", "3-6M", "6-12M"],
-          "colors": ["Cream", "Beige"],
-          "materials": ["Cotton Yarn"],
-          "createdAt": "2026-12-17"
+          "sizes": [
+            "0-3M",
+            "3-6M",
+            "6-12M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-17",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 5,
@@ -106,10 +149,19 @@
           "isFeatured": false,
           "rating": 4.6,
           "reviewsCount": 7,
-          "sizes": ["Newborn", "0-6M"],
-          "colors": ["Beige", "Ivory"],
-          "materials": ["Soft Cotton"],
-          "createdAt": "2026-12-16"
+          "sizes": [
+            "Newborn",
+            "0-6M"
+          ],
+          "colors": [
+            "Beige",
+            "Ivory"
+          ],
+          "materials": [
+            "Soft Cotton"
+          ],
+          "createdAt": "2026-12-16",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 6,
@@ -126,10 +178,19 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 14,
-          "sizes": ["Newborn", "0-3M"],
-          "colors": ["Cream", "Beige"],
-          "materials": ["Cotton Yarn"],
-          "createdAt": "2026-12-15"
+          "sizes": [
+            "Newborn",
+            "0-3M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-15",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 7,
@@ -146,10 +207,19 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 16,
-          "sizes": ["One Size"],
-          "colors": ["Ivory", "Cream"],
-          "materials": ["Cotton", "Lace"],
-          "createdAt": "2026-12-14"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton",
+            "Lace"
+          ],
+          "createdAt": "2026-12-14",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 8,
@@ -166,10 +236,20 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 11,
-          "sizes": ["S", "M", "L"],
-          "colors": ["Ivory", "Beige"],
-          "materials": ["Cotton Thread"],
-          "createdAt": "2026-12-13"
+          "sizes": [
+            "S",
+            "M",
+            "L"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Thread"
+          ],
+          "createdAt": "2026-12-13",
+          "category": "Wedding Accessories"
         },
         {
           "id": 9,
@@ -186,10 +266,18 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 8,
-          "sizes": ["One Size"],
-          "colors": ["Cream", "Ivory"],
-          "materials": ["Cotton"],
-          "createdAt": "2026-12-12"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Cream",
+            "Ivory"
+          ],
+          "materials": [
+            "Cotton"
+          ],
+          "createdAt": "2026-12-12",
+          "category": "Wedding Accessories"
         },
         {
           "id": 10,
@@ -206,10 +294,21 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 19,
-          "sizes": ["0-3M", "3-6M", "6-12M"],
-          "colors": ["Ivory", "Cream"],
-          "materials": ["Cotton", "Satin"],
-          "createdAt": "2026-12-11"
+          "sizes": [
+            "0-3M",
+            "3-6M",
+            "6-12M"
+          ],
+          "colors": [
+            "Ivory",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton",
+            "Satin"
+          ],
+          "createdAt": "2026-12-11",
+          "category": "Handmade Baby Clothes"
         },
         {
           "id": 11,
@@ -226,10 +325,19 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 25,
-          "sizes": ["One Size"],
-          "colors": ["Beige", "Taupe", "Cream"],
-          "materials": ["Cotton Yarn"],
-          "createdAt": "2026-12-10"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Taupe",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-10",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 12,
@@ -246,10 +354,19 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 13,
-          "sizes": ["One Size"],
-          "colors": ["Beige", "Oatmeal"],
-          "materials": ["Acrylic Yarn", "Wool"],
-          "createdAt": "2026-12-09"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Oatmeal"
+          ],
+          "materials": [
+            "Acrylic Yarn",
+            "Wool"
+          ],
+          "createdAt": "2026-12-09",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 13,
@@ -266,10 +383,18 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 10,
-          "sizes": ["One Size"],
-          "colors": ["Ivory", "Beige"],
-          "materials": ["Cotton"],
-          "createdAt": "2026-12-08"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton"
+          ],
+          "createdAt": "2026-12-08",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 14,
@@ -286,10 +411,19 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 20,
-          "sizes": ["One Size"],
-          "colors": ["Cream", "Beige"],
-          "materials": ["Merino Wool", "Cotton"],
-          "createdAt": "2026-12-07"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Merino Wool",
+            "Cotton"
+          ],
+          "createdAt": "2026-12-07",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 15,
@@ -306,10 +440,18 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 15,
-          "sizes": ["One Size"],
-          "colors": ["Beige", "Ivory"],
-          "materials": ["Cotton Thread"],
-          "createdAt": "2026-12-06"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Ivory"
+          ],
+          "materials": [
+            "Cotton Thread"
+          ],
+          "createdAt": "2026-12-06",
+          "category": "Scarves & Shawls"
         },
         {
           "id": 16,
@@ -326,10 +468,19 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 17,
-          "sizes": ["One Size"],
-          "colors": ["Cream", "Beige"],
-          "materials": ["Cotton Yarn", "Wood"],
-          "createdAt": "2026-12-05"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn",
+            "Wood"
+          ],
+          "createdAt": "2026-12-05",
+          "category": "Bags & Accessories"
         },
         {
           "id": 17,
@@ -346,10 +497,19 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 22,
-          "sizes": ["One Size"],
-          "colors": ["Beige", "Sand"],
-          "materials": ["Cotton", "Leather"],
-          "createdAt": "2026-12-04"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Sand"
+          ],
+          "materials": [
+            "Cotton",
+            "Leather"
+          ],
+          "createdAt": "2026-12-04",
+          "category": "Bags & Accessories"
         },
         {
           "id": 18,
@@ -366,10 +526,18 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 12,
-          "sizes": ["One Size"],
-          "colors": ["Camel", "Beige"],
-          "materials": ["Cotton Yarn"],
-          "createdAt": "2026-12-03"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Camel",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-03",
+          "category": "Bags & Accessories"
         },
         {
           "id": 19,
@@ -386,10 +554,18 @@
           "isFeatured": false,
           "rating": 4.6,
           "reviewsCount": 8,
-          "sizes": ["One Size"],
-          "colors": ["Beige", "Cream"],
-          "materials": ["Cotton"],
-          "createdAt": "2026-12-02"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton"
+          ],
+          "createdAt": "2026-12-02",
+          "category": "Bags & Accessories"
         },
         {
           "id": 20,
@@ -406,10 +582,19 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 14,
-          "sizes": ["One Size"],
-          "colors": ["Ivory", "Beige"],
-          "materials": ["Cotton", "Wood"],
-          "createdAt": "2026-12-01"
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wood"
+          ],
+          "createdAt": "2026-12-01",
+          "category": "Bags & Accessories"
         }
       ]
     }

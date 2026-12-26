@@ -20,6 +20,7 @@ export const products = [
         colors: ['Beige', 'Ivory', 'Cream'],
         materials: ['Cotton', 'Soft Yarn'],
         createdAt: '2026-12-20',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 2,
@@ -41,6 +42,7 @@ export const products = [
         colors: ['Beige', 'Cream'],
         materials: ['Cotton Yarn'],
         createdAt: '2026-12-19',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 3,
@@ -62,6 +64,7 @@ export const products = [
         colors: ['Ivory', 'Beige'],
         materials: ['Cotton', 'Wool'],
         createdAt: '2026-12-18',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 4,
@@ -83,6 +86,7 @@ export const products = [
         colors: ['Cream', 'Beige'],
         materials: ['Cotton Yarn'],
         createdAt: '2026-12-17',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 5,
@@ -104,6 +108,7 @@ export const products = [
         colors: ['Beige', 'Ivory'],
         materials: ['Soft Cotton'],
         createdAt: '2026-12-16',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 6,
@@ -125,6 +130,7 @@ export const products = [
         colors: ['Cream', 'Beige'],
         materials: ['Cotton Yarn'],
         createdAt: '2026-12-15',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 7,
@@ -146,6 +152,7 @@ export const products = [
         colors: ['Ivory', 'Cream'],
         materials: ['Cotton', 'Lace'],
         createdAt: '2026-12-14',
+        category: 'Scarves & Shawls',
       },
       {
         id: 8,
@@ -167,6 +174,7 @@ export const products = [
         colors: ['Ivory', 'Beige'],
         materials: ['Cotton Thread'],
         createdAt: '2026-12-13',
+        category: 'Wedding Accessories',
       },
       {
         id: 9,
@@ -188,6 +196,7 @@ export const products = [
         colors: ['Cream', 'Ivory'],
         materials: ['Cotton'],
         createdAt: '2026-12-12',
+        category: 'Wedding Accessories',
       },
       {
         id: 10,
@@ -209,6 +218,7 @@ export const products = [
         colors: ['Ivory', 'Cream'],
         materials: ['Cotton', 'Satin'],
         createdAt: '2026-12-11',
+        category: 'Handmade Baby Clothes',
       },
       {
         id: 11,
@@ -227,6 +237,7 @@ export const products = [
         colors: ['Beige', 'Taupe', 'Cream'],
         materials: ['Cotton Yarn'],
         createdAt: '2026-12-10',
+        category: 'Scarves & Shawls',
       },
       {
         id: 12,
@@ -248,6 +259,7 @@ export const products = [
         colors: ['Beige', 'Oatmeal'],
         materials: ['Acrylic Yarn', 'Wool'],
         createdAt: '2026-12-09',
+        category: 'Scarves & Shawls',
       },
       {
         id: 13,
@@ -269,6 +281,7 @@ export const products = [
         colors: ['Ivory', 'Beige'],
         materials: ['Cotton'],
         createdAt: '2026-12-08',
+        category: 'Scarves & Shawls',
       },
       {
         id: 14,
@@ -290,6 +303,7 @@ export const products = [
         colors: ['Cream', 'Beige'],
         materials: ['Merino Wool', 'Cotton'],
         createdAt: '2026-12-07',
+        category: 'Scarves & Shawls',
       },
       {
         id: 15,
@@ -311,6 +325,7 @@ export const products = [
         colors: ['Beige', 'Ivory'],
         materials: ['Cotton Thread'],
         createdAt: '2026-12-06',
+        category: 'Scarves & Shawls',
       },
       {
         id: 16,
@@ -332,6 +347,7 @@ export const products = [
         colors: ['Cream', 'Beige'],
         materials: ['Cotton Yarn', 'Wood'],
         createdAt: '2026-12-05',
+        category: 'Bags & Accessories',
       },
       {
         id: 17,
@@ -353,6 +369,7 @@ export const products = [
         colors: ['Beige', 'Sand'],
         materials: ['Cotton', 'Leather'],
         createdAt: '2026-12-04',
+        category: 'Bags & Accessories',
       },
       {
         id: 18,
@@ -374,6 +391,7 @@ export const products = [
         colors: ['Camel', 'Beige'],
         materials: ['Cotton Yarn'],
         createdAt: '2026-12-03',
+        category: 'Bags & Accessories',
       },
       {
         id: 19,
@@ -395,6 +413,7 @@ export const products = [
         colors: ['Beige', 'Cream'],
         materials: ['Cotton'],
         createdAt: '2026-12-02',
+        category: 'Bags & Accessories',
       },
       {
         id: 20,
@@ -416,6 +435,7 @@ export const products = [
         colors: ['Ivory', 'Beige'],
         materials: ['Cotton', 'Wood'],
         createdAt: '2026-12-01',
+        category: 'Bags & Accessories',
       },
     ],
   },
