@@ -126,11 +126,15 @@
         <!-- Additional Information -->
         <div class="accordion-item">
           <div class="accordion-heading">
-            <h3>Details & care</h3>
-            <span>-</span>
+            <h3 (click)="showAndHide()">Details & care</h3>
+            @if (isVisible()) {
+              <span (click)="showAndHide()"> + </span>
+            } @else {
+              <span (click)="showAndHide()"> -</span>
+            }
           </div>
 
-          <p>
+          <p [class.show]="isVisible()">
             100% cotton. Handwoven with love. Regular: 35 × 32 × 10 cm. Large: 43 × 38 × 12 cm. Spot
             clean with cold water and air dry.
           </p>

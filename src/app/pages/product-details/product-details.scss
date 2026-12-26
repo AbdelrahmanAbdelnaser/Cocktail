@@ -208,6 +208,9 @@
   background-color: $border-color;
 }
 
+.show {
+  font-size: 0px !important;
+}
 // ======================================
 // Product Options
 // ======================================
@@ -425,6 +428,7 @@
     font-size: $detail-font + 1px;
     line-height: 1.8;
     color: $text-secondary;
+    transition: 0.5s;
   }
 }
 

@@ -1,4 +1,4 @@
-import { Component, computed, Inject, inject, OnInit } from '@angular/core';
+import { Component, computed, Inject, inject, OnInit, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faBagShopping } from '@fortawesome/free-solid-svg-icons';
 import { faTruck } from '@fortawesome/free-regular-svg-icons';
@@ -18,6 +18,7 @@ export class ProductDetails {
   routePath = ROUTE_TOKENS;
   route = inject(ActivatedRoute);
   private readonly productService = inject(ProductService);
+  isVisible = signal(false);
 
   products = this.productService.getProduct();
 
@@ -27,4 +28,8 @@ export class ProductDetails {
     if (productId === null) return [];
     return this.products().filter((p) => p.id === Number(productId));
   });
+
+  showAndHide() {
+    this.isVisible.update((value) => !value);
+  }
 }
