@@ -14,18 +14,20 @@
           </thead>
           <tbody></tbody>
           <tr>
-            <td>Shop all</td>
-            <td>Contact</td>
-            <td>Instagram</td>
+            <td [routerLink]="route.PRODUCTS">Shop all</td>
+            <td [routerLink]="route.CONTACT">Contact</td>
+            <td>
+              <a href="https:Instagram.com">Instagram</a>
+            </td>
           </tr>
           <tr>
-            <td>Collections</td>
-            <td>Delivery &amp; returns</td>
-            <td>Facebook</td>
+            <td [routerLink]="route.CATEGORIES">Collections</td>
+            <td [routerLink]="route.CONTACT">Delivery &amp; returns</td>
+            <td><a href="https://www.facebook.com/share/1CiT1rzkq6/">Facebook</a></td>
           </tr>
           <tr>
-            <td>Our store</td>
-            <td>WhatsApp</td>
+            <td [routerLink]="route.HOME">Our store</td>
+            <td><a href="https://wa.me/201000000000">WhatsApp</a></td>
           </tr>
         </table>
       </section>

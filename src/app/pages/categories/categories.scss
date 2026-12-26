@@ -10,6 +10,12 @@
   overflow: hidden;
 }
 
+.breadcrumb {
+  span {
+    cursor: pointer;
+  }
+}
+
 // ==============================
 // Hero Section
 // ==============================

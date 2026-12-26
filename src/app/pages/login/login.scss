@@ -1,6 +1,7 @@
 @use '../../../styles' as *;
 
 .login-page {
+  user-select: none;
   background-color: $bg-primary;
   padding: 64px 72px 80px;
 }
@@ -229,6 +230,7 @@
   }
 
   a {
+    cursor: pointer;
     color: $text-third;
     font-family: $primary-font-family;
     font-size: 13px;

@@ -1,7 +1,10 @@
 <section class="shopping-cart-page">
   <!-- Page Heading -->
   <div class="cart-heading">
-    <p class="breadcrumb">Home / Shop / Shopping cart</p>
+    <p class="breadcrumb">
+      <span [routerLink]="['/', routes.HOME]">Home</span> /
+      <span [routerLink]="['/', routes.PRODUCTS]"> Shop</span> / <span>Shopping cart</span>
+    </p>
     <div class="title-wrapper">
       <h1>Shopping cart</h1>
       <span class="cart-count">02</span>
@@ -75,7 +78,7 @@
       </div>
 
       <!-- Continue Shopping -->
-      <a routerLink="/shop" class="continue-shopping">
+      <a [routerLink]="['/', routes.PRODUCTS]" class="continue-shopping">
         <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
         Continue shopping
       </a>

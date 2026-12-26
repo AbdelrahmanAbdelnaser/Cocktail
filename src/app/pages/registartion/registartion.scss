@@ -4,6 +4,7 @@
   background-color: $bg-primary;
   padding: 64px 73px 80px;
   min-height: 480px;
+  user-select: none;
 }
 
 .register-container {
@@ -182,6 +183,7 @@ form {
     color: $accent-color;
     text-decoration: underline;
     transition: 0.3s;
+    cursor: pointer;
 
     &:hover {
       color: $primary-color;

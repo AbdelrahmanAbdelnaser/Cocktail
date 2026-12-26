@@ -5,6 +5,8 @@
 // ==============================
 
 .shop-page {
+  user-select: none;
+
   width: 100%;
   background-color: $bg-primary;
   color: $text-primary;
@@ -40,12 +42,16 @@
     font-size: 11px;
     margin-bottom: 20px;
 
+    span {
+      cursor: pointer;
+    }
     .breadcrumb-separator {
       opacity: 0.5;
     }
   }
 
   .hero-label {
+    user-select: none;
     display: block;
     font-size: 9px;
     letter-spacing: 2px;
@@ -352,51 +358,6 @@
   }
 }
 
-// .price-range-line {
-//   width: 100%;
-//   height: 2px;
-//   background-color: $border-color;
-//   position: relative;
-//   margin: 17px 0 15px;
-
-//   span {
-//     position: absolute;
-//     top: 50%;
-//     width: 9px;
-//     height: 9px;
-//     border-radius: 50%;
-//     background-color: $primary-color;
-//     transform: translateY(-50%);
-
-//     &:first-child {
-//       left: 0;
-//     }
-
-//     &:last-child {
-//       right: 0;
-//     }
-//   }
-// }
-
-// .price-inputs {
-//   display: flex;
-//   gap: 6px;
-
-//   .price-input {
-//     flex: 1;
-//     padding: 7px 4px;
-//     border: 1px solid $border-color;
-//     text-align: center;
-//     font-size: 8px;
-//     color: $text-secondary;
-//     background-color: $bg-card;
-//   }
-// }
-
-// ==============================
-// Products Section
-// ==============================
-
 .products-section {
   min-width: 0;
 }
@@ -437,6 +398,9 @@
     position: relative;
     overflow: hidden;
     background-color: $bg-section;
+  }
+  h3 {
+    user-select: text;
   }
 }
 

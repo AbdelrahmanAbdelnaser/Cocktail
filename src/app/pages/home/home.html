@@ -8,7 +8,7 @@
         Thoughtful pieces made by hand in Egypt, for everyday rituals and
         <span class="nowrap">once-in-a-lifetime</span> moments.
       </p>
-      <button>Shop Now -></button>
+      <button [routerLink]="['/', route.PRODUCTS]">Shop Now -></button>
     </section>
     <section class="photo">
       <img src="/assets/images/hero.png" alt="Hero Image" />
@@ -26,7 +26,7 @@
     <section>
       <h1>The pieces you love</h1>
     </section>
-    <section>Shop all bestsellers →</section>
+    <section [routerLink]="['/', route.PRODUCTS]">Shop all bestsellers →</section>
   </section>
   <section class="module-body cards-container">
     <div class="card">
@@ -62,7 +62,7 @@
     <section>
       <h1>Shop by collection</h1>
     </section>
-    <section>All collections →</section>
+    <section [routerLink]="['/', route.CATEGORIES]">All collections →</section>
   </section>
   <section class="module-body collections-body cards-container">
     <div class="card">
@@ -106,7 +106,7 @@
         From the first loop of yarn to the final wrap, every piece carries a bit of the person who
         made it. Meet the craft behind the collection.
       </p>
-      <span>Read our story →</span>
+      <span [routerLink]="['/', route.ABOUT]">Read our story →</span>
     </section>
   </section>
 </div>
@@ -118,7 +118,7 @@
     <section>
       <h1>New to the atelier</h1>
     </section>
-    <section>Explore new arrivals →</section>
+    <section [routerLink]="['/', route.PRODUCTS]">Explore new arrivals →</section>
   </section>
   <section class="just-in-body module-body cards-container">
     <div class="card">
@@ -178,7 +178,7 @@
       <p>NOTES FROM YOU</p>
       <h1>Loved, then passed on</h1>
     </section>
-    <section>Explore new arrivals →</section>
+    <section [routerLink]="['/', route.PRODUCTS]">Explore new arrivals →</section>
   </section>
   <section class="module-body comment-body">
     <div class="comment-card">
@@ -210,7 +210,7 @@
     <section>
       <h1>A little more Cocktail</h1>
     </section>
-    <section>Follow on Instagram ↗</section>
+    <section><a href="https://www.instagram.com">Follow on Instagram ↗</a></section>
   </section>
   <section class="module-body studio-body cards-container">
     <div class="card">
