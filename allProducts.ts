@@ -319,10 +319,10 @@ export const products = [
         price: 780,
         categoryId: 4,
         images: [
-          'https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg',
+          'https://i.etsystatic.com/40897722/r/il/2db952/7403343686/il_800x800.7403343686_joa3.jpg',
         ],
         thumbnail:
-          'https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg',
+          'https://i.etsystatic.com/40897722/r/il/2db952/7403343686/il_800x800.7403343686_joa3.jpg',
         stock: 8,
         isAvailable: true,
         isFeatured: true,

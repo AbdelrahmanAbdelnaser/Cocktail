@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, HostListener, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { faBagShopping, faBars } from '@fortawesome/free-solid-svg-icons';
@@ -24,5 +24,12 @@ export class Header {
 
   showList(event: MouseEvent) {
     this.isListOpen.update((value) => !value);
+  }
+  @HostListener('document:click', ['$event'])
+  closeList(event: MouseEvent) {
+    const target = event.target as HTMLElement;
+    if (!target.closest('.nav-list') && !target.closest('.bars')) {
+      this.isListOpen.set(false);
+    }
   }
 }

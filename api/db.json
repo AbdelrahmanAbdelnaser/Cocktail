@@ -26,20 +26,9 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 18,
-          "sizes": [
-            "0-3M",
-            "3-6M",
-            "6-12M"
-          ],
-          "colors": [
-            "Beige",
-            "Ivory",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton",
-            "Soft Yarn"
-          ],
+          "sizes": ["0-3M", "3-6M", "6-12M"],
+          "colors": ["Beige", "Ivory", "Cream"],
+          "materials": ["Cotton", "Soft Yarn"],
           "createdAt": "2026-12-20"
         },
         {
@@ -57,18 +46,9 @@
           "isFeatured": true,
           "rating": 4.8,
           "reviewsCount": 12,
-          "sizes": [
-            "Newborn",
-            "0-3M",
-            "3-6M"
-          ],
-          "colors": [
-            "Beige",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton Yarn"
-          ],
+          "sizes": ["Newborn", "0-3M", "3-6M"],
+          "colors": ["Beige", "Cream"],
+          "materials": ["Cotton Yarn"],
           "createdAt": "2026-12-19"
         },
         {
@@ -86,19 +66,9 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 21,
-          "sizes": [
-            "Newborn",
-            "0-3M",
-            "3-6M"
-          ],
-          "colors": [
-            "Ivory",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton",
-            "Wool"
-          ],
+          "sizes": ["Newborn", "0-3M", "3-6M"],
+          "colors": ["Ivory", "Beige"],
+          "materials": ["Cotton", "Wool"],
           "createdAt": "2026-12-18"
         },
         {
@@ -116,18 +86,9 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 9,
-          "sizes": [
-            "0-3M",
-            "3-6M",
-            "6-12M"
-          ],
-          "colors": [
-            "Cream",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton Yarn"
-          ],
+          "sizes": ["0-3M", "3-6M", "6-12M"],
+          "colors": ["Cream", "Beige"],
+          "materials": ["Cotton Yarn"],
           "createdAt": "2026-12-17"
         },
         {
@@ -145,17 +106,9 @@
           "isFeatured": false,
           "rating": 4.6,
           "reviewsCount": 7,
-          "sizes": [
-            "Newborn",
-            "0-6M"
-          ],
-          "colors": [
-            "Beige",
-            "Ivory"
-          ],
-          "materials": [
-            "Soft Cotton"
-          ],
+          "sizes": ["Newborn", "0-6M"],
+          "colors": ["Beige", "Ivory"],
+          "materials": ["Soft Cotton"],
           "createdAt": "2026-12-16"
         },
         {
@@ -173,17 +126,9 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 14,
-          "sizes": [
-            "Newborn",
-            "0-3M"
-          ],
-          "colors": [
-            "Cream",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton Yarn"
-          ],
+          "sizes": ["Newborn", "0-3M"],
+          "colors": ["Cream", "Beige"],
+          "materials": ["Cotton Yarn"],
           "createdAt": "2026-12-15"
         },
         {
@@ -201,17 +146,9 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 16,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Ivory",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton",
-            "Lace"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Ivory", "Cream"],
+          "materials": ["Cotton", "Lace"],
           "createdAt": "2026-12-14"
         },
         {
@@ -229,18 +166,9 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 11,
-          "sizes": [
-            "S",
-            "M",
-            "L"
-          ],
-          "colors": [
-            "Ivory",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton Thread"
-          ],
+          "sizes": ["S", "M", "L"],
+          "colors": ["Ivory", "Beige"],
+          "materials": ["Cotton Thread"],
           "createdAt": "2026-12-13"
         },
         {
@@ -258,16 +186,9 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 8,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Cream",
-            "Ivory"
-          ],
-          "materials": [
-            "Cotton"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Cream", "Ivory"],
+          "materials": ["Cotton"],
           "createdAt": "2026-12-12"
         },
         {
@@ -285,19 +206,9 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 19,
-          "sizes": [
-            "0-3M",
-            "3-6M",
-            "6-12M"
-          ],
-          "colors": [
-            "Ivory",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton",
-            "Satin"
-          ],
+          "sizes": ["0-3M", "3-6M", "6-12M"],
+          "colors": ["Ivory", "Cream"],
+          "materials": ["Cotton", "Satin"],
           "createdAt": "2026-12-11"
         },
         {
@@ -315,17 +226,9 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 25,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Beige",
-            "Taupe",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton Yarn"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Beige", "Taupe", "Cream"],
+          "materials": ["Cotton Yarn"],
           "createdAt": "2026-12-10"
         },
         {
@@ -343,17 +246,9 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 13,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Beige",
-            "Oatmeal"
-          ],
-          "materials": [
-            "Acrylic Yarn",
-            "Wool"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Beige", "Oatmeal"],
+          "materials": ["Acrylic Yarn", "Wool"],
           "createdAt": "2026-12-09"
         },
         {
@@ -371,16 +266,9 @@
           "isFeatured": false,
           "rating": 4.7,
           "reviewsCount": 10,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Ivory",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Ivory", "Beige"],
+          "materials": ["Cotton"],
           "createdAt": "2026-12-08"
         },
         {
@@ -398,17 +286,9 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 20,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Cream",
-            "Beige"
-          ],
-          "materials": [
-            "Merino Wool",
-            "Cotton"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Cream", "Beige"],
+          "materials": ["Merino Wool", "Cotton"],
           "createdAt": "2026-12-07"
         },
         {
@@ -426,16 +306,9 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 15,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Beige",
-            "Ivory"
-          ],
-          "materials": [
-            "Cotton Thread"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Beige", "Ivory"],
+          "materials": ["Cotton Thread"],
           "createdAt": "2026-12-06"
         },
         {
@@ -445,25 +318,17 @@
           "price": 780,
           "categoryId": 4,
           "images": [
-            "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg"
+            "https://i.etsystatic.com/40897722/r/il/2db952/7403343686/il_800x800.7403343686_joa3.jpg"
           ],
-          "thumbnail": "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg",
+          "thumbnail": "https://i.etsystatic.com/40897722/r/il/2db952/7403343686/il_800x800.7403343686_joa3.jpg",
           "stock": 8,
           "isAvailable": true,
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 17,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Cream",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton Yarn",
-            "Wood"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Cream", "Beige"],
+          "materials": ["Cotton Yarn", "Wood"],
           "createdAt": "2026-12-05"
         },
         {
@@ -481,17 +346,9 @@
           "isFeatured": true,
           "rating": 5,
           "reviewsCount": 22,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Beige",
-            "Sand"
-          ],
-          "materials": [
-            "Cotton",
-            "Leather"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Beige", "Sand"],
+          "materials": ["Cotton", "Leather"],
           "createdAt": "2026-12-04"
         },
         {
@@ -509,16 +366,9 @@
           "isFeatured": false,
           "rating": 4.8,
           "reviewsCount": 12,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Camel",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton Yarn"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Camel", "Beige"],
+          "materials": ["Cotton Yarn"],
           "createdAt": "2026-12-03"
         },
         {
@@ -536,16 +386,9 @@
           "isFeatured": false,
           "rating": 4.6,
           "reviewsCount": 8,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Beige",
-            "Cream"
-          ],
-          "materials": [
-            "Cotton"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Beige", "Cream"],
+          "materials": ["Cotton"],
           "createdAt": "2026-12-02"
         },
         {
@@ -563,17 +406,9 @@
           "isFeatured": true,
           "rating": 4.9,
           "reviewsCount": 14,
-          "sizes": [
-            "One Size"
-          ],
-          "colors": [
-            "Ivory",
-            "Beige"
-          ],
-          "materials": [
-            "Cotton",
-            "Wood"
-          ],
+          "sizes": ["One Size"],
+          "colors": ["Ivory", "Beige"],
+          "materials": ["Cotton", "Wood"],
           "createdAt": "2026-12-01"
         }
       ]

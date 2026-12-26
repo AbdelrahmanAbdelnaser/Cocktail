@@ -1,4 +1,4 @@
-import { Component, computed, effect, inject, OnInit, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowTrendUp } from '@fortawesome/free-solid-svg-icons';
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
@@ -16,6 +16,13 @@ export class Home {
   trendArrow = faArrowTrendUp;
   private readonly productService = inject(ProductService);
   private readonly products = this.productService.getProduct();
+  screenWidth = signal(window.innerWidth);
+
+  constructor() {
+    window.addEventListener('resize', () => {
+      this.screenWidth.set(window.innerWidth);
+    });
+  }
 
   hightStarsPrducts = computed(() => {
     let filteredProducts: IProduct[] = this.products().filter(
@@ -24,9 +31,15 @@ export class Home {
     return this.randomProducts(filteredProducts, 4);
   });
 
-  newProducts = computed(() => {
-    let filteredProducts: IProduct[] = this.products().filter((p) => p.isFeatured === true);
+  featuredProducts = computed(() => {
+    const filteredProducts = this.products().filter((p) => p.isFeatured === true);
+
     return this.randomProducts(filteredProducts, 5);
+  });
+
+  newProducts = computed(() => {
+    let count = this.screenWidth() <= 1024 ? 4 : 5;
+    return this.featuredProducts().slice(0, count);
   });
 
   randomProducts(product: IProduct[], times: number): IProduct[] {
