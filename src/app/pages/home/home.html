@@ -28,31 +28,15 @@
     </section>
     <section [routerLink]="['/', route.PRODUCTS]">Shop all bestsellers →</section>
   </section>
-  <section class="module-body cards-container">
-    <div class="card">
-      <img src="/assets/images/Home/tote.png" alt="tote" />
-      <p class="title">The Noura Tote</p>
-      <span class="price">EGP 1,250</span>
-      <span class="stars">★ 4.9 (32)</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/shawl.png" alt="shawl" />
-      <p class="title">Rosewater Shawl</p>
-      <span class="price">EGP 890</span>
-      <span class="stars">★ 4.9 (24)</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/baby.png" alt="baby" />
-      <p class="title">Misk Knit Set</p>
-      <span class="price">EGP 780</span>
-      <span class="stars">★ 4.8 (18)</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/wedding.png" alt="wedding" />
-      <p class="title">Layla Pearl Comb</p>
-      <span class="price">EGP 640</span>
-      <span class="stars">★ 4.9 (12)</span>
-    </div>
+  <section class="module-body cards-container boutique-body">
+    @for (product of hightStarsPrducts(); track product.id) {
+      <div class="card">
+        <img [src]="product.thumbnail" alt="product.name" />
+        <p class="title">{{ product.name }}</p>
+        <span class="price">EGP {{ product.price }}</span>
+        <span class="stars">★ {{ product.rating }} (32)</span>
+      </div>
+    }
   </section>
 </section>
 
@@ -213,21 +197,11 @@
     <section><a href="https://www.instagram.com">Follow on Instagram ↗</a></section>
   </section>
   <section class="module-body studio-body cards-container">
-    <div class="card">
-      <img src="/assets/images/Home/thread.png" alt="thread" />
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/decor.png" alt="decor" />
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/hero.png" alt="tote" />
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/scarf.png" alt="scarf" />
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/studio.png" alt="studio" />
-    </div>
+    @for (product of newProducts(); track product.id) {
+      <div class="card">
+        <img [src]="product.thumbnail" [alt]="product.name" />
+      </div>
+    }
   </section>
 </section>
 
