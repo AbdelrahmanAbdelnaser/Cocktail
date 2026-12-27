@@ -9,19 +9,19 @@ import { products as allProducts } from '../../../../allProducts';
 export class ProductService {
   // api mock server
 
-  private readonly apiUrl: string = '/api/products';
-  private readonly products = httpResource<{ products: IProduct[] }[]>(() => this.apiUrl);
-  getProducts() {
-    return computed(() => this.products.value()?.[0]?.products ?? []);
-  }
+  // private readonly apiUrl: string = '/api/products';
+  // private readonly products = httpResource<{ products: IProduct[] }[]>(() => this.apiUrl);
+  // getProducts() {
+  //   return computed(() => this.products.value()?.[0]?.products ?? []);
+  // }
 
   //////////////////////////////////
   // this is for menna
 
-  // private readonly products = allProducts;
-  // getProducts() {
-  //   return computed(() => this.products?.[0]?.products ?? []);
-  // }
+  private readonly products = allProducts;
+  getProducts() {
+    return computed(() => this.products?.[0]?.products ?? []);
+  }
 
   //////////////////////////////////
 
