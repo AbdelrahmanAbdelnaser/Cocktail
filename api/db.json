@@ -596,8 +596,155 @@
           "createdAt": "2026-12-01",
           "category": "Bags & Accessories"
         }
-      ]
+      ],
+      "id": "8z-53jB1T2Q"
     }
   ],
-  "orders": []
+  "orders": [
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 6,
+          "name": "Baby Crochet Booties",
+          "description": "Comfortable handmade crochet shoes for newborns.",
+          "price": 280,
+          "categoryId": 1,
+          "images": [
+            "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946"
+          ],
+          "thumbnail": "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946",
+          "stock": 18,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.8,
+          "reviewsCount": 14,
+          "sizes": [
+            "Newborn",
+            "0-3M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-15",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 1
+        },
+        {
+          "id": 20,
+          "name": "Elegant Crochet Evening Bag",
+          "description": "A timeless handmade crochet bag for special occasions.",
+          "price": 1350,
+          "categoryId": 4,
+          "images": [
+            "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg",
+          "stock": 4,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 4.9,
+          "reviewsCount": 14,
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wood"
+          ],
+          "createdAt": "2026-12-01",
+          "category": "Bags & Accessories",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 3
+        }
+      ],
+      "total": 4330,
+      "status": "",
+      "id": "V77dqPgJNKg"
+    },
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 6,
+          "name": "Baby Crochet Booties",
+          "description": "Comfortable handmade crochet shoes for newborns.",
+          "price": 280,
+          "categoryId": 1,
+          "images": [
+            "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946"
+          ],
+          "thumbnail": "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946",
+          "stock": 18,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.8,
+          "reviewsCount": 14,
+          "sizes": [
+            "Newborn",
+            "0-3M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-15",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 1
+        },
+        {
+          "id": 20,
+          "name": "Elegant Crochet Evening Bag",
+          "description": "A timeless handmade crochet bag for special occasions.",
+          "price": 1350,
+          "categoryId": 4,
+          "images": [
+            "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg",
+          "stock": 4,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 4.9,
+          "reviewsCount": 14,
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wood"
+          ],
+          "createdAt": "2026-12-01",
+          "category": "Bags & Accessories",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 3
+        }
+      ],
+      "total": 4330,
+      "status": "",
+      "id": "JR3vHO9jbWU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

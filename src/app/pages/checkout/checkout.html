@@ -1,16 +1,11 @@
 <section class="checkout-page">
   <!-- Page Heading -->
   <div class="checkout-heading">
-    <div class="breadcrumb">
-      <span [routerLink]="['/', routes.HOME]">Home</span> /
-      <span [routerLink]="['/', routes.CART]">Shopping cart</span> /
-      <span>Checkout</span>
-    </div>
     <h1>Checkout</h1>
     <p>One last step before your handcrafted pieces are on their way.</p>
 
     <div class="checkout-steps">
-      <span class="active">Cart</span>
+      <span class="active" [routerLink]="['/', routePath.CART]">Cart</span>
       <span>›</span>
       <span class="active">Checkout</span>
       <span>›</span>
@@ -18,7 +13,7 @@
     </div>
   </div>
 
-  <div class="checkout-layout">
+  <form class="checkout-layout" [formGroup]="checkoutForm" (ngSubmit)="placeOrder()">
     <!-- Left Side -->
     <div class="checkout-form">
       <!-- Contact Information -->
@@ -28,12 +23,41 @@
         <div class="form-grid">
           <div class="input-group">
             <label for="fullName">Full name *</label>
-            <input type="text" id="fullName" placeholder="e.g. Mohamed Hassan" />
+            <input
+              type="text"
+              id="fullName"
+              placeholder="e.g. Mohamed Hassan"
+              formControlName="fullName"
+            />
+            @if (
+              checkoutForm.get('fullName')?.touched &&
+              checkoutForm.get('fullName')?.hasError('required')
+            ) {
+              <small class="error-message">Full name is required.</small>
+            }
+
+            @if (
+              checkoutForm.get('fullName')?.touched &&
+              checkoutForm.get('fullName')?.hasError('minlength')
+            ) {
+              <small class="error-message">Name must be at least 3 characters.</small>
+            }
           </div>
 
           <div class="input-group">
             <label for="email">Email address *</label>
-            <input type="email" id="email" placeholder="name@example.com" />
+            <input type="email" id="email" placeholder="name@example.com" formControlName="email" />
+            @if (
+              checkoutForm.get('email')?.touched && checkoutForm.get('email')?.hasError('required')
+            ) {
+              <small class="error-message">Email is required.</small>
+            }
+
+            @if (
+              checkoutForm.get('email')?.touched && checkoutForm.get('email')?.hasError('email')
+            ) {
+              <small class="error-message">Please enter a valid email.</small>
+            }
           </div>
 
           <div class="input-group full-width">
@@ -41,8 +65,21 @@
 
             <div class="phone-input">
               <span>+20</span>
-              <input type="tel" id="phone" placeholder="10 1234 5678" />
+              <input type="tel" id="phone" placeholder="10 1234 5678" formControlName="phone" />
             </div>
+            @if (
+              checkoutForm.get('phone')?.touched && checkoutForm.get('phone')?.hasError('required')
+            ) {
+              <small class="error-message">Phone number is required.</small>
+            }
+
+            @if (
+              checkoutForm.get('phone')?.touched && checkoutForm.get('phone')?.hasError('pattern')
+            ) {
+              <small class="error-message">
+                Please enter a valid Egyptian mobile number (11 digits).
+              </small>
+            }
           </div>
         </div>
 
@@ -57,38 +94,65 @@
           <div class="input-group">
             <label for="governorate">Governorate *</label>
 
-            <select id="governorate">
+            <select id="governorate" formControlName="governorate">
               <option value="">Select governorate</option>
-              <option>Cairo</option>
-              <option>Alexandria</option>
-              <option>Giza</option>
-              <option>Beheira</option>
-              <option>Other</option>
+              <option value="Cairo">Cairo</option>
+              <option value="Alexandria">Alexandria</option>
+              <option value="Giza">Giza</option>
+              <option value="Beheira">Beheira</option>
+              <option value="Other">Other</option>
             </select>
+            @if (
+              checkoutForm.get('governorate')?.touched &&
+              checkoutForm.get('governorate')?.hasError('required')
+            ) {
+              <small class="error-message">Please select your governorate.</small>
+            }
           </div>
 
           <div class="input-group">
             <label for="city">City / District *</label>
 
-            <select id="city">
+            <select id="city" formControlName="city">
               <option value="">Select city</option>
-              <option>Nasr City</option>
-              <option>New Cairo</option>
-              <option>Maadi</option>
-              <option>Other</option>
+              <option value="Nasr City">Nasr City</option>
+              <option value="New Cairo">New Cairo</option>
+              <option value="Maadi">Maadi</option>
+              <option value="Other">Other</option>
             </select>
+            @if (
+              checkoutForm.get('city')?.touched && checkoutForm.get('city')?.hasError('required')
+            ) {
+              <small class="error-message">Please select your city or district.</small>
+            }
           </div>
 
           <div class="input-group full-width">
             <label for="street">Street and building *</label>
 
-            <input type="text" id="street" placeholder="Street name, building number" />
+            <input
+              type="text"
+              id="street"
+              placeholder="Street name, building number"
+              formControlName="street"
+            />
+            @if (
+              checkoutForm.get('street')?.touched &&
+              checkoutForm.get('street')?.hasError('required')
+            ) {
+              <small class="error-message">Street address is required.</small>
+            }
           </div>
 
           <div class="input-group full-width">
             <label for="apartment">Apartment, floor or landmark</label>
 
-            <input type="text" id="apartment" placeholder="Add delivery details (optional)" />
+            <input
+              type="text"
+              id="apartment"
+              placeholder="Add delivery details (optional)"
+              formControlName="apartment"
+            />
           </div>
         </div>
 
@@ -106,8 +170,11 @@
         <h2>Payment method</h2>
 
         <div class="payment-options">
-          <label class="payment-option selected">
-            <input type="radio" name="payment" value="cash" checked />
+          <label
+            class="payment-option"
+            [class.selected]="checkoutForm.get('payment')?.value === 'cash'"
+          >
+            <input type="radio" formControlName="payment" value="cash" />
 
             <span class="radio-circle"></span>
 
@@ -116,11 +183,16 @@
               <small>Pay when your order arrives at your door.</small>
             </span>
 
-            <span class="payment-icon"><fa-icon [icon]="cashIcon"></fa-icon></span>
+            <span class="payment-icon">
+              <fa-icon [icon]="cashIcon"></fa-icon>
+            </span>
           </label>
 
-          <label class="payment-option">
-            <input type="radio" name="payment" value="card" />
+          <label
+            class="payment-option"
+            [class.selected]="checkoutForm.get('payment')?.value === 'card'"
+          >
+            <input type="radio" formControlName="payment" value="card" />
 
             <span class="radio-circle"></span>
 
@@ -129,7 +201,9 @@
               <small>Pay securely online with your Mastercard.</small>
             </span>
 
-            <span class="payment-icon"><fa-icon [icon]="creditIcon"></fa-icon></span>
+            <span class="payment-icon">
+              <fa-icon [icon]="creditIcon"></fa-icon>
+            </span>
           </label>
         </div>
       </div>
@@ -139,42 +213,29 @@
     <aside class="order-summary">
       <h2>Order summary</h2>
 
-      <!-- Product 1 -->
-      <div class="summary-product">
-        <div class="product-image">
-          <!-- Product Image Placeholder -->
-          <span>Image</span>
+      @for (product of products(); track product.id) {
+        <div class="summary-product">
+          <div class="product-image">
+            <span>
+              <img [src]="product.thumbnail" [alt]="product.name" class="product-image" />
+            </span>
+          </div>
+
+          <div class="product-info">
+            <strong>{{ product.name }}</strong>
+            <small>{{ product.orderSize }} · Qty {{ product.orderQuantity }}</small>
+          </div>
+
+          <strong class="product-price"> EGP {{ product.price * product.orderQuantity }} </strong>
         </div>
-
-        <div class="product-info">
-          <strong>The Noura Tote</strong>
-          <small>One size · Qty 1</small>
-        </div>
-
-        <strong class="product-price">EGP 1,250</strong>
-      </div>
-
-      <!-- Product 2 -->
-      <div class="summary-product">
-        <div class="product-image">
-          <!-- Product Image Placeholder -->
-          <span>Image</span>
-        </div>
-
-        <div class="product-info">
-          <strong>Rosewater Shawl</strong>
-          <small>Dusty rose · Qty 1</small>
-        </div>
-
-        <strong class="product-price">EGP 890</strong>
-      </div>
+      }
 
       <!-- Price Details -->
       <div class="summary-divider"></div>
 
       <div class="price-row">
         <span>Subtotal</span>
-        <span>EGP 2,140</span>
+        <span>EGP {{ subTotal() }}</span>
       </div>
 
       <div class="price-row">
@@ -186,10 +247,10 @@
 
       <div class="total-row">
         <strong>Total</strong>
-        <strong>EGP 2,225</strong>
+        <strong>EGP {{ subTotal() + 85 }}</strong>
       </div>
 
-      <button type="button" class="place-order-btn">
+      <button type="submit" class="place-order-btn">
         Place order
         <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
       </button>
@@ -207,5 +268,5 @@
         <a href="">Privacy Policy</a>.
       </p>
     </aside>
-  </div>
+  </form>
 </section>
