@@ -50,7 +50,7 @@
         <h1>{{ product.name }}</h1>
 
         <div class="product-rating">
-          <span class="stars">{{ `★`.repeat(product.rating) }}</span>
+          <span class="stars">{{ `★`.repeat(product.rating ?? 0) }}</span>
           <span class="rating-value">{{ product.rating }}</span>
           <span class="reviews">({{ product.reviewsCount }} reviews)</span>
         </div>
