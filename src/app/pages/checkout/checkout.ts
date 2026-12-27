@@ -45,17 +45,17 @@ export class Checkout {
     }
 
     console.log('Form is valid');
-    this.saveUserOrder();
+    // this.saveUserOrder();
   }
 
-  saveUserOrder() {
-    const userOrder: UserOrder = {
-      userId: 1,
-      products: [...this.products()],
-      total: this.subTotal(),
-      status: '',
-    };
+  // saveUserOrder() {
+  //   const userOrder: UserOrder = {
+  //     userId: 1,
+  //     products: [...this.products()],
+  //     total: this.subTotal(),
+  //     status: '',
+  //   };
 
-    this.cartService.saveOrders(userOrder);
-  }
+  //   this.cartService.saveOrders(userOrder);
+  // }
 }
