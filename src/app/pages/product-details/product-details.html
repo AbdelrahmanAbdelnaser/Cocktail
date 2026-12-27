@@ -10,7 +10,7 @@
   <!-- Product Section -->
   <section class="product-section">
     <!-- Product Gallery -->
-    @for (product of slectedProduct(); track product.id) {
+    @for (product of selectedProduct(); track product.id) {
       <div class="product-gallery">
         <div class="main-image">
           <span><img [src]="product.thumbnail" alt="product.name" /></span>
@@ -65,20 +65,34 @@
 
         <!-- Color Selection -->
         <div class="option-group">
-          <span class="option-title"> Color: <strong>Oat</strong> </span>
+          <span class="option-title">
+            Color: <strong>{{ selectedColor() }}</strong>
+          </span>
 
           <div class="color-options">
-            <div class="color-option selected">
+            <div
+              class="color-option"
+              (click)="setColor('oat')"
+              [class.selected]="selectedColor() === 'oat'"
+            >
               <span class="color-dot oat"></span>
               <span>Oat</span>
             </div>
 
-            <div class="color-option">
+            <div
+              class="color-option"
+              (click)="setColor('olive')"
+              [class.selected]="selectedColor() === 'olive'"
+            >
               <span class="color-dot olive"></span>
               <span>Olive</span>
             </div>
 
-            <div class="color-option">
+            <div
+              class="color-option"
+              (click)="setColor('dusty-rose')"
+              [class.selected]="selectedColor() === 'dusty-rose'"
+            >
               <span class="color-dot dusty-rose"></span>
               <span>Dusty rose</span>
             </div>
@@ -87,29 +101,48 @@
 
         <!-- Size Selection -->
         <div class="option-group">
-          <span class="option-title"> Size: <strong>Regular</strong> </span>
+          <span class="option-title">
+            Size: <strong>{{ selectedSize() }}</strong>
+          </span>
 
           <div class="size-options">
-            <button class="size-option selected">Regular</button>
-            <button class="size-option">Large</button>
+            <button
+              class="size-option"
+              (click)="setSize('Regular')"
+              [class.selected]="selectedSize() === 'Regular'"
+            >
+              Regular
+            </button>
+            <button
+              class="size-option"
+              (click)="setSize('Large')"
+              [class.selected]="selectedSize() === 'Large'"
+            >
+              Large
+            </button>
           </div>
         </div>
 
         <!-- Stock Status -->
         <div class="stock-status">
-          <span class="stock-dot"></span>
-          <span>In Stock · Ready to ship</span>
+          @if (product.stock > 0) {
+            <span class="stock-dot"></span>
+            <span>In Stock · Ready to ship</span>
+          } @else {
+            <span class="sold-dot"></span>
+            <span>Sold Out · Coming Back Soon</span>
+          }
         </div>
 
         <!-- Purchase Actions -->
         <div class="purchase-actions">
           <div class="quantity-selector">
-            <button type="button">-</button>
-            <span>1</span>
-            <button type="button">+</button>
+            <button type="button" (click)="decreaseQuantity()">-</button>
+            <span>{{ quantity() }}</span>
+            <button type="button" (click)="increaseQuantity()">+</button>
           </div>
 
-          <button class="add-to-cart">
+          <button class="add-to-cart" (click)="addToCart()">
             <fa-icon [icon]="shopIcon"></fa-icon>
             Add to Cart
           </button>
@@ -126,15 +159,15 @@
         <!-- Additional Information -->
         <div class="accordion-item">
           <div class="accordion-heading">
-            <h3 (click)="showAndHide()">Details & care</h3>
-            @if (isVisible()) {
-              <span (click)="showAndHide()"> + </span>
+            <h3 (click)="toggleSection(1)">Details & care</h3>
+            @if (visibleSections().has(1)) {
+              <span (click)="toggleSection(1)"> + </span>
             } @else {
-              <span (click)="showAndHide()"> -</span>
+              <span (click)="toggleSection(1)"> -</span>
             }
           </div>
 
-          <p [class.show]="isVisible()">
+          <p [class.show]="visibleSections().has(1)">
             100% cotton. Handwoven with love. Regular: 35 × 32 × 10 cm. Large: 43 × 38 × 12 cm. Spot
             clean with cold water and air dry.
           </p>
@@ -143,9 +176,20 @@
 
         <div class="accordion-item">
           <div class="accordion-heading">
-            <h3>Delivery & returns</h3>
-            <span>+</span>
+            <h3 (click)="toggleSection(2)">Delivery & returns</h3>
+            @if (visibleSections().has(2)) {
+              <span (click)="toggleSection(2)"> + </span>
+            } @else {
+              <span (click)="toggleSection(2)"> -</span>
+            }
           </div>
+          <p [class.show]="visibleSections().has(2)">
+            We offer reliable delivery across Egypt. Your order will be carefully packaged with love
+            and delivered straight to your doorstep. If your item arrives damaged or you receive the
+            wrong product, please contact us within 48 hours of delivery, and we'll be happy to
+            help. Because our products are handmade with care, we want every piece to reach you in
+            perfect condition. ❤️
+          </p>
         </div>
         <div class="product-divider"></div>
       </div>
@@ -162,76 +206,23 @@
 
   <div class="related-grid">
     <!-- Product 1 -->
-    <article class="related-card">
-      <div class="related-image">
-        <span>Product Image</span>
-        <button class="related-wishlist">♡</button>
-      </div>
-
-      <div class="related-info">
-        <span class="related-category">Bags & Accessories</span>
-        <h3>The Amira Pouch</h3>
-
-        <div class="related-bottom">
-          <span class="related-price">EGP 480</span>
-          <span class="related-rating">★ 4.8</span>
+    @for (item of suggestedProducts(); track item.id) {
+      <article class="related-card" [routerLink]="['/', routePath.PRODUCTS, item.id]">
+        <div class="related-image">
+          <span><img [src]="item.thumbnail" alt="" class="related-image" /></span>
+          <button class="related-wishlist">♡</button>
         </div>
-      </div>
-    </article>
 
-    <!-- Product 2 -->
-    <article class="related-card">
-      <div class="related-image">
-        <span>Product Image</span>
-        <button class="related-wishlist">♡</button>
-      </div>
+        <div class="related-info">
+          <span class="related-category">{{ item.category }}</span>
+          <h3>{{ item.name }}</h3>
 
-      <div class="related-info">
-        <span class="related-category">Scarves & Shawls</span>
-        <h3>Rosewater Shawl</h3>
-
-        <div class="related-bottom">
-          <span class="related-price">EGP 890</span>
-          <span class="related-rating">★ 4.9</span>
+          <div class="related-bottom">
+            <span class="related-price">EGP {{ item.price }}</span>
+            <span class="related-rating">{{ '★ ' + item.rating }}</span>
+          </div>
         </div>
-      </div>
-    </article>
-
-    <!-- Product 3 -->
-    <article class="related-card">
-      <div class="related-image">
-        <span>Product Image</span>
-        <button class="related-wishlist">♡</button>
-      </div>
-
-      <div class="related-info">
-        <span class="related-category">Home Decorations</span>
-        <h3>Palm Woven Basket</h3>
-
-        <div class="related-bottom">
-          <span class="related-price">EGP 680</span>
-          <span class="related-rating">★ 4.9</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- Product 4 -->
-    <article class="related-card">
-      <div class="related-image">
-        <span>Product Image</span>
-        <span class="made-to-order">MADE TO ORDER</span>
-        <button class="related-wishlist">♡</button>
-      </div>
-
-      <div class="related-info">
-        <span class="related-category">Handmade Gifts</span>
-        <h3>Keepake Embroidery Hoop</h3>
-
-        <div class="related-bottom">
-          <span class="related-price">EGP 570</span>
-          <span class="related-rating">★ 4.9</span>
-        </div>
-      </div>
-    </article>
+      </article>
+    }
   </div>
 </section>

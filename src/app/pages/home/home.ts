@@ -1,10 +1,15 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { fromEvent, map } from 'rxjs';
+
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowTrendUp } from '@fortawesome/free-solid-svg-icons';
-import { ROUTE_TOKENS } from '../../constants/route-tokens';
-import { Route, Router, RouterLink } from '@angular/router';
-import { ProductService } from '../../core/services/product.service';
+
 import { IProduct } from '../../../../product.interface';
+import { ROUTE_TOKENS } from '../../constants/route-tokens';
+import { ProductService } from '../../core/services/product.service';
+
 @Component({
   selector: 'app-home',
   imports: [FontAwesomeModule, RouterLink],
@@ -12,41 +17,66 @@ import { IProduct } from '../../../../product.interface';
   styleUrl: './home.scss',
 })
 export class Home {
+  // ==================== Icons & Constants ====================
+
   routePath = ROUTE_TOKENS;
   trendArrow = faArrowTrendUp;
+
+  // ==================== Dependencies Injection ====================
+
   private readonly route = inject(Router);
   private readonly productService = inject(ProductService);
-  private readonly products = this.productService.getProduct();
-  screenWidth = signal(window.innerWidth);
 
-  constructor() {
-    window.addEventListener('resize', () => {
-      this.screenWidth.set(window.innerWidth);
-    });
-  }
+  // ==================== Signals ====================
 
+  /** Stores the reactive product list. */
+  private readonly products = this.productService.getProducts();
+
+  /** Tracks the current browser window width. */
+  screenWidth = toSignal(fromEvent(window, 'resize').pipe(map(() => window.innerWidth)), {
+    initialValue: window.innerWidth,
+  });
+
+  // ==================== Computed Signals ====================
+
+  /** Returns four randomly selected products with ratings above 4. */
   hightStarsPrducts = computed(() => {
-    let filteredProducts: IProduct[] = this.products().filter(
+    const filteredProducts: IProduct[] = this.products().filter(
       (product) => (product.rating ?? 0) > 4,
     );
+
     return this.randomProducts(filteredProducts, 4);
   });
 
+  /** Returns randomly selected products marked as featured. */
   featuredProducts = computed(() => {
-    const filteredProducts = this.products().filter((p) => p.isFeatured === true);
+    const filteredProducts = this.products().filter((p) => p.isFeatured);
 
     return this.randomProducts(filteredProducts, 5);
   });
 
+  /** Returns a responsive number of featured products based on screen width. */
   newProducts = computed(() => {
-    let count = this.screenWidth() <= 1024 ? 4 : 5;
+    const count = this.screenWidth() <= 1024 ? 4 : 5;
+
     return this.featuredProducts().slice(0, count);
   });
 
-  randomProducts(product: IProduct[], times: number): IProduct[] {
-    return [...product].sort(() => Math.random() - 0.5).slice(0, times);
+  // ==================== Methods ====================
+
+  /**
+   * Returns a specified number of randomly selected products.
+   * @param product - The array of products to select from.
+   * @param times - The number of products to return.
+   */
+  randomProducts(product: IProduct[], times: number) {
+    return this.productService.randomProducts(product, times);
   }
 
+  /**
+   * Navigates to the details page of the selected product.
+   * @param id - The unique identifier of the product.
+   */
   getProductDetails(id: number) {
     this.route.navigate([this.routePath.PRODUCTS, id]);
   }

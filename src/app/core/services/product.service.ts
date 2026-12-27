@@ -18,7 +18,12 @@ export class ProductService {
   // this is for menna
 
   private readonly products = allProducts;
-  getProduct() {
+  getProducts() {
     return computed(() => this.products?.[0]?.products ?? []);
+  }
+  //
+
+  randomProducts(product: IProduct[], times: number): IProduct[] {
+    return [...product].sort(() => Math.random() - 0.5).slice(0, times);
   }
 }

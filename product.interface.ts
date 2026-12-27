@@ -4,6 +4,7 @@ export interface IProduct {
   description: string;
   price: number;
   discountPrice?: number;
+  category: string;
 
   categoryId: number;
 
