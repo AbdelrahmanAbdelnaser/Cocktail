@@ -49,27 +49,27 @@
     <section [routerLink]="['/', routePath.CATEGORIES]">All collections →</section>
   </section>
   <section class="module-body collections-body cards-container">
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/tote.png" alt="tote" />
       <p class="title">Bags & accessories</p>
     </div>
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/shawl.png" alt="shawl" />
       <p class="title">Scarves & shawls</p>
     </div>
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/baby.png" alt="baby" />
       <p class="title">Baby clothing</p>
     </div>
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/wedding.png" alt="wedding" />
       <p class="title">Wedding accessories</p>
     </div>
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/decor.png" alt="décor" />
       <p class="title">Home décor</p>
     </div>
-    <div class="card">
+    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
       <img src="/assets/images/Home/gifts.png" alt="gifts" />
       <p class="title">Personalized gifts</p>
     </div>
@@ -105,26 +105,13 @@
     <section [routerLink]="['/', routePath.PRODUCTS]">Explore new arrivals →</section>
   </section>
   <section class="just-in-body module-body cards-container">
-    <div class="card">
-      <img src="/assets/images/Home/decor.png" alt="decor" />
-      <p class="title">Dune Ceramic Set</p>
-      <span class="price">EGP 920</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/gifts.png" alt="gifts" />
-      <p class="title">Keepsake Embroidery Hoop</p>
-      <span class="price">EGP 570</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/basket.png" alt="basket" />
-      <p class="title">Palm Woven Basket</p>
-      <span class="price">EGP 680</span>
-    </div>
-    <div class="card">
-      <img src="/assets/images/Home/pouch.png" alt="Pouch" />
-      <p class="title">The Amira Pouch</p>
-      <span class="price">EGP 480</span>
-    </div>
+    @for (product of featuredProducts(); track product.id) {
+      <div class="card">
+        <img [src]="product.thumbnail" [alt]="product.name" />
+        <p class="title">{{ product.name }}</p>
+        <span class="price">EGP {{ product.price }}</span>
+      </div>
+    }
   </section>
 </section>
 
@@ -189,7 +176,7 @@
 
 <!-- from our Studio   -->
 
-<section class="module">
+<!-- <section class="module">
   <section class="module-head">
     <section>
       <h1>A little more Cocktail</h1>
@@ -198,12 +185,12 @@
   </section>
   <section class="module-body studio-body cards-container">
     @for (product of newProducts(); track product.id) {
-      <div class="card">
+      <div class="card" [routerLink]="['/', routePath.PRODUCTS, product.id]">
         <img [src]="product.thumbnail" [alt]="product.name" />
       </div>
     }
   </section>
-</section>
+</section> -->
 
 <!-- subscribe -->
 

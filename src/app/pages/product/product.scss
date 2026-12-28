@@ -392,6 +392,7 @@
 
 .product-card {
   min-width: 0;
+  cursor: pointer;
 
   .product-image {
     width: 100%;
@@ -409,28 +410,13 @@
 // Image Placeholder
 // ==============================
 
-.image-placeholder {
+.product-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, $bg-section 0%, $bg-secondary 50%, $bg-section 100%);
-  transition: background-color 0.3s ease;
-
-  span {
-    padding: 8px 12px;
-    border: 1px dashed $secondary-color;
-    color: $text-secondary;
-    font-size: $detail-font + 1px;
-    opacity: 0.7;
-  }
-}
-
-.product-card:hover {
-  .image-placeholder {
-    background-color: $bg-secondary;
-  }
+  object-fit: cover;
 }
 
 // ==============================

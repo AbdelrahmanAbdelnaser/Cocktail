@@ -11,5 +11,5 @@ import { RouterLink } from '@angular/router';
 })
 export class Categories {
   arrowIcon = faArrowRight;
-  routes = ROUTE_TOKENS;
+  routePath = ROUTE_TOKENS;
 }

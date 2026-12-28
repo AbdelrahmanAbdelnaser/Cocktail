@@ -1,50 +1,91 @@
 <section class="confirmation-page">
-  <div class="confirmation-card">
-    <!-- Success Icon -->
-    <div class="success-icon">
-      <span>✓</span>
+  @if (order(); as userOrder) {
+    <div class="confirmation-card">
+      <div class="success-icon">
+        <span>✓</span>
+      </div>
+
+      <span class="section-label">ORDER CONFIRMED</span>
+
+      <h1>
+        Thank you for your<br />
+        order.
+      </h1>
+
+      <p class="confirmation-description">
+        Your pieces are reserved. Look out for an order confirmation by email and an update when
+        your order ships.
+      </p>
+
+      <div class="order-details">
+        <div class="detail-row">
+          <span>Order number</span>
+          <strong>CT-1042</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Delivering to</span>
+          <strong>
+            {{ userOrder.customer.governorate }}, {{ userOrder.customer.city }},
+            {{ userOrder.customer.street }}
+          </strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Payment</span>
+          <strong>
+            {{ userOrder.customer.payment === 'cash' ? 'Cash on Delivery' : 'Credit Card' }}
+          </strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Customer</span>
+          <strong>{{ userOrder.customer.fullName }}</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Email</span>
+          <strong>{{ userOrder.customer.email }}</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Total</span>
+          <strong>{{ userOrder.total }} EGP</strong>
+        </div>
+
+        <div class="detail-row">
+          <span>Expected delivery</span>
+          <strong>2–5 days</strong>
+        </div>
+      </div>
+
+      <button type="button" class="continue-btn" [routerLink]="['/', routePath.PRODUCTS]">
+        Continue shopping
+        <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
+      </button>
     </div>
-
-    <!-- Heading -->
-    <span class="section-label">ORDER CONFIRMED</span>
-
-    <h1>
-      Thank you for your<br />
-      order.
-    </h1>
-
-    <p class="confirmation-description">
-      Your pieces are reserved. Look out for an order confirmation by email and an update when your
-      order ships.
-    </p>
-
-    <!-- Order Details -->
-    <div class="order-details">
-      <div class="detail-row">
-        <span>Order number</span>
-        <strong>CT-1042</strong>
+  } @else {
+    <div class="confirmation-card">
+      <div class="failed-icon">
+        <span>x</span>
       </div>
 
-      <div class="detail-row">
-        <span>Delivering to</span>
-        <strong>Your address</strong>
-      </div>
+      <span class="section-label">ORDER FAILED</span>
 
-      <div class="detail-row">
-        <span>Payment</span>
-        <strong>Cash on Delivery</strong>
-      </div>
+      <h1>
+        Oops! Something<br />
+        went wrong.
+      </h1>
 
-      <div class="detail-row">
-        <span>Expected delivery</span>
-        <strong>2–5 days</strong>
-      </div>
+      <p class="confirmation-description">
+        Unfortunately, we couldn't process your order. Please try again or contact our support team
+        if you need assistance.
+      </p>
+
+      <button type="button" class="continue-btn" [routerLink]="['/', routePath.PRODUCTS]">
+        Continue shopping
+        <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
+      </button>
     </div>
-
-    <!-- Continue Shopping -->
-    <button type="button" class="continue-btn" [routerLink]="['/', routes.PRODUCTS]">
-      Continue shopping
-      <span><fa-icon [icon]="arrowIcon"> </fa-icon></span>
-    </button>
-  </div>
+  }
 </section>

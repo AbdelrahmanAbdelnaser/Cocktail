@@ -744,6 +744,347 @@
       "total": 4330,
       "status": "",
       "id": "JR3vHO9jbWU"
+    },
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 6,
+          "name": "Baby Crochet Booties",
+          "description": "Comfortable handmade crochet shoes for newborns.",
+          "price": 280,
+          "categoryId": 1,
+          "images": [
+            "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946"
+          ],
+          "thumbnail": "https://hookandneedleuk.com/cdn/shop/files/387553804_970358017368596_579489763662710754_n.jpg?v=1712871922&width=1946",
+          "stock": 18,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.8,
+          "reviewsCount": 14,
+          "sizes": [
+            "Newborn",
+            "0-3M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-15",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 1
+        },
+        {
+          "id": 20,
+          "name": "Elegant Crochet Evening Bag",
+          "description": "A timeless handmade crochet bag for special occasions.",
+          "price": 1350,
+          "categoryId": 4,
+          "images": [
+            "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/40897722/r/il/8011d7/8248471008/il_800x800.8248471008_aldx.jpg",
+          "stock": 4,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 4.9,
+          "reviewsCount": 14,
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wood"
+          ],
+          "createdAt": "2026-12-01",
+          "category": "Bags & Accessories",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 3
+        },
+        {
+          "id": 4,
+          "name": "Handmade Baby Cardigan",
+          "description": "Elegant crochet cardigan with wooden buttons.",
+          "price": 700,
+          "categoryId": 1,
+          "images": [
+            "https://twistedbythesea.co.uk/cdn/shop/files/Crochet-baby-cardigan-palm-beach-8.jpg?v=1784458141&width=1946"
+          ],
+          "thumbnail": "https://twistedbythesea.co.uk/cdn/shop/files/Crochet-baby-cardigan-palm-beach-8.jpg?v=1784458141&width=1946",
+          "stock": 15,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.7,
+          "reviewsCount": 9,
+          "sizes": [
+            "0-3M",
+            "3-6M",
+            "6-12M"
+          ],
+          "colors": [
+            "Cream",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-17",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 4
+        }
+      ],
+      "total": 7130,
+      "status": "",
+      "id": "ps1u-lEm4_Q"
+    },
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 12,
+          "name": "Chunky Winter Scarf",
+          "description": "Warm handmade scarf with a cozy chunky texture.",
+          "price": 750,
+          "categoryId": 3,
+          "images": [
+            "https://i.etsystatic.com/63806420/r/il/726f2d/7572883786/il_1140xN.7572883786_93pz.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/63806420/r/il/726f2d/7572883786/il_1140xN.7572883786_93pz.jpg",
+          "stock": 9,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.8,
+          "reviewsCount": 13,
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Oatmeal"
+          ],
+          "materials": [
+            "Acrylic Yarn",
+            "Wool"
+          ],
+          "createdAt": "2026-12-09",
+          "category": "Scarves & Shawls",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 1
+        }
+      ],
+      "total": 750,
+      "status": "",
+      "id": "qkvObAGi6Yw"
+    },
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 3,
+          "name": "Baby Crochet Outfit Set",
+          "description": "A beautiful handmade outfit including romper, bonnet and booties.",
+          "price": 1250,
+          "categoryId": 1,
+          "images": [
+            "https://i.etsystatic.com/25742805/r/il/0d0205/7954831274/il_fullxfull.7954831274_qryg.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/25742805/r/il/0d0205/7954831274/il_fullxfull.7954831274_qryg.jpg",
+          "stock": 6,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 5,
+          "reviewsCount": 21,
+          "sizes": [
+            "Newborn",
+            "0-3M",
+            "3-6M"
+          ],
+          "colors": [
+            "Ivory",
+            "Beige"
+          ],
+          "materials": [
+            "Cotton",
+            "Wool"
+          ],
+          "createdAt": "2026-12-18",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 3
+        }
+      ],
+      "total": 3750,
+      "status": "",
+      "id": "zECeVVX9bBQ"
+    },
+    {
+      "userId": 1,
+      "products": [
+        {
+          "id": 2,
+          "name": "Crochet Baby Romper",
+          "description": "Soft handmade romper with wooden buttons.",
+          "price": 950,
+          "categoryId": 1,
+          "images": [
+            "https://i.etsystatic.com/59237394/r/il/d87c89/8021299011/il_fullxfull.8021299011_4be3.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/59237394/r/il/d87c89/8021299011/il_fullxfull.8021299011_4be3.jpg",
+          "stock": 8,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 4.8,
+          "reviewsCount": 12,
+          "sizes": [
+            "Newborn",
+            "0-3M",
+            "3-6M"
+          ],
+          "colors": [
+            "Beige",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton Yarn"
+          ],
+          "createdAt": "2026-12-19",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 3
+        }
+      ],
+      "total": 2850,
+      "status": "Pending",
+      "customer": {
+        "fullName": "Abdelrahman Abdelnaser",
+        "email": "abdelnaserabdelrahman74@gmail.com",
+        "phone": "01063706049",
+        "governorate": "Alexandria",
+        "city": "New Cairo",
+        "street": "dafasdv",
+        "apartment": "",
+        "payment": "card"
+      },
+      "id": "A5Agt2QhlfY"
+    },
+    {
+      "userId": "abdelnaserabdelrahman74@gmail.com",
+      "products": [
+        {
+          "id": 15,
+          "name": "Boho Crochet Wrap",
+          "description": "Elegant lightweight wrap for everyday styling.",
+          "price": 900,
+          "categoryId": 3,
+          "images": [
+            "https://i.etsystatic.com/67802936/r/il/19085f/8550767516/il_794xN.8550767516_3ejp.jpg"
+          ],
+          "thumbnail": "https://i.etsystatic.com/67802936/r/il/19085f/8550767516/il_794xN.8550767516_3ejp.jpg",
+          "stock": 6,
+          "isAvailable": true,
+          "isFeatured": false,
+          "rating": 4.8,
+          "reviewsCount": 15,
+          "sizes": [
+            "One Size"
+          ],
+          "colors": [
+            "Beige",
+            "Ivory"
+          ],
+          "materials": [
+            "Cotton Thread"
+          ],
+          "createdAt": "2026-12-06",
+          "category": "Scarves & Shawls",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 4
+        }
+      ],
+      "total": 3600,
+      "status": "Pending",
+      "customer": {
+        "fullName": "Abdelrahman Abdelnaser",
+        "email": "abdelnaserabdelrahman74@gmail.com",
+        "phone": "01063706049",
+        "governorate": "Giza",
+        "city": "New Cairo",
+        "street": "dafasdv",
+        "apartment": "",
+        "payment": "cash"
+      },
+      "id": "eaR4pGIOstc"
+    },
+    {
+      "userId": "abdelnaserabdelrahman74@gmail.com",
+      "products": [
+        {
+          "id": 1,
+          "name": "Vintage Crochet Baby Dress",
+          "description": "A delicate handmade crochet dress for little girls.",
+          "price": 850,
+          "discountPrice": 750,
+          "categoryId": 1,
+          "images": [
+            "https://cotandcandybaby.com/cdn/shop/files/Z1233826.jpg?v=1752494283&width=1946"
+          ],
+          "thumbnail": "https://cotandcandybaby.com/cdn/shop/files/Z1233826.jpg?v=1752494283&width=1946",
+          "stock": 12,
+          "isAvailable": true,
+          "isFeatured": true,
+          "rating": 4.9,
+          "reviewsCount": 18,
+          "sizes": [
+            "0-3M",
+            "3-6M",
+            "6-12M"
+          ],
+          "colors": [
+            "Beige",
+            "Ivory",
+            "Cream"
+          ],
+          "materials": [
+            "Cotton",
+            "Soft Yarn"
+          ],
+          "createdAt": "2026-12-20",
+          "category": "Handmade Baby Clothes",
+          "orderColor": "oat",
+          "orderSize": "Regular",
+          "orderQuantity": 4
+        }
+      ],
+      "total": 3400,
+      "status": "Pending",
+      "customer": {
+        "fullName": "Abdelrahman Abdelnaser",
+        "email": "abdelnaserabdelrahman74@gmail.com",
+        "phone": "01063706049",
+        "governorate": "Alexandria",
+        "city": "Maadi",
+        "street": "dafasdv",
+        "apartment": "",
+        "payment": "cash"
+      },
+      "id": "idIEz4keMSQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

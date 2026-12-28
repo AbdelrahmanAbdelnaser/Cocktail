@@ -1,8 +1,9 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons';
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
 import { RouterLink } from '@angular/router';
+import { OrderService } from '../../core/services/order.service';
 
 @Component({
   selector: 'app-confirmation',
@@ -12,5 +13,8 @@ import { RouterLink } from '@angular/router';
 })
 export class Confirmation {
   arrowIcon = faArrowRight;
-  routes = ROUTE_TOKENS;
+  routePath = ROUTE_TOKENS;
+  private readonly orderService = inject(OrderService);
+
+  readonly order = this.orderService.order;
 }

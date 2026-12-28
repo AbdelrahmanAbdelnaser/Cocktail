@@ -28,6 +28,7 @@
           type="text"
           placeholder="Search handmade pieces..."
           aria-label="Search handmade pieces"
+          (input)="searchFilter($event)"
         />
       </div>
 
@@ -108,169 +109,37 @@
       <!-- Products Section -->
       <div class="products-section">
         <div class="products-header">
-          <span>8 products</span>
+          <span>{{ products().length }} products</span>
           <span class="all-categories">All categories</span>
         </div>
 
         <div class="products-grid">
-          <!-- Product 1 -->
-          <article class="product-card">
-            <div class="product-image">
-              <span class="product-badge">BESTSELLER</span>
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
+          @for (product of filteredProducts(); track product.id) {
+            <article class="product-card" [routerLink]="['/', routePath.PRODUCTS, product.id]">
+              <div class="product-image">
+                @if (product.isFeatured) {
+                  <span class="product-badge">NEW</span>
+                }
+                <button class="wishlist-button" type="button" aria-label="Add to wishlist">
+                  ♡
+                </button>
+                <img [src]="product.thumbnail" [alt]="product.name" class="product-photo" />
               </div>
-            </div>
 
-            <div class="product-info">
-              <span class="product-category">Bags &amp; Accessories</span>
-              <h3>The Noura Tote</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
+              <div class="product-info">
+                <span class="product-category">{{ product.category }}</span>
+                <h3>{{ product.name }}</h3>
+                <div class="product-bottom">
+                  <span class="product-price">EGP {{ product.price }}</span>
+                  <span class="product-rating">★ {{ product.rating }}</span>
+                </div>
               </div>
-            </div>
-          </article>
-
-          <!-- Product 2 -->
-          <article class="product-card">
-            <div class="product-image">
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Scarves &amp; Shawls</span>
-              <h3>Rosewater Shawl</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 3 -->
-          <article class="product-card">
-            <div class="product-image">
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Handmade Baby Clothes</span>
-              <h3>Misk Knit Set</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 4 -->
-          <article class="product-card">
-            <div class="product-image">
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Wedding Accessories</span>
-              <h3>Layla Pearl Comb</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 5 -->
-          <article class="product-card">
-            <div class="product-image">
-              <span class="product-badge">NEW</span>
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Home Decorations</span>
-              <h3>Dune Ceramic Set</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 6 -->
-          <article class="product-card">
-            <div class="product-image">
-              <span class="product-badge">MADE TO ORDER</span>
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Handmade Gifts</span>
-              <h3>Keepsake Embroidery Hoop</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 7 -->
-          <article class="product-card">
-            <div class="product-image">
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Home Decorations</span>
-              <h3>Palm Woven Basket</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Product 8 -->
-          <article class="product-card">
-            <div class="product-image">
-              <button class="wishlist-button" type="button" aria-label="Add to wishlist">♡</button>
-              <div class="image-placeholder">
-                <span>Product Image</span>
-              </div>
-            </div>
-
-            <div class="product-info">
-              <span class="product-category">Bags &amp; Accessories</span>
-              <h3>The Amira Pouch</h3>
-              <div class="product-bottom">
-                <span class="product-price">EGP —</span>
-                <span class="product-rating">★ —</span>
-              </div>
-            </div>
-          </article>
+            </article>
+          }
         </div>
 
         <div class="products-footer">
-          <span>Showing all 8 pieces</span>
+          <span>Showing all {{ products().length }} pieces</span>
         </div>
       </div>
     </div>

@@ -2,8 +2,8 @@
   <!-- Page Heading -->
   <div class="cart-heading">
     <p class="breadcrumb">
-      <span [routerLink]="['/', routes.HOME]">Home</span> /
-      <span [routerLink]="['/', routes.PRODUCTS]"> Shop</span> / <span>Shopping cart</span>
+      <span [routerLink]="['/', routePath.HOME]">Home</span> /
+      <span [routerLink]="['/', routePath.PRODUCTS]"> Shop</span> / <span>Shopping cart</span>
     </p>
     <div class="title-wrapper">
       <h1>Shopping cart</h1>
@@ -71,7 +71,7 @@
       }
 
       <!-- Continue Shopping -->
-      <a [routerLink]="['/', routes.PRODUCTS]" class="continue-shopping">
+      <a [routerLink]="['/', routePath.PRODUCTS]" class="continue-shopping">
         <span><fa-icon [icon]="arrowIcon"></fa-icon></span>
         Continue shopping
       </a>
@@ -102,10 +102,10 @@
 
       <p class="shipping-note">Shipping is confirmed at checkout.</p>
 
-      <a [routerLink]="['/', routes.CHECKOUT]" class="checkout-btn">
+      <button (click)="itsOK()" class="checkout-btn">
         Proceed to checkout
         <span>-></span>
-      </a>
+      </button>
 
       <div class="payment-note">
         <span><fa-icon [icon]="shieldIcon"></fa-icon></span>

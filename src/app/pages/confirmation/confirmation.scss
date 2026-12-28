@@ -31,7 +31,8 @@
 
 /* Success Icon */
 
-.success-icon {
+.success-icon,
+.failed-icon {
   width: 48px;
   height: 48px;
 
@@ -49,6 +50,12 @@
     color: $primary-color;
     font-size: 17px;
     font-weight: 600;
+  }
+}
+.failed-icon {
+  background-color: #f44336;
+  span {
+    color: #e9eee5;
   }
 }
 

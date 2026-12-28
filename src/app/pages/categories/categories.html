@@ -3,7 +3,7 @@
   <section class="categories-hero">
     <div class="hero-content">
       <div class="breadcrumb">
-        <span [routerLink]="['/', routes.HOME]">Home </span> / <span> Categories</span>
+        <span [routerLink]="['/', routePath.HOME]">Home </span> / <span> Categories</span>
       </div>
 
       <span class="hero-label">THE COLLECTIONS</span>
@@ -18,9 +18,9 @@
   <section class="collections-section">
     <div class="collections-grid">
       <!-- Collection 1 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span><img src="/assets/images/Home/baby.png" alt="" class="collection-photo" /></span>
         </div>
 
         <div class="collection-info">
@@ -34,9 +34,9 @@
       </article>
 
       <!-- Collection 2 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span><img src="/assets/images/Home/wedding.png" alt="" class="collection-photo" /></span>
         </div>
 
         <div class="collection-info">
@@ -50,9 +50,9 @@
       </article>
 
       <!-- Collection 3 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span><img src="/assets/images/Home/shawl.png" alt="" class="collection-photo" /></span>
         </div>
 
         <div class="collection-info">
@@ -66,9 +66,11 @@
       </article>
 
       <!-- Collection 4 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span>
+            <img src="/assets/images/Home/tote.png" alt="" class="collection-photo" />
+          </span>
         </div>
 
         <div class="collection-info">
@@ -82,9 +84,11 @@
       </article>
 
       <!-- Collection 5 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span
+            ><img src="/assets/images/Home/decor.png" alt="decor" class="collection-photo"
+          /></span>
         </div>
 
         <div class="collection-info">
@@ -98,9 +102,11 @@
       </article>
 
       <!-- Collection 6 -->
-      <article class="collection-card">
+      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
         <div class="collection-image">
-          <span>Image Placeholder</span>
+          <span>
+            <img src="/assets/images/Home/gifts.png" alt="gifts" class="collection-photo" />
+          </span>
         </div>
 
         <div class="collection-info">

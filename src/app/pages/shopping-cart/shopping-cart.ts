@@ -2,7 +2,7 @@ import { Component, computed, inject } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 import { faArrowLeft, faShieldHalved } from '@fortawesome/free-solid-svg-icons';
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { CartService } from '../../core/services/cart.service';
 import { OrderProduct } from '../../../../orderProduct.interface';
 import { products } from '../../../../allProducts';
@@ -16,7 +16,8 @@ import { DecimalPipe } from '@angular/common';
 export class ShoppingCart {
   arrowIcon = faArrowLeft;
   shieldIcon = faShieldHalved;
-  routes = ROUTE_TOKENS;
+  routePath = ROUTE_TOKENS;
+  router = inject(Router);
   private readonly cartService = inject(CartService);
   products = this.cartService.cartProducts;
   subTotal = this.cartService.subTotal;
@@ -31,5 +32,9 @@ export class ShoppingCart {
   decrease(product: OrderProduct) {
     if (product.orderQuantity <= 1) return;
     this.cartService.decrease(product);
+  }
+
+  itsOK() {
+    this.products().length > 0 ? this.router.navigate(['/', this.routePath.CHECKOUT]) : false;
   }
 }

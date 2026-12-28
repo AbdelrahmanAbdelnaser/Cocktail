@@ -8,6 +8,7 @@
   width: 100%;
   background-color: $bg-primary;
   overflow: hidden;
+  user-select: none;
 }
 
 .breadcrumb {
@@ -87,6 +88,7 @@
 // ==============================
 
 .collection-card {
+  cursor: pointer;
   min-width: 0;
   background-color: $bg-card;
   transition: transform 0.3s ease;
@@ -116,11 +118,21 @@
     transition: background-color 0.3s ease;
 
     span {
+      display: block;
+      width: 100%;
+      height: 100%;
       font-size: 11px;
       color: $text-third;
       letter-spacing: 1px;
       opacity: 0.8;
     }
+  }
+
+  .collection-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   .collection-info {
