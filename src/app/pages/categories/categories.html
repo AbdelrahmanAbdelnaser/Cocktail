@@ -18,7 +18,7 @@
   <section class="collections-section">
     <div class="collections-grid">
       <!-- Collection 1 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Handmade Baby Clothes')">
         <div class="collection-image">
           <span><img src="/assets/images/Home/baby.png" alt="" class="collection-photo" /></span>
         </div>
@@ -34,7 +34,7 @@
       </article>
 
       <!-- Collection 2 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Wedding Accessories')">
         <div class="collection-image">
           <span><img src="/assets/images/Home/wedding.png" alt="" class="collection-photo" /></span>
         </div>
@@ -50,7 +50,7 @@
       </article>
 
       <!-- Collection 3 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Scarves & Shawls')">
         <div class="collection-image">
           <span><img src="/assets/images/Home/shawl.png" alt="" class="collection-photo" /></span>
         </div>
@@ -66,7 +66,7 @@
       </article>
 
       <!-- Collection 4 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Bags & Accessories')">
         <div class="collection-image">
           <span>
             <img src="/assets/images/Home/tote.png" alt="" class="collection-photo" />
@@ -84,7 +84,7 @@
       </article>
 
       <!-- Collection 5 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Home Decorations')">
         <div class="collection-image">
           <span
             ><img src="/assets/images/Home/decor.png" alt="decor" class="collection-photo"
@@ -102,7 +102,7 @@
       </article>
 
       <!-- Collection 6 -->
-      <article class="collection-card" [routerLink]="['/', routePath.PRODUCTS]">
+      <article class="collection-card" (click)="selectCategory('Handmade Gifts')">
         <div class="collection-image">
           <span>
             <img src="/assets/images/Home/gifts.png" alt="gifts" class="collection-photo" />

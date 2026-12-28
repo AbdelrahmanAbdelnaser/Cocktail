@@ -21,6 +21,7 @@ export class Home {
 
   routePath = ROUTE_TOKENS;
   trendArrow = faArrowTrendUp;
+  router = inject(Router);
 
   // ==================== Dependencies Injection ====================
 
@@ -79,5 +80,10 @@ export class Home {
    */
   getProductDetails(id: number) {
     this.route.navigate([this.routePath.PRODUCTS, id]);
+  }
+
+  selectCategory(category: string) {
+    this.router.navigate(['/', this.routePath.PRODUCTS]);
+    this.productService.getSelectedCategory(category);
   }
 }

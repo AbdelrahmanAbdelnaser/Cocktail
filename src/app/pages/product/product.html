@@ -29,17 +29,8 @@
           placeholder="Search handmade pieces..."
           aria-label="Search handmade pieces"
           (input)="searchFilter($event)"
+          [value]="searchValue()"
         />
-      </div>
-
-      <div class="sort-box">
-        <label for="sort-products">Sort by:</label>
-        <select id="sort-products">
-          <option>Featured</option>
-          <option>Price: Low to High</option>
-          <option>Price: High to Low</option>
-          <option>Newest</option>
-        </select>
       </div>
     </div>
 
@@ -49,44 +40,72 @@
       <aside class="shop-sidebar">
         <div class="filter-header">
           <h2>Filters</h2>
-          <button type="button" class="clear-filter">Clear all</button>
+          <button type="button" (click)="resetFilters()" class="clear-filter">Clear all</button>
         </div>
 
         <div class="filter-group">
           <h3>CATEGORY</h3>
 
           <label class="filter-option">
-            <input type="checkbox" checked />
+            <input
+              type="checkbox"
+              [checked]="allChecked()"
+              (change)="onCategoryChange('All', $event)"
+            />
             <span>All products</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Handmade Baby Clothes')"
+              (change)="onCategoryChange('Handmade Baby Clothes', $event)"
+            />
             <span>Handmade Baby Clothes</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Wedding Accessories')"
+              (change)="onCategoryChange('Wedding Accessories', $event)"
+            />
             <span>Wedding Accessories</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Scarves & Shawls')"
+              (change)="onCategoryChange('Scarves & Shawls', $event)"
+            />
             <span>Scarves &amp; Shawls</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Bags & Accessories')"
+              (change)="onCategoryChange('Bags & Accessories', $event)"
+            />
             <span>Bags &amp; Accessories</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Home Decorations')"
+              (change)="onCategoryChange('Home Decorations', $event)"
+            />
             <span>Home Decorations</span>
           </label>
 
           <label class="filter-option">
-            <input type="checkbox" />
+            <input
+              type="checkbox"
+              [checked]="allChecked() || filteredCategories().has('Handmade Gifts')"
+              (change)="onCategoryChange('Handmade Gifts', $event)"
+            />
             <span>Handmade Gifts</span>
           </label>
         </div>
@@ -94,14 +113,32 @@
         <div class="price-range">
           <p>PRICE RANGE</p>
           <div class="range-slider">
-            <div class="slider-track"></div>
+            <div class="slider-track" [style.background]="trackBackground()"></div>
 
-            <input type="range" id="minPrice" min="0" max="1000" value="0" />
-            <input type="range" id="maxPrice" min="0" max="1000" value="1000" />
+            <input
+              type="range"
+              id="minPrice"
+              min="0"
+              max="2000"
+              step="100"
+              value="0"
+              [value]="minPrice()"
+              (input)="updateMin($event)"
+            />
+            <input
+              type="range"
+              id="maxPrice"
+              min="0"
+              max="2000"
+              step="100"
+              value="1000"
+              [value]="maxPrice()"
+              (input)="updateMax($event)"
+            />
           </div>
           <div class="price">
-            <p>EGP 0</p>
-            <p>EGP 1,500</p>
+            <p>EGP {{ minPrice() }}</p>
+            <p>EGP {{ maxPrice() }}</p>
           </div>
         </div>
       </aside>
@@ -109,8 +146,10 @@
       <!-- Products Section -->
       <div class="products-section">
         <div class="products-header">
-          <span>{{ products().length }} products</span>
-          <span class="all-categories">All categories</span>
+          <span>{{ filteredProducts().length }} products</span>
+          @if (allChecked()) {
+            <span class="all-categories">All categories</span>
+          }
         </div>
 
         <div class="products-grid">

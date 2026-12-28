@@ -49,27 +49,27 @@
     <section [routerLink]="['/', routePath.CATEGORIES]">All collections →</section>
   </section>
   <section class="module-body collections-body cards-container">
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Bags & Accessories')">
       <img src="/assets/images/Home/tote.png" alt="tote" />
       <p class="title">Bags & accessories</p>
     </div>
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Scarves & Shawls')">
       <img src="/assets/images/Home/shawl.png" alt="shawl" />
       <p class="title">Scarves & shawls</p>
     </div>
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Handmade Baby Clothes')">
       <img src="/assets/images/Home/baby.png" alt="baby" />
       <p class="title">Baby clothing</p>
     </div>
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Wedding Accessories')">
       <img src="/assets/images/Home/wedding.png" alt="wedding" />
       <p class="title">Wedding accessories</p>
     </div>
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Home Decorations')">
       <img src="/assets/images/Home/decor.png" alt="décor" />
       <p class="title">Home décor</p>
     </div>
-    <div class="card" [routerLink]="['/', routePath.PRODUCTS]">
+    <div class="card" (click)="selectCategory('Handmade Gifts')">
       <img src="/assets/images/Home/gifts.png" alt="gifts" />
       <p class="title">Personalized gifts</p>
     </div>
@@ -106,7 +106,7 @@
   </section>
   <section class="just-in-body module-body cards-container">
     @for (product of featuredProducts(); track product.id) {
-      <div class="card">
+      <div class="card" [routerLink]="['/', routePath.PRODUCTS, product.id]">
         <img [src]="product.thumbnail" [alt]="product.name" />
         <p class="title">{{ product.name }}</p>
         <span class="price">EGP {{ product.price }}</span>

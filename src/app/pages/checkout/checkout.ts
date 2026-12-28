@@ -66,6 +66,6 @@ export class Checkout {
       customer: formData,
     };
     this.orderService.setOrder(userOrder);
-    this.cartService.saveOrders(userOrder);
+    // this.cartService.saveOrders(userOrder);
   }
 }
