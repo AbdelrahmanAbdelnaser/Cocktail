@@ -8,8 +8,8 @@
   user-select: none;
 
   width: 100%;
-  background-color: $bg-primary;
-  color: $text-primary;
+  background-color: var(--bg-primary);
+  color: var(--primary-color);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -24,7 +24,7 @@
 .shop-hero {
   width: 100%;
   min-height: 200px;
-  background-color: $bg-secondary;
+  background-color: var(--bg-secondary);
   display: flex;
   align-items: center;
   padding: 35px 5%;
@@ -39,7 +39,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    color: $text-secondary;
+    color: var(--secondary-color);
     font-size: 11px;
     margin-bottom: 20px;
 
@@ -56,7 +56,7 @@
     display: block;
     font-size: 9px;
     letter-spacing: 2px;
-    color: $accent-color;
+    color: var(--accent-color);
     margin-bottom: 8px;
   }
 
@@ -65,12 +65,12 @@
     font-size: 48px;
     font-weight: 500;
     line-height: 1.1;
-    color: $primary-color;
+    color: var(--primary-color);
     margin-bottom: 12px;
   }
 
   p {
-    color: $text-secondary;
+    color: var(--secondary-color);
     font-size: 12px;
     line-height: 1.7;
   }
@@ -105,11 +105,11 @@
   align-items: center;
   gap: 10px;
   padding: 0 13px;
-  background-color: $bg-card;
-  border: 1px solid $border-color;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
 
   .search-icon {
-    color: $text-secondary;
+    color: var(--secondary-color);
     font-size: 20px;
     line-height: 1;
   }
@@ -118,11 +118,11 @@
     width: 100%;
     height: 100%;
     background: transparent;
-    color: $text-primary;
+    color: var(--primary-color);
     font-size: 11px;
 
     &::placeholder {
-      color: $text-secondary;
+      color: var(--secondary-color);
       opacity: 0.8;
     }
   }
@@ -136,26 +136,26 @@
   justify-content: center;
   gap: 5px;
   padding: 0 10px;
-  background-color: $bg-card;
-  border: 1px solid $border-color;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
 
   label {
     font-size: 10px;
-    color: $text-secondary;
+    color: var(--secondary-color);
     white-space: nowrap;
   }
 
   select {
     background: transparent;
-    color: #49382f;
+    color: var(--primary-color);
     font-size: 10px;
     cursor: pointer;
     outline: none;
     border: none;
     width: fit-content;
     option {
-      background-color: $bg-card;
-      color: $text-primary;
+      background-color: var(--bg-card);
+      color: var(--primary-color);
       padding: 10px;
     }
   }
@@ -177,8 +177,8 @@
 // ==============================
 
 .shop-sidebar {
-  background-color: $bg-card;
-  border: 1px solid $border-color;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
   padding: 12px;
 
   .filter-header {
@@ -186,17 +186,17 @@
     align-items: center;
     justify-content: space-between;
     padding-bottom: 12px;
-    border-bottom: 1px solid $border-color;
+    border-bottom: 1px solid var(--border-color);
 
     h2 {
       font-size: 18px;
       font-weight: 500;
-      color: $primary-color;
+      color: var(--primary-color);
     }
 
     .clear-filter {
       background: transparent;
-      color: $accent-color;
+      color: var(--accent-color);
       font-size: $detail-font;
       cursor: pointer;
     }
@@ -205,7 +205,7 @@
 
 .filter-group {
   padding: 14px 0;
-  border-bottom: 1px solid $border-color;
+  border-bottom: 1px solid var(--border-color);
 
   &:last-child {
     border-bottom: none;
@@ -215,7 +215,7 @@
     font-size: $detail-font;
     font-weight: 600;
     letter-spacing: 1.1px;
-    color: $text-secondary;
+    color: var(--secondary-color);
     margin-bottom: 12px;
   }
 }
@@ -239,8 +239,8 @@
     width: 15px;
     height: 15px;
     min-width: 15px;
-    border: 1px solid $border-color;
-    background-color: $bg-card;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
     cursor: pointer;
     position: relative;
     border-radius: 2px;
@@ -250,7 +250,7 @@
       position: absolute;
       width: 4px;
       height: 8px;
-      border: solid $text-white;
+      border: solid var(--text-white);
       border-width: 0 2px 2px 0;
       transform: rotate(45deg);
       top: 1px;
@@ -259,8 +259,8 @@
     }
 
     &:checked {
-      background-color: $primary-color;
-      border-color: $primary-color;
+      background-color: var(--primary-color);
+      border-color: var(--primary-color);
     }
 
     &:checked::after {
@@ -270,7 +270,7 @@
 
   span {
     font-size: $detail-font + 1px;
-    color: $text-primary;
+    color: var(--primary-color);
     line-height: 1.4;
   }
 }
@@ -286,7 +286,7 @@
   gap: 10px;
   p {
     font-size: $detail-font;
-    color: $text-primary;
+    color: var(--primary-color);
     letter-spacing: 15%;
   }
 }
@@ -314,7 +314,7 @@
       width: 16px;
       height: 16px;
       border-radius: 50%;
-      background: #49382f;
+      background: var(--primary-color);
       border: none;
       pointer-events: auto;
       cursor: pointer;
@@ -324,7 +324,7 @@
       width: 16px;
       height: 16px;
       border-radius: 50%;
-      background: $primary-color;
+      background: var(--primary-color);
       border: none;
       pointer-events: auto;
       cursor: pointer;
@@ -346,7 +346,7 @@
   justify-content: space-between;
   gap: 10px;
   p {
-    border: 1px solid $border-color;
+    border: 1px solid var(--border-color);
     flex: 1;
     padding-inline: 5px;
     height: 35px;
@@ -355,7 +355,7 @@
     justify-content: center;
     font-size: $detail-font + 1px;
     letter-spacing: 0;
-    color: $text-primary;
+    color: var(--primary-color);
   }
 }
 
@@ -371,12 +371,12 @@
 
   span {
     font-size: $detail-font + 3px;
-    color: $text-primary;
+    color: var(--primary-color);
   }
 
   .all-categories {
     font-size: $detail-font + 2px;
-    color: $text-secondary;
+    color: var(--secondary-color);
   }
 }
 
@@ -399,7 +399,7 @@
     aspect-ratio: 1 / 1.08;
     position: relative;
     overflow: hidden;
-    background-color: $bg-section;
+    background-color: var(--bg-section);
   }
   h3 {
     user-select: text;
@@ -429,8 +429,8 @@
   left: 8px;
   z-index: 2;
   padding: 5px 8px;
-  background-color: $bg-card;
-  color: $text-primary;
+  background-color: var(--bg-card);
+  color: var(--primary-color);
   font-size: $detail-font - 2px;
   font-weight: 600;
   line-height: 12px;
@@ -454,15 +454,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: $bg-card;
-  color: $primary-color;
+  background-color: var(--bg-card);
+  color: var(--primary-color);
   font-size: 19px;
   cursor: pointer;
   transition: 0.3s ease;
 
   &:hover {
-    background-color: $primary-color;
-    color: $text-white;
+    background-color: var(--primary-color);
+    color: var(--text-white);
   }
 }
 
@@ -479,14 +479,14 @@
   .product-category {
     display: block;
     font-size: $detail-font;
-    color: $text-secondary;
+    color: var(--secondary-color);
   }
 
   h3 {
     font-family: $secondary-font-family;
     font-size: $normal-size - 1px;
     font-weight: 600;
-    color: $primary-color;
+    color: var(--primary-color);
     line-height: 30px;
     margin: 0px;
   }
@@ -500,12 +500,12 @@
   .product-price {
     font-size: $detail-font + 2px;
     font-weight: 500;
-    color: $text-primary;
+    color: var(--primary-color);
   }
 
   .product-rating {
     font-size: $detail-font + 2px;
-    color: $accent-color;
+    color: var(--accent-color);
   }
 }
 
@@ -516,11 +516,11 @@
 .products-footer {
   margin-top: 15px;
   padding-top: 13px;
-  border-top: 1px solid $border-color;
+  border-top: 1px solid var(--border-color);
 
   span {
     font-size: $detail-font;
-    color: $text-secondary;
+    color: var(--secondary-color);
   }
 }
 

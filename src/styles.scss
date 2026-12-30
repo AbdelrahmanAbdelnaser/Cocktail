@@ -8,25 +8,25 @@
 html {
   scroll-behavior: smooth;
 }
-// Primary Colors
-$primary-color: #49382f;
-$secondary-color: #6b5548;
-$accent-color: #914d38;
-//
-// Background Colors
-$bg-primary: #f8f5f0;
-$bg-secondary: #eee2d6;
-$bg-card: #fffcf8;
-$bg-section: #f0e7db;
-
-// Text Colors
-$text-primary: #49382f;
-$text-secondary: #6b5548;
-$text-white: #ffffff;
-$text-third: #a15e49;
-
-// Borders
-$border-color: #eee2d6;
+:root {
+  --primary-color: #49382f;
+  --secondary-color: #6b5548;
+  --accent-color: #914d38;
+  --bg-primary: #f8f5f0;
+  --bg-secondary: #eee2d6;
+  --bg-card: #fffcf8;
+  --bg-section: #f0e7db;
+  --text-third: #a15e49;
+  --text-white: #ffffff;
+  --border-color: #eee2d6;
+  --bg-dark: #36271f;
+  --text-footer: #dfccc0;
+  --border-footer: #6d5749;
+  --accent-hover: #a85e42;
+  --bg-warm-section: #f1e8de;
+  --bg-contact-surface: #e6dcd1;
+  --bg-home-highlight: #ebd7cc;
+}
 
 //font vars
 $big-size: 75px;
@@ -43,7 +43,7 @@ $secondary-font-family: 'Cormorant Garamond', serif;
   box-sizing: border-box;
 }
 body {
-  background-color: $bg-primary;
+  background-color: var(--bg-primary);
   margin: 0;
   padding: 0;
 }
@@ -62,15 +62,15 @@ input {
 }
 
 %main-button {
-  color: $bg-card;
-  background-color: $primary-color;
+  color: var(--bg-card);
+  background-color: var(--primary-color);
   padding-inline: 20px;
   padding-block: 13px;
   border-radius: 5px;
   cursor: pointer;
   transition: 0.5s;
   &:hover {
-    background: #a85e42;
+    background: var(--accent-color);
   }
 }
 
@@ -82,7 +82,7 @@ input {
 }
 
 %main-h {
-  color: $primary-color;
+  color: var(--primary-color);
   font-size: $card-size;
   font-family: $secondary-font-family;
   letter-spacing: -2%;

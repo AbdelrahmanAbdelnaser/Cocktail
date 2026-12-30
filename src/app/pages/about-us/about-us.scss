@@ -3,8 +3,8 @@
 .about-page {
   width: 100%;
   padding: 64px 72px 80px;
-  color: $text-primary;
-  background-color: $bg-primary;
+  color: var(--primary-color);
+  background-color: var(--bg-primary);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -15,7 +15,7 @@
 // Shared styles
 .section-label {
   display: block;
-  color: $text-third;
+  color: var(--text-third);
   font-size: 10px;
   letter-spacing: 1.65px;
   font-weight: 600;
@@ -30,12 +30,12 @@
   justify-content: center;
   align-items: center;
   background:
-    linear-gradient(135deg, rgba(73, 56, 47, 0.08), rgba(145, 77, 56, 0.16)), $bg-secondary;
+    linear-gradient(135deg, rgba(73, 56, 47, 0.08), rgba(145, 77, 56, 0.16)), var(--bg-secondary);
 
   border: 1px solid rgba(73, 56, 47, 0.12);
 
   span {
-    color: $secondary-color;
+    color: var(--secondary-color);
     font-size: 10px;
     letter-spacing: 2px;
     text-align: center;
@@ -60,11 +60,11 @@
       font-weight: 600;
       line-height: 0.95;
       letter-spacing: -2px;
-      color: $primary-color;
+      color: var(--primary-color);
     }
 
     p {
-      color: $text-secondary;
+      color: var(--secondary-color);
       font-size: 17px;
       line-height: 1.8;
     }
@@ -81,11 +81,11 @@
       display: flex;
       justify-content: space-between;
       margin-top: 9px;
-      color: $text-third;
+      color: var(--text-third);
       font-size: 9px;
 
       span:last-child {
-        color: $text-secondary;
+        color: var(--secondary-color);
       }
     }
   }
@@ -93,7 +93,7 @@
 
 // Mission
 .mission-section {
-  background-color: #f1e8de;
+  background-color: var(--bg-warm-section);
   padding: 36px 40px;
   display: flex;
   align-items: center;
@@ -103,7 +103,7 @@
     flex: 0 0 230px;
 
     span {
-      color: $text-third;
+      color: var(--text-third);
       font-size: 10px;
       letter-spacing: 1.5px;
     }
@@ -122,7 +122,7 @@
     font-size: clamp(19px, 2vw, 34px);
     font-style: italic;
     line-height: 1.25;
-    color: $secondary-color;
+    color: var(--secondary-color);
   }
 }
 
@@ -156,7 +156,7 @@
     }
 
     p {
-      color: $text-secondary;
+      color: var(--secondary-color);
       font-size: 15px;
       line-height: 1.8;
     }
@@ -189,13 +189,13 @@
     display: flex;
     flex-direction: column;
     gap: 9px;
-    background-color: $bg-card;
-    border: 1px solid $border-color;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
     padding: 22px 20px 23px;
     transition: 0.3s ease;
 
     &:hover {
-      border-color: $accent-color;
+      border-color: var(--accent-color);
       transform: translateY(-3px);
     }
 
@@ -207,7 +207,7 @@
 
     p {
       font-size: 14px;
-      color: $text-secondary;
+      color: var(--secondary-color);
       line-height: 1.7;
     }
   }
@@ -215,7 +215,7 @@
 
 // Collections CTA
 .collections-section {
-  background-color: $primary-color;
+  background-color: var(--primary-color);
   padding: 34px 40px;
   display: flex;
   justify-content: space-between;
@@ -230,7 +230,7 @@
     }
 
     h2 {
-      color: $text-white;
+      color: var(--text-white);
       font-family: $secondary-font-family;
       font-size: clamp(28px, 3.5vw, 47px);
       font-weight: 500;
@@ -239,8 +239,8 @@
   }
 
   .collections-button {
-    background-color: $bg-card;
-    color: $primary-color;
+    background-color: var(--bg-card);
+    color: var(--primary-color);
     text-decoration: none;
     padding: 14px 18px;
     font-size: 14px;
@@ -254,7 +254,7 @@
     }
 
     &:hover {
-      background-color: $bg-secondary;
+      background-color: var(--bg-secondary);
     }
   }
 }

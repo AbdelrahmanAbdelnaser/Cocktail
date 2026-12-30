@@ -5,20 +5,22 @@
   <nav>
     <div class="bar-holder">
       <div class="bar-holding">
-        <fa-icon
-          class="bars"
-          [icon]="barIcon"
-          (click)="showList($event)"
-          [class.rotate]="isListOpen()"
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          [attr.aria-expanded]="isListOpen()"
+          (click)="showList()"
         >
-        </fa-icon>
+          <fa-icon class="bars" [icon]="barIcon" [class.rotate]="isListOpen()"></fa-icon>
+        </button>
 
         @if (isListOpen()) {
           <ul class="nav-list">
-            <li [routerLink]="routes.PRODUCTS">Shop</li>
-            <li [routerLink]="routes.CATEGORIES">Collections</li>
-            <li [routerLink]="routes.ABOUT">Our Story</li>
-            <li [routerLink]="routes.CONTACT">Contact</li>
+            <li [routerLink]="routes.PRODUCTS" (click)="closeMenu()">Shop</li>
+            <li [routerLink]="routes.CATEGORIES" (click)="closeMenu()">Collections</li>
+            <li [routerLink]="routes.ABOUT" (click)="closeMenu()">Our Story</li>
+            <li [routerLink]="routes.CONTACT" (click)="closeMenu()">Contact</li>
           </ul>
         }
       </div>

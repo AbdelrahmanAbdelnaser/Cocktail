@@ -11,11 +11,11 @@ header {
 
   fa-icon {
     font-size: 20px;
-    color: #49382f;
+    color: var(--primary-color);
     cursor: pointer;
 
     &:hover {
-      color: #914d38;
+      color: var(--accent-color);
     }
   }
 }
@@ -32,19 +32,19 @@ header {
 }
 
 .top {
-  background-color: #36271f;
+  background-color: var(--bg-dark);
   width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   span {
-    color: #fffcf8;
+    color: var(--bg-card);
     padding-block: 5px;
     text-align: center;
   }
 }
 nav {
-  background-color: $bg-card;
+  background-color: var(--bg-card);
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -52,7 +52,7 @@ nav {
     font-family: $secondary-font-family;
     cursor: pointer;
     &:hover {
-      color: $secondary-color;
+      color: var(--secondary-color);
     }
   }
   ul {
@@ -64,7 +64,7 @@ nav {
     transition: 0.3s;
     li {
       &:hover {
-        color: $secondary-color;
+        color: var(--secondary-color);
       }
     }
   }
@@ -80,7 +80,7 @@ nav {
     font-size: 15px;
     position: absolute;
     top: 16px;
-    color: #49382f;
+    color: var(--primary-color);
     border-radius: 10px;
     font-weight: 500;
   }
@@ -94,6 +94,22 @@ nav {
     }
   }
 
+  .menu-toggle {
+    display: inline-grid;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    place-items: center;
+    color: var(--primary-color);
+    background: transparent;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--accent-color);
+      outline-offset: 2px;
+    }
+  }
+
   .header-left {
     display: flex;
     align-items: center;
@@ -103,7 +119,7 @@ nav {
     span {
       transition: 0.3s;
       &:hover {
-        color: $text-secondary;
+        color: var(--secondary-color);
         cursor: pointer;
       }
     }
@@ -162,7 +178,23 @@ nav {
     display: block;
     cursor: pointer;
     &:hover {
-      color: $text-secondary;
+      color: var(--secondary-color);
+    }
+  }
+
+  nav .nav-list {
+    z-index: 10;
+    display: flex;
+    min-width: 170px;
+    top: calc(100% + 8px);
+    left: 0;
+    margin: 0;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    box-shadow: 0 12px 28px rgba(54, 39, 31, 0.14);
+
+    li {
+      padding: 5px 0;
     }
   }
   .top span {
@@ -206,7 +238,7 @@ ul {
   cursor: pointer;
   li {
     &:hover {
-      color: $secondary-color;
+      color: var(--secondary-color);
     }
   }
 }
@@ -215,6 +247,6 @@ ul {
   gap: 17px;
   cursor: pointer;
   &:hover {
-    color: $secondary-color;
+    color: var(--secondary-color);
   }
 }

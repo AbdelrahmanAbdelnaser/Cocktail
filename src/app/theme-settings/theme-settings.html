@@ -1,21 +1,87 @@
-<section class="theme-settings">
-  <h1>Theme Customization</h1>
+<main class="theme-page">
+  <section class="theme-hero" aria-labelledby="theme-title">
+    <div class="theme-hero__copy">
+      <span class="eyebrow">YOUR STORE, YOUR STYLE</span>
+      <h1 id="theme-title">Theme settings</h1>
+      <p>Adjust the colors used across your store. Changes appear right away and are saved on this device.</p>
+    </div>
 
-  <p>Customize your store colors and create your own visual identity.</p>
+    <button class="reset-button" type="button" (click)="reset()">
+      <span aria-hidden="true">&#8635;</span>
+      Reset colors
+    </button>
+  </section>
 
-  <div class="colors-container">
-    @for (color of colors; track color.variable) {
-      <div class="color-item">
-        <label>{{ color.name }}</label>
+  <div class="theme-layout">
+    <section class="palette-panel" aria-labelledby="palette-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">COLOR PALETTE</span>
+          <h2 id="palette-title">Site colors</h2>
+        </div>
+        <span class="color-count">{{ colors.length }} colors</span>
+      </div>
 
-        <div class="color-picker">
-          <input type="color" [value]="color.value" (input)="updateColor(color, $event)" />
+      <div class="colors-grid">
+        @for (color of colors; track color.key) {
+          <article class="color-card">
+            <div class="color-card__top">
+              <div class="color-card__swatch" [style.background-color]="themeService.colors[color.key]">
+                <input
+                  type="color"
+                  [attr.aria-label]="'Choose ' + color.name + ' color'"
+                  [value]="themeService.colors[color.key]"
+                  (input)="updateColor(color.key, $event)"
+                />
+              </div>
+              <span class="color-value">{{ themeService.colors[color.key] }}</span>
+            </div>
 
-          <span>{{ color.value }}</span>
+            <h3>{{ color.name }}</h3>
+            <p>{{ color.description }}</p>
+          </article>
+        }
+      </div>
+    </section>
+
+    <aside class="preview-panel" aria-labelledby="preview-title">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">LIVE PREVIEW</span>
+          <h2 id="preview-title">A quick look</h2>
+        </div>
+        <span class="preview-status"><span></span> Live</span>
+      </div>
+
+      @let preview = previewPages[activePreview()];
+      <div class="preview-card">
+        <div class="preview-card__bar">
+          <span class="preview-mark">C</span>
+          <span class="preview-menu" aria-hidden="true">&#8226;&#8226;&#8226;</span>
+        </div>
+        <div class="preview-card__body">
+          <span class="preview-kicker">{{ preview.kicker }}</span>
+          <h3>{{ preview.title }}</h3>
+          <p>{{ preview.description }}</p>
+          <button type="button" tabindex="-1">{{ preview.action }} <span aria-hidden="true">&#8594;</span></button>
+        </div>
+        <div class="preview-card__footer">
+          <span>{{ preview.footer }}</span>
+          <div class="preview-dots" aria-label="Preview pages">
+            @for (page of previewPages; track page.label; let index = $index) {
+              <button
+                type="button"
+                [class.active]="activePreview() === index"
+                [attr.aria-label]="'Show ' + page.label"
+                [attr.aria-pressed]="activePreview() === index"
+                (click)="activePreview.set(index)"
+              ></button>
+            }
+          </div>
         </div>
       </div>
-    }
-  </div>
 
-  <button (click)="reset()">Reset Default Colors</button>
-</section>
+      <p class="preview-note">Your palette is applied throughout the site, including buttons, text, backgrounds, and borders.</p>
+    </aside>
+  </div>
+</main>

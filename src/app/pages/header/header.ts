@@ -22,13 +22,18 @@ export class Header {
 
   isListOpen = signal(false);
 
-  showList(event: MouseEvent) {
+  showList() {
     this.isListOpen.update((value) => !value);
   }
+
+  closeMenu() {
+    this.isListOpen.set(false);
+  }
+
   @HostListener('document:click', ['$event'])
   closeList(event: MouseEvent) {
     const target = event.target as HTMLElement;
-    if (!target.closest('.nav-list') && !target.closest('.bars')) {
+    if (!target.closest('.nav-list') && !target.closest('.menu-toggle')) {
       this.isListOpen.set(false);
     }
   }

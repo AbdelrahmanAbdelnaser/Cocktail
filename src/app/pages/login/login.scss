@@ -2,7 +2,7 @@
 
 .login-page {
   user-select: none;
-  background-color: $bg-primary;
+  background-color: var(--bg-primary);
   padding: 64px 72px 80px;
 }
 
@@ -26,13 +26,13 @@
   width: 100%;
   height: 392px;
 
-  background-color: $bg-secondary;
+  background-color: var(--bg-secondary);
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  color: $text-secondary;
+  color: var(--secondary-color);
   font-size: 12px;
   letter-spacing: 1px;
 
@@ -40,7 +40,7 @@
 }
 
 .image-caption {
-  background-color: $bg-section;
+  background-color: var(--bg-section);
   padding: 23px 26px 25px;
   display: flex;
   flex-direction: column;
@@ -49,13 +49,13 @@
 
 .caption-label {
   display: block;
-  color: $text-third;
+  color: var(--text-third);
   font-size: 10px;
   letter-spacing: 1.5px;
 }
 
 .image-caption h2 {
-  color: $primary-color;
+  color: var(--primary-color);
   font-family: $secondary-font-family;
   font-size: 40px;
   font-weight: 600;
@@ -65,8 +65,8 @@
 /* Right Side */
 
 .login-form-section {
-  background-color: $bg-card;
-  border: 1px solid $border-color;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
   flex: 1;
 
   padding: 45px 48px 42px;
@@ -91,13 +91,13 @@
 
 .section-label {
   display: block;
-  color: $text-third;
+  color: var(--text-third);
   font-size: 10px;
   letter-spacing: 1.5px;
 }
 
 .form-content h1 {
-  color: $primary-color;
+  color: var(--primary-color);
   font-family: $secondary-font-family;
   font-size: clamp(32px, 3.5vw, 62px);
   font-weight: 600;
@@ -105,7 +105,7 @@
 }
 
 .description {
-  color: $text-secondary;
+  color: var(--secondary-color);
   font-size: 15px;
   line-height: 1.6;
   margin-bottom: 20px;
@@ -125,7 +125,7 @@
 }
 
 .input-group label {
-  color: $text-primary;
+  color: var(--primary-color);
   font-size: 13px;
   font-weight: 600;
 }
@@ -136,24 +136,24 @@
 
   padding-inline: 14px;
 
-  background-color: $bg-card;
-  border: 1px solid $border-color;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
   border-radius: 2px;
 
-  color: $text-primary;
+  color: var(--primary-color);
   font-family: $primary-font-family;
   font-size: 14px;
 
   transition: 0.3s;
 
   &::placeholder {
-    color: $text-secondary;
+    color: var(--secondary-color);
     opacity: 0.7;
     font-size: 14px;
   }
 
   &:focus {
-    border-color: $accent-color;
+    border-color: var(--accent-color);
   }
 }
 
@@ -173,7 +173,7 @@
   position: absolute;
   right: 10px;
 
-  color: $text-third;
+  color: var(--text-third);
   font-size: 12px;
 
   cursor: pointer;
@@ -187,7 +187,7 @@
   margin-bottom: 15px;
 
   a {
-    color: $text-third;
+    color: var(--text-third);
     font-size: 13px;
     text-decoration: underline;
     cursor: pointer;
@@ -195,7 +195,7 @@
     transition: 0.3s;
 
     &:hover {
-      color: $primary-color;
+      color: var(--primary-color);
       text-decoration: none;
     }
   }
@@ -216,7 +216,7 @@
 /* Register Link */
 
 .register-link {
-  border-top: 1px solid $border-color;
+  border-top: 1px solid var(--border-color);
 
   display: flex;
   align-items: center;
@@ -225,19 +225,19 @@
   padding-top: 25px;
 
   span {
-    color: $text-secondary;
+    color: var(--secondary-color);
     font-size: 13px;
   }
 
   a {
     cursor: pointer;
-    color: $text-third;
+    color: var(--text-third);
     font-family: $primary-font-family;
     font-size: 13px;
     text-decoration: underline;
 
     &:hover {
-      color: $primary-color;
+      color: var(--primary-color);
       text-decoration: none;
     }
   }

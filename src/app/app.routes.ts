@@ -84,7 +84,7 @@ export const routes: Routes = [
 
   {
     path: 'theme',
-    component: ThemeSettings,
+    loadComponent: () => import('./theme-settings/theme-settings').then((m) => m.ThemeSettings),
   },
   {
     path: '**',

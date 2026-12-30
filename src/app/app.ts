@@ -1,7 +1,8 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { Header } from './pages/header/header';
 import { Footer } from './pages/footer/footer';
 import { RouterOutlet } from '@angular/router';
+import { ThemeService } from './core/services/themes.service';
 
 @Component({
   selector: 'app-root',
@@ -10,5 +11,6 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.scss',
 })
 export class App {
+  private readonly themeService = inject(ThemeService);
   protected readonly title = signal('Cocktail');
 }

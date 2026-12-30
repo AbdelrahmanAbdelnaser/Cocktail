@@ -1,45 +1,127 @@
-import { Component, inject } from '@angular/core';
-import { ThemeService } from '../core/services/themes.service';
+import { Component, inject, signal } from '@angular/core';
+import { ThemeColors, ThemeService } from '../core/services/themes.service';
 
 @Component({
   selector: 'app-theme-settings',
   standalone: true,
   templateUrl: './theme-settings.html',
+  styleUrl: './theme-settings.scss',
 })
 export class ThemeSettings {
   themeService = inject(ThemeService);
+  activePreview = signal(0);
 
-  colors = [
-    { name: 'Primary Color', variable: '--primary-color', value: '#49382f' },
-    { name: 'Secondary Color', variable: '--secondary-color', value: '#6b5548' },
-    { name: 'Accent Color', variable: '--accent-color', value: '#914d38' },
-    { name: 'Background', variable: '--bg-primary', value: '#f8f5f0' },
-    { name: 'Card Background', variable: '--bg-card', value: '#fffcf8' },
-    { name: 'Text Primary', variable: '--text-primary', value: '#49382f' },
-    { name: 'Text Secondary', variable: '--text-secondary', value: '#6b5548' },
-    { name: 'Border Color', variable: '--border-color', value: '#eee2d6' },
+  previewPages = [
+    {
+      label: 'Home page',
+      kicker: 'MADE WITH CARE',
+      title: 'Thoughtful little details.',
+      description:
+        "A preview of your store's colors, from the page background to the call to action.",
+      action: 'Explore the collection',
+      footer: 'Handmade for you',
+    },
+    {
+      label: 'Collections page',
+      kicker: 'THE COLLECTIONS',
+      title: 'Find your next favorite.',
+      description:
+        'Browse the collections with your selected colors across cards and page sections.',
+      action: 'Browse collections',
+      footer: 'Made in small batches',
+    },
+    {
+      label: 'Product page',
+      kicker: 'A CLOSER LOOK',
+      title: 'Made for everyday moments.',
+      description: 'See how your palette looks on product details, supporting text, and buttons.',
+      action: 'View the details',
+      footer: 'Thoughtfully crafted',
+    },
   ];
 
-  updateColor(color: any, event: Event): void {
+  colors: { name: string; key: keyof ThemeColors; description: string }[] = [
+    {
+      name: 'Primary',
+      key: 'primary',
+      description: 'Main buttons, headings, and prominent interface elements.',
+    },
+    {
+      name: 'Secondary',
+      key: 'secondary',
+      description: 'Supporting text, links, and secondary actions.',
+    },
+    {
+      name: 'Accent',
+      key: 'accent',
+      description: 'Highlights and important interface details.',
+    },
+    { name: 'Page background', key: 'bgPrimary', description: 'The main canvas behind each page.' },
+    {
+      name: 'Soft background',
+      key: 'bgSecondary',
+      description: 'Subtle areas such as banners and page sections.',
+    },
+    {
+      name: 'Card background',
+      key: 'bgCard',
+      description: 'Product cards, panels, and navigation surfaces.',
+    },
+    {
+      name: 'Section background',
+      key: 'bgSection',
+      description: 'Grouped content areas and featured sections.',
+    },
+    {
+      name: 'Detail text',
+      key: 'textThird',
+      description: 'Small labels and decorative text details.',
+    },
+    {
+      name: 'Borders',
+      key: 'border',
+      description: 'Card outlines, dividers, and form field edges.',
+    },
+    {
+      name: 'Dark surfaces',
+      key: 'bgDark',
+      description: 'The announcement bar and footer background.',
+    },
+    {
+      name: 'Footer text',
+      key: 'textFooter',
+      description: 'The softer text color used inside the footer.',
+    },
+    {
+      name: 'Footer divider',
+      key: 'borderFooter',
+      description: 'The divider line inside the footer.',
+    },
+    {
+      name: 'Button hover',
+      key: 'accentHover',
+      description: 'The original hover color for buttons and highlighted actions.',
+    },
+    {
+      name: 'Warm section',
+      key: 'bgWarmSection',
+      description: 'Warm panels on the About and Contact pages.',
+    },
+    {
+      name: 'Contact surface',
+      key: 'bgContactSurface',
+      description: 'The soft background behind contact information.',
+    },
+    {
+      name: 'Home highlight',
+      key: 'bgHomeHighlight',
+      description: 'The highlighted subscribe area on the home page.',
+    },
+  ];
+
+  updateColor(key: keyof ThemeColors, event: Event): void {
     const value = (event.target as HTMLInputElement).value;
-
-    color.value = value;
-
-    this.themeService.changeColor(color.variable, value);
-
-    localStorage.setItem(
-      'site-theme',
-      JSON.stringify(
-        Object.fromEntries(
-          this.colors.map((item) => [
-            item.variable
-              .replace('--', '')
-              .replace(/-([a-z])/g, (_, letter) => letter.toUpperCase()),
-            item.value,
-          ]),
-        ),
-      ),
-    );
+    this.themeService.updateTheme({ ...this.themeService.colors, [key]: value });
   }
 
   reset(): void {

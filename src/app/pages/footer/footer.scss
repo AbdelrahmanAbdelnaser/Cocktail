@@ -1,8 +1,8 @@
 @use '../../../styles.scss' as *;
 
 .container {
-  background-color: #36271f;
-  color: #dfccc0;
+  background-color: var(--bg-dark);
+  color: var(--text-footer);
   display: flex;
   flex-direction: column;
   font-size: $detail-font + 1px;
@@ -10,7 +10,7 @@
   user-select: none;
 
   h1 {
-    color: $bg-card;
+    color: var(--bg-card);
     font-size: $main-title-font;
     font-family: $secondary-font-family;
   }
@@ -24,14 +24,19 @@
     justify-content: space-between;
     padding-bottom: 40px;
     margin-bottom: 40px;
-    border-bottom: #6d5749 1px solid;
+    border-bottom: var(--border-footer) 1px solid;
   }
 }
 
 thead {
-  color: $bg-card;
+  color: var(--bg-card);
   td {
     cursor: default;
+  }
+}
+tbody {
+  td {
+    color: var(--secondary-color);
   }
 }
 
@@ -102,6 +107,6 @@ td {
   }
   cursor: pointer;
   &:hover {
-    color: $text-white;
+    color: var(--text-white);
   }
 }

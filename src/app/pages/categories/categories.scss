@@ -6,7 +6,7 @@
 
 .categories-page {
   width: 100%;
-  background-color: $bg-primary;
+  background-color: var(--bg-primary);
   overflow: hidden;
   user-select: none;
 }
@@ -23,7 +23,7 @@
 
 .categories-hero {
   width: 100%;
-  background-color: $bg-secondary;
+  background-color: var(--bg-secondary);
   padding: 48px 72px;
 
   .hero-content {
@@ -37,11 +37,11 @@
     margin-bottom: 24px;
 
     font-size: $detail-font;
-    color: $text-secondary;
+    color: var(--secondary-color);
     line-height: 15px;
 
     span:last-child {
-      color: $text-primary;
+      color: var(--primary-color);
     }
   }
 
@@ -49,7 +49,7 @@
     display: block;
     font-size: $detail-font - 1px;
     letter-spacing: 19%;
-    color: $text-third;
+    color: var(--text-third);
   }
 
   h1 {
@@ -57,12 +57,12 @@
     font-size: clamp(36px, 4vw, 70px);
     font-weight: 500;
     line-height: 70px;
-    color: $primary-color;
+    color: var(--primary-color);
   }
 
   p {
     font-size: 12px;
-    color: $text-secondary;
+    color: var(--secondary-color);
     line-height: 1.7;
   }
 }
@@ -90,14 +90,14 @@
 .collection-card {
   cursor: pointer;
   min-width: 0;
-  background-color: $bg-card;
+  background-color: var(--bg-card);
   transition: transform 0.3s ease;
 
   &:hover {
     transform: translateY(-4px);
 
     .collection-image {
-      background-color: $bg-section;
+      background-color: var(--bg-section);
     }
 
     .arrow {
@@ -108,7 +108,7 @@
   .collection-image {
     width: 100%;
     aspect-ratio: 1.35 / 1;
-    background-color: $bg-section;
+    background-color: var(--bg-section);
 
     display: flex;
     align-items: center;
@@ -122,7 +122,7 @@
       width: 100%;
       height: 100%;
       font-size: 11px;
-      color: $text-third;
+      color: var(--text-third);
       letter-spacing: 1px;
       opacity: 0.8;
     }
@@ -149,7 +149,7 @@
       font-family: $secondary-font-family;
       font-size: clamp(18px, 1.8vw, 30px);
       font-weight: 500;
-      color: $primary-color;
+      color: var(--primary-color);
       line-height: 1.2;
     }
 
@@ -158,7 +158,7 @@
       height: 17px;
       width: 17px;
       font-size: 17px;
-      color: $text-primary;
+      color: var(--primary-color);
       transition: transform 0.3s ease;
       rotate: -45deg;
     }
@@ -167,7 +167,7 @@
   p {
     font-family: $primary-font-family;
     font-size: $detail-font + 2px;
-    color: $text-secondary;
+    color: var(--secondary-color);
     margin-top: 6px;
     line-height: 1.5;
   }
