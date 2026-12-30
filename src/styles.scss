@@ -8,6 +8,9 @@
 html {
   scroll-behavior: smooth;
 }
+html[dir='rtl'] body {
+  direction: rtl;
+}
 :root {
   --primary-color: #49382f;
   --secondary-color: #6b5548;

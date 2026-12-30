@@ -116,11 +116,16 @@ nav {
     gap: 12px;
     font-size: 13px;
 
-    span {
+    span,
+    .language-toggle {
+      padding: 0;
+      color: inherit;
+      background: transparent;
+      font: inherit;
+      cursor: pointer;
       transition: 0.3s;
       &:hover {
         color: var(--secondary-color);
-        cursor: pointer;
       }
     }
   }

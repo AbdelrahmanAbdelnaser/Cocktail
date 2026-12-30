@@ -1,4 +1,4 @@
-<header>
+﻿<header>
   <div class="top">
     <span>Made in Egypt • Thoughtfully crafted • Delivered nationwide</span>
   </div>
@@ -36,7 +36,7 @@
       <li [routerLink]="routes.THEMESETTINGS">Themes</li>
     </ul>
     <div class="header-left">
-      <span>EN/ العربية</span>
+      <button class="language-toggle" type="button" translate="no" (click)="i18n.toggleLanguage()">{{ i18n.language() === 'en' ? 'العربية' : 'English' }}</button>
       <div class="header-icons">
         <!-- <a [routerLink]="['/product']" fragment="search"> -->
         <fa-icon [routerLink]="routes.PRODUCTS" [icon]="searchIcon"></fa-icon>

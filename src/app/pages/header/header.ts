@@ -1,4 +1,4 @@
-import { Component, HostListener, signal } from '@angular/core';
+import { Component, HostListener, inject, signal } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { faBagShopping, faBars } from '@fortawesome/free-solid-svg-icons';
@@ -6,6 +6,7 @@ import { faSistrix } from '@fortawesome/free-brands-svg-icons';
 import { faUser } from '@fortawesome/free-regular-svg-icons';
 import { RouterLink } from '@angular/router';
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
+import { I18nService } from '../../core/services/i18n.service';
 
 @Component({
   selector: 'app-header',
@@ -14,6 +15,7 @@ import { ROUTE_TOKENS } from '../../constants/route-tokens';
   styleUrl: './header.scss',
 })
 export class Header {
+  i18n = inject(I18nService);
   searchIcon = faSistrix;
   userIcon = faUser;
   bagIcon = faBagShopping;
