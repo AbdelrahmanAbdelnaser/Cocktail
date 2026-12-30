@@ -11,7 +11,7 @@ header {
 
   fa-icon {
     font-size: 20px;
-    color: var(--primary-color);
+    // color: var(--primary-color);
     cursor: pointer;
 
     &:hover {
@@ -247,6 +247,6 @@ ul {
   gap: 17px;
   cursor: pointer;
   &:hover {
-    color: var(--secondary-color);
+    // color: var(--secondary-color);
   }
 }

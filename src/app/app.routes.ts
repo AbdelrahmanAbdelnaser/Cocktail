@@ -1,93 +1,83 @@
 import { Routes } from '@angular/router';
-import { Home } from './pages/home/home';
-import { Product } from './pages/product/product';
-import { ProductDetails } from './pages/product-details/product-details';
-import { AboutUs } from './pages/about-us/about-us';
-import { Categories } from './pages/categories/categories';
-import { Checkout } from './pages/checkout/checkout';
-import { Confirmation } from './pages/confirmation/confirmation';
-import { ContactUs } from './pages/contact-us/contact-us';
-import { ForgetPassword } from './pages/forget-password/forget-password';
-import { Login } from './pages/login/login';
-import { Registartion } from './pages/registartion/registartion';
-import { ShoppingCart } from './pages/shopping-cart/shopping-cart';
-import { NotFoundComponent } from './pages/not-found/not-found';
 import { ROUTE_TOKENS } from './constants/route-tokens';
-import { ThemeSettings } from './theme-settings/theme-settings';
 
 export const routes: Routes = [
+  // Home
   {
     path: '',
-    component: Home,
+    loadComponent: () => import('./pages/home/home').then((m) => m.Home),
     pathMatch: 'full',
   },
   {
     path: ROUTE_TOKENS.HOME,
-    component: Home,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/home/home').then((m) => m.Home),
   },
+
+  // Products
   {
     path: ROUTE_TOKENS.PRODUCTS,
-    component: Product,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/product/product').then((m) => m.Product),
   },
   {
     path: `${ROUTE_TOKENS.PRODUCTS}/:id`,
-    component: ProductDetails,
-    pathMatch: 'full',
+    loadComponent: () =>
+      import('./pages/product-details/product-details').then((m) => m.ProductDetails),
   },
-  {
-    path: ROUTE_TOKENS.ABOUT,
-    component: AboutUs,
-    pathMatch: 'full',
-  },
+
+  // Categories
   {
     path: ROUTE_TOKENS.CATEGORIES,
-    component: Categories,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/categories/categories').then((m) => m.Categories),
+  },
+
+  // Shopping
+  {
+    path: ROUTE_TOKENS.CART,
+    loadComponent: () => import('./pages/shopping-cart/shopping-cart').then((m) => m.ShoppingCart),
   },
   {
     path: ROUTE_TOKENS.CHECKOUT,
-    component: Checkout,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/checkout/checkout').then((m) => m.Checkout),
   },
   {
     path: ROUTE_TOKENS.CONFIRMATION,
-    component: Confirmation,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/confirmation/confirmation').then((m) => m.Confirmation),
+  },
+
+  // Information
+  {
+    path: ROUTE_TOKENS.ABOUT,
+    loadComponent: () => import('./pages/about-us/about-us').then((m) => m.AboutUs),
   },
   {
     path: ROUTE_TOKENS.CONTACT,
-    component: ContactUs,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/contact-us/contact-us').then((m) => m.ContactUs),
   },
-  {
-    path: ROUTE_TOKENS.FORGOT_PASSWORD,
-    component: ForgetPassword,
-    pathMatch: 'full',
-  },
+
+  // Authentication
   {
     path: ROUTE_TOKENS.LOGIN,
-    component: Login,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/login/login').then((m) => m.Login),
   },
   {
     path: ROUTE_TOKENS.REGISTER,
-    component: Registartion,
-    pathMatch: 'full',
+    loadComponent: () => import('./pages/registartion/registartion').then((m) => m.Registartion),
   },
   {
-    path: ROUTE_TOKENS.CART,
-    component: ShoppingCart,
-    pathMatch: 'full',
+    path: ROUTE_TOKENS.FORGOT_PASSWORD,
+    loadComponent: () =>
+      import('./pages/forget-password/forget-password').then((m) => m.ForgetPassword),
   },
 
+  // Settings
   {
-    path: 'theme',
+    path: ROUTE_TOKENS.THEMESETTINGS,
     loadComponent: () => import('./theme-settings/theme-settings').then((m) => m.ThemeSettings),
   },
+
+  // Not Found
   {
     path: '**',
-    component: NotFoundComponent,
+    loadComponent: () => import('./pages/not-found/not-found').then((m) => m.NotFoundComponent),
   },
 ];

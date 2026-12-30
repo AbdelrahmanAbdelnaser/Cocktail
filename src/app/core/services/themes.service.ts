@@ -94,11 +94,21 @@ export class ThemeService {
   resetTheme(): void {
     localStorage.removeItem('site-theme');
     this.updateTheme({
-      primary: '#49382f', secondary: '#6b5548', accent: '#914d38',
-      bgPrimary: '#f8f5f0', bgSecondary: '#eee2d6', bgCard: '#fffcf8', bgSection: '#f0e7db',
-      textThird: '#a15e49', border: '#eee2d6',
-      bgDark: '#36271f', textFooter: '#dfccc0', borderFooter: '#6d5749',
-      accentHover: '#a85e42', bgWarmSection: '#f1e8de', bgContactSurface: '#e6dcd1',
+      primary: '#49382f',
+      secondary: '#6b5548',
+      accent: '#914d38',
+      bgPrimary: '#f8f5f0',
+      bgSecondary: '#eee2d6',
+      bgCard: '#fffcf8',
+      bgSection: '#f0e7db',
+      textThird: '#a15e49',
+      border: '#eee2d6',
+      bgDark: '#36271f',
+      textFooter: '#dfccc0',
+      borderFooter: '#6d5749',
+      accentHover: '#a85e42',
+      bgWarmSection: '#f1e8de',
+      bgContactSurface: '#e6dcd1',
       bgHomeHighlight: '#ebd7cc',
     });
     localStorage.removeItem('site-theme');
