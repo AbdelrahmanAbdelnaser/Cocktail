@@ -247,6 +247,7 @@
   'All fields are required unless marked optional.': 'كل الحقول مطلوبة ما لم يُذكر أنها اختيارية.',
   'Full name': 'الاسم الكامل',
   'Your first and last name': 'اسمك الأول واسم العائلة',
+  'e.g. Mohamed Hassan': 'مثال: محمد حسن',
   'What can we help with?': 'كيف يمكننا مساعدتك؟',
   'Select a topic': 'اختر موضوعًا',
   'Order inquiry': 'استفسار عن طلب',
@@ -270,6 +271,9 @@
   'Crafted for You.': 'وصُمم خصيصًا لك.',
   'Thoughtful pieces made by hand in Egypt, for everyday rituals and once-in-a-lifetime moments.':
     'قطع مدروسة صُنعت يدويًا في مصر، لتفاصيل يومك ولحظات العمر.',
+  'Thoughtful pieces made by hand in Egypt, for everyday rituals and':
+    'قطع مدروسة صُنعت يدويًا في مصر، لتفاصيل يومك ولحظات ',
+  'once-in-a-lifetime moments.': 'العمر.',
   'Shop Now ->': 'تسوّق الآن ←',
   'Hero Image': 'الصورة الرئيسية',
   'MADE SLOWLY': 'صُنع على مهل',

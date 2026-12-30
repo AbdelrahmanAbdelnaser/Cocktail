@@ -37,7 +37,7 @@ export class I18nService {
         } else if (record.type === 'attributes' && record.target instanceof HTMLElement) {
           this.translateAttributes(record.target);
         } else {
-          record.addedNodes.forEach((node) => this.translateTree(node));
+          this.translateTree(record.target);
         }
       }
     });
@@ -85,6 +85,7 @@ export class I18nService {
     }
 
     this.translateAttributes(root);
+    root.querySelectorAll('*').forEach((element) => this.translateAttributes(element));
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     let node = walker.nextNode();
     while (node) {
