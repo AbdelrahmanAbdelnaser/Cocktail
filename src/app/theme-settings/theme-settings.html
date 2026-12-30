@@ -1,0 +1,21 @@
+<section class="theme-settings">
+  <h1>Theme Customization</h1>
+
+  <p>Customize your store colors and create your own visual identity.</p>
+
+  <div class="colors-container">
+    @for (color of colors; track color.variable) {
+      <div class="color-item">
+        <label>{{ color.name }}</label>
+
+        <div class="color-picker">
+          <input type="color" [value]="color.value" (input)="updateColor(color, $event)" />
+
+          <span>{{ color.value }}</span>
+        </div>
+      </div>
+    }
+  </div>
+
+  <button (click)="reset()">Reset Default Colors</button>
+</section>

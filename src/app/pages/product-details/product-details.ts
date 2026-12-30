@@ -1,3 +1,4 @@
+import { DecimalPipe } from '@angular/common';
 import { Component, computed, effect, inject, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -8,52 +9,85 @@ import { faBagShopping } from '@fortawesome/free-solid-svg-icons';
 import { faTruck } from '@fortawesome/free-regular-svg-icons';
 
 import { ROUTE_TOKENS } from '../../constants/route-tokens';
-import { ProductService } from '../../core/services/product.service';
 import { CartService } from '../../core/services/cart.service';
+import { ProductService } from '../../core/services/product.service';
 
 @Component({
   selector: 'app-product-details',
-  imports: [FontAwesomeModule, RouterLink],
+  imports: [FontAwesomeModule, RouterLink, DecimalPipe],
   templateUrl: './product-details.html',
   styleUrl: './product-details.scss',
 })
 export class ProductDetails {
-  // ==================== Icons & Constants ====================
+  // ==================== Constants & Icons ====================
 
-  shopIcon = faBagShopping;
-  truckIcon = faTruck;
-  routePath = ROUTE_TOKENS;
+  /** Font Awesome icons used in the product details page. */
+  readonly shopIcon = faBagShopping;
+  readonly truckIcon = faTruck;
 
-  // ==================== Dependencies Injection ====================
+  /** Centralized application route paths. */
+  readonly routePath = ROUTE_TOKENS;
 
-  route = inject(ActivatedRoute);
+  // ==================== Dependency Injection ====================
 
+  /** Provides access to the current route parameters. */
+  private readonly route = inject(ActivatedRoute);
+
+  /** Handles product retrieval and recommendations. */
   private readonly productService = inject(ProductService);
+
+  /** Handles shopping cart operations. */
   private readonly cartService = inject(CartService);
 
   // ==================== Signals ====================
 
-  /** Tracks which product information sections are currently visible. */
-  visibleSections = signal<Set<number>>(new Set());
+  /** Stores the IDs of currently expanded product information sections. */
+  readonly visibleSections = signal<Set<number>>(new Set());
 
   /** Stores the currently selected product color. */
-  selectedColor = signal<string>('oat');
+  readonly selectedColor = signal<string>('oat');
 
   /** Stores the currently selected product size. */
-  selectedSize = signal<string>('Regular');
+  readonly selectedSize = signal<string>('Regular');
 
   /** Stores the selected product quantity. */
-  quantity = signal<number>(1);
+  readonly quantity = signal<number>(1);
+
+  /** Stores the index of the currently displayed product image. */
+  readonly selectedImage = signal<number>(0);
+
+  // ==================== Route Parameters ====================
+
+  /** Converts the current route product ID into a reactive signal. */
+  readonly productId = toSignal(
+    this.route.paramMap.pipe(map((params) => Number(params.get('id')))),
+    { initialValue: 0 },
+  );
+
+  // ==================== Product Data ====================
+
+  /** Retrieves the available products from the product service. */
+  private readonly products = this.productService.getProducts();
 
   // ==================== Computed Signals ====================
 
-  /** Gets the product ID from the current route parameters. */
-  productId = toSignal(this.route.paramMap.pipe(map((params) => Number(params.get('id')))), {
-    initialValue: 0,
-  });
+  /** Returns the product matching the current route ID. */
+  readonly selectedProduct = computed(() =>
+    this.products().find((product) => product.id === this.productId()),
+  );
 
-  /** Resets product selections whenever the selected product changes. */
-  resetProductOptions = effect(() => {
+  /** Returns four randomly selected products for recommendations. */
+  readonly suggestedProducts = computed(() =>
+    this.productService.randomProducts(this.products(), 4),
+  );
+
+  // ==================== Effects ====================
+
+  /**
+   * Resets product customization options whenever the route product ID changes.
+   * Prevents previous product selections from affecting the newly selected product.
+   */
+  private readonly resetProductOptions = effect(() => {
     const id = this.productId();
 
     if (!id) return;
@@ -61,28 +95,18 @@ export class ProductDetails {
     this.selectedColor.set('oat');
     this.selectedSize.set('Regular');
     this.quantity.set(1);
+    this.selectedImage.set(0);
     this.visibleSections.set(new Set());
   });
 
-  /** Returns the product matching the current route ID. */
-  private readonly products = this.productService.getProducts();
-
-  selectedProduct = computed(() => {
-    return this.products().filter((p) => p.id === this.productId());
-  });
-
-  /** Returns four randomly selected products for recommendations. */
-  suggestedProducts = computed(() => {
-    return this.productService.randomProducts(this.products(), 4);
-  });
-
-  // ==================== Methods ====================
+  // ==================== Product Information Methods ====================
 
   /**
    * Toggles the visibility of a product information section.
+   *
    * @param id - The unique identifier of the section.
    */
-  toggleSection(id: number) {
+  toggleSection(id: number): void {
     this.visibleSections.update((current) => {
       const updated = new Set(current);
 
@@ -96,41 +120,60 @@ export class ProductDetails {
     });
   }
 
+  // ==================== Product Customization Methods ====================
+
   /**
-   * Updates the selected product color.
-   * @param id - The selected color identifier.
+   * Updates the currently selected product color.
+   *
+   * @param id - The identifier of the selected color.
    */
-  setColor(id: string) {
+  setColor(id: string): void {
     this.selectedColor.set(id);
   }
 
   /**
-   * Updates the selected product size.
-   * @param id - The selected size identifier.
+   * Updates the currently selected product size.
+   *
+   * @param id - The identifier of the selected size.
    */
-  setSize(id: string) {
+  setSize(id: string): void {
     this.selectedSize.set(id);
   }
 
+  /**
+   * Updates the currently displayed product image.
+   *
+   * @param id - The index of the selected image.
+   */
+  setImage(id: number): void {
+    this.selectedImage.set(id);
+  }
+
+  // ==================== Quantity Methods ====================
+
   /** Increases the selected product quantity by one. */
-  increaseQuantity() {
+  increaseQuantity(): void {
     this.quantity.update((current) => current + 1);
   }
 
-  /** Decreases the quantity without allowing it to go below one. */
-  decreaseQuantity() {
-    this.quantity.update((current) => {
-      return current > 1 ? current - 1 : current;
-    });
+  /** Decreases the selected product quantity without going below one. */
+  decreaseQuantity(): void {
+    this.quantity.update((current) => (current > 1 ? current - 1 : current));
   }
 
-  /** Adds the selected product configuration to the shopping cart. */
-  addToCart() {
-    const product = this.selectedProduct()[0];
+  // ==================== Cart Methods ====================
+
+  /**
+   * Adds the selected product configuration to the shopping cart.
+   * Includes the selected color, size, and quantity.
+   */
+  addToCart(): void {
+    const product = this.selectedProduct();
+
     if (!product) return;
 
     const orderProduct = {
-      ...this.selectedProduct()[0],
+      ...product,
       orderColor: this.selectedColor(),
       orderSize: this.selectedSize(),
       orderQuantity: this.quantity(),

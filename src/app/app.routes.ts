@@ -13,6 +13,7 @@ import { Registartion } from './pages/registartion/registartion';
 import { ShoppingCart } from './pages/shopping-cart/shopping-cart';
 import { NotFoundComponent } from './pages/not-found/not-found';
 import { ROUTE_TOKENS } from './constants/route-tokens';
+import { ThemeSettings } from './theme-settings/theme-settings';
 
 export const routes: Routes = [
   {
@@ -81,6 +82,10 @@ export const routes: Routes = [
     pathMatch: 'full',
   },
 
+  {
+    path: 'theme',
+    component: ThemeSettings,
+  },
   {
     path: '**',
     component: NotFoundComponent,

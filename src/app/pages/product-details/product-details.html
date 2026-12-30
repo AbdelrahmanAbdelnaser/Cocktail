@@ -10,37 +10,33 @@
   <!-- Product Section -->
   <section class="product-section">
     <!-- Product Gallery -->
-    @for (product of selectedProduct(); track product.id) {
+    @if (selectedProduct(); as product) {
       <div class="product-gallery">
         <div class="main-image">
-          <span><img [src]="product.thumbnail" alt="product.name" /></span>
+          <span><img [src]="product.images[selectedImage()] ?? ''" [alt]="product.name" /></span>
         </div>
 
         <div class="thumbnail-gallery">
-          <div class="thumbnail active">
+          <div class="thumbnail" [class.active]="selectedImage() === 0">
             @if (product.images[0]) {
-              <span><img [src]="product.images[0]" alt="" /></span>
+              <span><img [src]="product.images[0]" (click)="setImage(0)" alt="" /></span>
             } @else {
               <span>Image 01</span>
             }
           </div>
-          <div class="thumbnail active">
-            @if (product.images[1]) {
-              <span><img [src]="product.images[1]" alt="" /></span>
-            } @else {
-              <span>Image 02</span>
-            }
-          </div>
-          <div class="thumbnail active">
-            @if (product.images[2]) {
-              <span><img [src]="product.images[2]" alt="" /></span>
-            } @else {
-              <span>Image 03</span>
-            }
-          </div>
+          @if (product.images[1]) {
+            <div class="thumbnail" [class.active]="selectedImage() === 1">
+              <span><img [src]="product.images[1]" (click)="setImage(1)" alt="" /></span>
+            </div>
+          }
+          @if (product.images[2]) {
+            <div class="thumbnail" [class.active]="selectedImage() === 2">
+              <span><img [src]="product.images[2]" (click)="setImage(2)" alt="" /></span>
+            </div>
+          }
         </div>
 
-        <p class="image-caption">01 / 03 · FRONT VIEW</p>
+        <p class="image-caption">01 / {{ product.images.length | number: '2.0-0' }}</p>
       </div>
 
       <!-- Product Information -->
